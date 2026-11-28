@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "मुखपृष्ठ",
+    "learn": "शिका",
+    "tracker": "ट्रॅकर",
+    "qa": "प्रश्नोत्तरी",
+    "schemes": "येवजणी",
+    "insights": "म्हायती",
+    "impact": "प्रभाव",
+    "research": "डेटा आनी संशोधन",
+    "team": "पंगड"
+  },
+  "hero": {
+    "badge": "🌸 सुरक्षित · खाजगी · सक्षमीकरण",
+    "headline": "जागरूकताय आनी काळजी वरवीं बायलांचें सक्षमीकरण",
+    "subtext": "शिकपाखातीर, ट्रॅक करपाखातीर आनी जोडपाखातीर एक सुरक्षित, खाजगी सुवात. WHO मार्गदर्शक तत्त्वां आनी भारत सरकाराच्या संसाधनांचो आदार.",
+    "cta_track": "पाळी ट्रॅक करात",
+    "cta_ask": "प्रस्न विचारात",
+    "cta_learn": "आनीक जाणून घेयात",
+    "tagline": "💜 तुमी एकटे नात."
+  },
+  "learn": {
+    "title": "मासिक पाळी भलायकी शिक्षण",
+    "subtitle": "जागतिक भलायकी संघटनेच्या (WHO) मतान, मासिक पाळीची भलायकी हो लैंगीक आनी प्रजोत्पादन भलायकी आनी अधिकारांचो एक अविभाज्य भाग आसा.",
+    "source_who": "स्त्रोत: WHO फॅक्ट शीट",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "पाळीच्यो मुळाव्यो गजाली",
+    "basics_content": "मासिक पाळी सामान्यपणान 21 ते 35 दीस चलता. ही एक सैमीक प्रक्रिया आसा जंय गर्भाशय आपलें अस्तर सोडटा.",
+    "hygiene_title": "नितळसाणीच्यो पद्दती",
+    "hygiene_content": "संसर्ग टाळपाखातीर दर 4-6 वरांनी तुमचो पॅड वा टॅम्पोन बदलात. नितळ उदक आनी सौम्य साबाणान भायल्यान धुयात.",
+    "myths_title": "गैरसमज आनी तथ्यां",
+    "myths_content": "गैरसमज: तुमी तुमच्या पाळीवेळार केंस धुवंक फावना. तथ्य: वैयक्तीक नितळसाण म्हत्वाची आसा, आनी न्हावप/केंस धुवप पुरायपणान सुरक्षित आसा.",
+    "nutrition_title": "पोषक तत्त्वांच्यो टिपो",
+    "nutrition_content": "पालक आनी मसूर सारकिले लोखणयुक्त पदार्थ रक्ताची हानी भरून काडपाक मजत करतात. क्रॅम्प उणे करपाखातीर हायड्रेटेड रावात."
+  },
+  "tracker": {
+    "title": "खाजगी मासिक पाळी ट्रॅकर",
+    "subtitle": "तुमच्या उपकरणाचेर तुमच्या सायकलीचो मागोवा घेयात. तुमचो डेटा केन्नाच तुमच्या फोन भायर वचना.",
+    "last_period_label": "फाटले पाळीचो पयलो दीस:",
+    "cycle_length_label": "सायकलीची सरासरी लांबाय (दीस):",
+    "calculate_btn": "गणन करात",
+    "next_period": "मुखारची पाळी",
+    "fertile_window": "अंदाजीत सुपीक काळ",
+    "days_away": "दीस उरल्यात",
+    "reset_btn": "डेटा रीसेट करात",
+    "today_btn": "आज",
+    "detailed_forecast": "सविस्तर अंदाज तक्तो",
+    "search_placeholder": "सोध (देखिक शेत. Jul 2028, अण्डोत्सर्ग)...",
+    "col_date": "तारीख",
+    "col_weekday": "वार",
+    "col_cycle_day": "चक्र दीस",
+    "col_status": "स्थिती",
+    "prev_btn": "फाटी",
+    "next_btn": "फुडें",
+    "import_btn": "माहिती आयात करात",
+    "export_btn": "माहिती निर्यात करात",
+    "print_title": "मा मासिक पाळी भलायकी अहवाल",
+    "print_subtitle": "तयार केल्लो क्लिनिकल रुग्ण अहवाल • गुप्ततेन क्लाइंट-वटेन तयार केल्लो",
+    "cycle_history_title": "Cycle Length History",
+    "cycle_history_subtitle": "Track your menstrual cycle consistency and lengths over time.",
+    "cycle_history_empty": "Please log at least two periods in the calendar above to see your cycle history chart.",
+    "symptom_correlation_title": "Symptom Correlation Dashboard",
+    "symptom_correlation_subtitle": "See which symptoms occur most frequently during different phases of your cycle.",
+    "symptom_correlation_empty": "Log symptoms using the Quick Log or Calendar to visualize your symptom patterns.",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "अनामिक प्रश्नोत्तरी",
+    "subtitle": "सुरक्षितपणान कांयच पुचात. लॉगिन करपाची गरज ना.",
+    "placeholder": "तुमचो प्रस्न हांगा टायप करात...",
+    "category_general": "सामान्य",
+    "category_hygiene": "नितळसाण",
+    "category_health": "भलायकी",
+    "category_nutrition": "पोषण",
+    "category_emotional": "भावनीक",
+    "submit_btn": "अनामिकपणान सबमिट करात",
+    "demo_answer": "जाप",
+    "time_ago": "आताच",
+    "filter_all": "सगळें",
+    "filter_general": "सामान्य",
+    "filter_hygiene": "नितळसाण",
+    "filter_health": "भलायकी",
+    "filter_nutrition": "पोषण",
+    "filter_user": "म्हजीं सबमिशन"
+  },
+  "schemes": {
+    "title": "सरकारी येवजणी आनी संसाधनां",
+    "subtitle": "भलायकी आनी कुटूंब कल्याण मंत्रालय (MoHFW) आनी MWCD कडल्यान अधिकृत आदार मेळयात."
+  },
+  "insights": {
+    "title": "म्हायती आनी ब्लॉग",
+    "subtitle": "खऱ्यो काणयो आनी तज्ञांचो सल्लो."
+  },
+  "impact": {
+    "title": "आमचो प्रभाव",
+    "reached": "बायलांमेरेन पावले",
+    "questions": "प्रस्नांच्यो जापो दिल्यो",
+    "regions": "प्रभावीत राज्यां",
+    "urban": "शहरी वाठार",
+    "rural": "ग्रामीण वाठार"
+  },
+  "team": {
+    "title": "पंगडाक मेळात",
+    "founder": "संस्थापक",
+    "tech": "तंत्रज्ञान फुडारी",
+    "health": "भलायकी सल्लगार"
+  },
+  "footer": {
+    "about": "MAA by Rigel बद्दल",
+    "contact": "आमच्याक संपर्क करात",
+    "disclaimer": "हें प्लॅटफॉर्म शिक्षणीक म्हायती दिता आनी हो वैजकी सल्ल्याक पर्याय न्हय.",
+    "privacy": "तुमची गुप्तताय म्हत्वाची आसा. आमी तुमचो वैयक्तीक डेटा खंयच्याच सर्व्हराचेर ट्रॅक वा स्टोअर करिनांत."
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}

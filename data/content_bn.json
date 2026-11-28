@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "হোম",
+    "learn": "জানুন",
+    "tracker": "ট্র্যাকার",
+    "qa": "প্রশ্নোত্তর",
+    "schemes": "স্কিম",
+    "insights": "ব্লগ",
+    "impact": "প্রভাব",
+    "research": "ডেটা এবং গবেষণা",
+    "team": "দল"
+  },
+  "hero": {
+    "badge": "🌸 নিরাপদ · ব্যক্তিগত · ক্ষমতায়ন",
+    "headline": "সচেতনতা ও যত্নের মাধ্যমে নারীদের ক্ষমতায়ন",
+    "subtext": "শিখতে, ট্র্যাক করতে এবং সংযোগ করার জন্য একটি নিরাপদ, ব্যক্তিগত স্থান। বিশ্ব স্বাস্থ্য সংস্থা (WHO) এবং ভারত সরকারের সম্পদ দ্বারা সমর্থিত।",
+    "cta_track": "পিরিয়ড ট্র্যাক করুন",
+    "cta_ask": "প্রশ্ন জিজ্ঞাসা করুন",
+    "cta_learn": "আরও জানুন",
+    "tagline": "💜 আপনি একা নন।"
+  },
+  "learn": {
+    "title": "ঋতুস্রাব স্বাস্থ্য শিক্ষা",
+    "subtitle": "বিশ্ব স্বাস্থ্য সংস্থার (WHO) মতে, ঋতুস্রাব স্বাস্থ্য যৌন ও প্রজনন স্বাস্থ্যের একটি অবিচ্ছেদ্য অঙ্গ।",
+    "source_who": "সূত্র: WHO ফ্যাক্ট শিট",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "চক্রের মূল কথা",
+    "basics_content": "একটি ঋতুস্রাব চক্র সাধারণত ২১ থেকে ৩৫ দিন স্থায়ী হয়। এটি একটি স্বাভাবিক প্রক্রিয়া।",
+    "hygiene_title": "পরিচ্ছন্নতা অভ্যাস",
+    "hygiene_content": "সংক্রমণ রোধ করতে প্রতি ৪-৬ ঘন্টা পর পর প্যাড পরিবর্তন করুন। পরিষ্কার জল এবং হালকা সাবান দিয়ে ধুয়ে নিন।",
+    "myths_title": "ভুল ধারণা বনাম বাস্তব",
+    "myths_content": "ভুল ধারণা: পিরিয়ডের সময় চুল ধোয়া উচিত নয়। বাস্তব: ব্যক্তিগত পরিচ্ছন্নতা অত্যন্ত গুরুত্বপূর্ণ এবং স্নান করা সম্পূর্ণ নিরাপদ।",
+    "nutrition_title": "পুষ্টির টিপস",
+    "nutrition_content": "পালং শাক এবং ডালের মতো আয়রন সমৃদ্ধ খাবার রক্তাল্পতা রোধে সাহায্য করে। ব্যথা কমাতে হাইড্রেটেড থাকুন।"
+  },
+  "tracker": {
+    "title": "ব্যক্তিগত পিরিয়ড ট্র্যাকার",
+    "subtitle": "আপনার ডিভাইসে স্থানীয়ভাবে আপনার চক্র ট্র্যাক করুন। আপনার ডেটা কখনও আপনার ফোন ছাড়বে না।",
+    "last_period_label": "শেষ পিরিয়ডের প্রথম দিন:",
+    "cycle_length_label": "গড় চক্রের দৈর্ঘ্য (দিন):",
+    "calculate_btn": "হিসাব করুন",
+    "next_period": "পরবর্তী পিরিয়ড",
+    "fertile_window": "আনুমানিক উর্বর সময়সীমা",
+    "days_away": "দিন বাকি",
+    "reset_btn": "ডেটা রিসেট করুন",
+    "today_btn": "আজ",
+    "detailed_forecast": "বিস্তারিত পূর্বাভাস তালিকা",
+    "search_placeholder": "অনুসন্ধান (যেমন জুলাই २०२८, ডিম্বস্ফোটন)...",
+    "col_date": "তারিখ",
+    "col_weekday": "বার",
+    "col_cycle_day": "চক্র দিন",
+    "col_status": "অবস্থা",
+    "prev_btn": "পূর্ববর্তী",
+    "next_btn": "পরবর্তী",
+    "import_btn": "ডেটা ইম্পোর্ট",
+    "export_btn": "ডেটা এক্সপোর্ট",
+    "print_title": "মা মাসিক স্বাস্থ্য রিপোর্ট",
+    "print_subtitle": "তৈরি করা ক্লিনিকাল রোগী রিপোর্ট • গোপনীয়ভাবে ক্লায়েন্ট-সাইডে প্রস্তুত",
+    "cycle_history_title": "ঋতুচক্রের দৈর্ঘ্যের ইতিহাস",
+    "cycle_history_subtitle": "সময়ের সাথে সাথে আপনার ঋতুচক্রের ধারাবাহিকতা এবং দৈর্ঘ্য ট্র্যাক করুন।",
+    "cycle_history_empty": "আপনার ঋতুচক্রের ইতিহাসের চার্ট দেখতে দয়া করে উপরের ক্যালেন্ডারে কমপক্ষে দুটি ঋতুস্রাব লগ করুন।",
+    "symptom_correlation_title": "লক্ষণ সহসম্পর্ক ড্যাশবোর্ড",
+    "symptom_correlation_subtitle": "আপনার ঋতুচক্রের বিভিন্ন ধাপে কোন কোন লক্ষণ সবচেয়ে বেশি দেখা যায় তা দেখুন।",
+    "symptom_correlation_empty": "আপনার লক্ষণের ধরণ দেখতে কুইক লগ বা ক্যালেন্ডার ব্যবহার করে লক্ষণগুলি লগ করুন।",
+    "generate_report_btn": "ডাক্তার রিপোর্ট তৈরি করুন",
+    "clinical_report_title": "মা ঋতুস্রাব স্বাস্থ্য ক্লিনিক্যাল রিপোর্ট",
+    "clinical_report_subtitle": "চিকিৎসকের পরামর্শের জন্য ডিভাইসে গোপনীয়ভাবে প্রস্তুত",
+    "confidential_badge": "রোগীর তথ্য গোপনীয়",
+    "patient_info": "রোগীর তথ্য",
+    "age": "বয়স",
+    "height": "উচ্চতা",
+    "weight": "ওজন",
+    "bmi": "হিসাবকৃত বিএমআই (BMI)",
+    "generated_on": "তৈরির তারিখ",
+    "cycle_stats": "ঋতুচক্রের মূল পরিসংখ্যান",
+    "avg_cycle_len": "গড় ঋতুচক্রের দৈর্ঘ্য",
+    "avg_flow_len": "গড় ঋতুস্রাবের সময়কাল",
+    "cycle_regularity": "ঋতুচক্রের নিয়মিততার স্কোর",
+    "symptom_frequency_distribution": "লক্ষণ পর্যায় ফ্রিকোয়েন্সি বিন্যাস",
+    "heatmap_print_desc": "ঋতুচক্রের বিভিন্ন পর্যায়ে লক্ষণের উপস্থিতি প্রদর্শন করে (প্রতিটি লক্ষণ বিভাগের মধ্যে স্বাভাবিক শতাংশ)।",
+    "last_six_cycles": "ঋতুচক্রের সময়কালের ইতিহাস",
+    "three_month_forecast": "তিন মাসের ক্লিনিক্যাল পূর্বাভাস",
+    "print_footer_note": "মা ঋতুস্রাব স্বাস্থ্য ট্র্যাকার একটি ক্লায়েন্ট-সাইড স্বাস্থ্য সরঞ্জাম। সমস্ত তথ্য সম্পূর্ণরূপে স্থানীয় এবং গোপনীয় থাকে। এই রিপোর্টটি আপনার ডাক্তারের সাথে শেয়ার করা চিকিৎসকের পরামর্শে সহায়ক হতে পারে।",
+    "days": "দিন",
+    "regularity_highly_regular": "অত্যন্ত নিয়মিত",
+    "regularity_regular": "নিয়মিত",
+    "regularity_irregular": "অত্যন্ত অনিয়মিত",
+    "symptom_cramps": "পেটে টান (Cramps)",
+    "symptom_headache": "মাথাব্যথা",
+    "symptom_bloating": "পেট ফাঁপা (Bloating)",
+    "symptom_fatigue": "ক্লান্তি",
+    "symptom_happy": "খুশি",
+    "symptom_sad": "বিষণ্ণ",
+    "quick_log_title": "আজকের দ্রুত লগ",
+    "save_symptoms": "লক্ষণ সংরক্ষণ করুন",
+    "symptoms_saved_msg": "লক্ষণ সফলভাবে সংরক্ষিত হয়েছে!"
+  },
+  "qa": {
+    "title": "বেনামী প্রশ্নোত্তর",
+    "subtitle": "নিরাপদে যেকোনো কিছু জিজ্ঞাসা করুন। লগইনের প্রয়োজন নেই।",
+    "placeholder": "আপনার প্রশ্ন এখানে টাইপ করুন...",
+    "category_general": "সাধারণ",
+    "category_hygiene": "পরিচ্ছন্নতা",
+    "category_health": "স্বাস্থ্য",
+    "category_nutrition": "পুষ্টি",
+    "category_emotional": "আবেগগত",
+    "submit_btn": "বেনামে জমা দিন",
+    "demo_answer": "ডেমো উত্তর",
+    "time_ago": "এইমাত্র",
+    "filter_all": "সব",
+    "filter_general": "সাধারণ",
+    "filter_hygiene": "পরিচ্ছন্নতা",
+    "filter_health": "স্বাস্থ্য",
+    "filter_nutrition": "পুষ্টি",
+    "filter_user": "আমার প্রশ্ন"
+  },
+  "schemes": {
+    "title": "সরকারি স্কিম ও সংস্থান",
+    "subtitle": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (MoHFW) এবং MWCD থেকে সরকারি সহায়তা পান।"
+  },
+  "insights": {
+    "title": "ইনসাইটস ও ব্লগ",
+    "subtitle": "বাস্তব গল্প এবং বিশেষজ্ঞের পরামর্শ।"
+  },
+  "impact": {
+    "title": "আমাদের প্রভাব",
+    "reached": "পৌঁছানো নারী",
+    "questions": "উত্তর দেওয়া প্রশ্ন",
+    "regions": "প্রভাবিত রাজ্য",
+    "urban": "শহরে পৌঁছানো",
+    "rural": "গ্রামে পৌঁছানো"
+  },
+  "team": {
+    "title": "দলের সাথে পরিচিত হন",
+    "founder": "প্রতিষ্ঠাতা ও দূরদর্শী",
+    "tech": "প্রযুক্তি প্রধান",
+    "health": "স্বাস্থ্য উপদেষ্টা"
+  },
+  "footer": {
+    "about": "মা বাই রিগেল সম্পর্কে",
+    "contact": "যোগাযোগ করুন",
+    "disclaimer": "এই প্ল্যাটফর্ম শিক্ষামূলক তথ্য প্রদান করে এবং চিকিৎসা পরামর্শের বিকল্প নয়।",
+    "privacy": "আপনার গোপনীয়তা গুরুত্বপূর্ণ। আমরা কোনও সার্ভারে আপনার ব্যক্তিগত ডেটা ট্র্যাক বা সংরক্ষণ করি না।"
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}

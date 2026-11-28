@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "ओड़ाक्",
+    "learn": "चेमेद्",
+    "tracker": "ट्रेकर",
+    "qa": "कुकली-तेलआ",
+    "schemes": "योजना को",
+    "insights": "बाडाय",
+    "impact": "ओरसोङ्",
+    "research": "डाटा आर सेन्द्रा",
+    "team": "दोल्"
+  },
+  "hero": {
+    "badge": "🌸 निरापोद् · निज · दाड़ेयाम",
+    "headline": "चेङ्घा आर जोतोन ते कुड़ी को दाड़ेयाम आकोवा",
+    "subtext": "चेमेद्, ट्रेक्, आर जोड़ाव लागीद् मिद् निरापोद्, निज जागा। WHO गाईडलाईन आर भारत सोरकार रेयाक् रिसोर्स ते सोहोद्।",
+    "cta_track": "पेरियड ट्रेक् मे",
+    "cta_ask": "कुकली कुली मे",
+    "cta_learn": "आरो बाडाय मे",
+    "tagline": "💜 आम एस्का़र दोम बाङ् काना।"
+  },
+  "learn": {
+    "title": "पेरियड होड़मो सावा़र सेचेद्",
+    "subtitle": "वर्ल्ड हेल्थ ओर्गानाइजेशन (WHO) लेकाते, पेरियड होड़मो सावा़र दो सेक्शुअल आर रिप्रॉडक्टिभ हेल्थ आर राईट्स रेयाक् मिद् गोरोब हाटिञ् काना।",
+    "source_who": "सोर्स: WHO फेक्ट शीट",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "साईकेल रेयाक् बेसीक्",
+    "basics_content": "मिद् पेरियड साईकेल आसा़ल ते २१ खोन ३५ महा हाबीच् ताहेंना। नोवा दो मिद् सा़री बोदोल काना जाहाँ रे यूटेरस आक् भित्री पर्दा गिडीया।",
+    "hygiene_title": "साफा ताहेन् नेयाम",
+    "hygiene_content": "बीमार खोन बाञ्चाव लागीद् जोतो ४-६ घाण्टा रे आम आक् पेड से टेम्पोन बोदोल मे। साफा दाक् आर हालका साबुन ते बाहरे रेयाक् बोदोल मे।",
+    "myths_title": "एड़े आर सा़री",
+    "myths_content": "एड़े: पेरियड जोखोच् आम उप बाङ् सोपोद् लाक्ती। सा़री: निज साफा ताहेन् का़मी रेयाक्, आर गोसो/उप सोपोद् पुरा निरापोद् काना।",
+    "nutrition_title": "जोम् ञु सुझव",
+    "nutrition_content": "पालोङ् आर दा़ल् लेकान आयरन ते पेरेच् जोम ञु मा़या़म् कोमोव् खोन बाञ्चावा। हासो कोमाव लागीद् दाक् ञु मे।"
+  },
+  "tracker": {
+    "title": "निज पेरियड ट्रेकर",
+    "subtitle": "आम आक् डिभाईस रे आम आक् साईकेल ट्रेक् मे। आम आक् डाटा आम आक् फोन खोन बाहरे बाङ् चालाक् आ।",
+    "last_period_label": "मुचा़द् पेरियड रेयाक् पा़हिल महा:",
+    "cycle_length_label": "एभारेज साईकेल जिलिञ् (महा):",
+    "calculate_btn": "लेखा मे",
+    "next_period": "हिजुक् पेरियड",
+    "fertile_window": "अनुमानित फरटाईल विन्डो",
+    "days_away": "महा बाकोवा",
+    "reset_btn": "डाटा रिसेट मे",
+    "today_btn": "तेहेᱧ",
+    "detailed_forecast": "ᱵᱤᱥᱛᱟᱨ ᱟᱱᱫᱟᱡᱽ ᱛᱟᱞᱠᱟ",
+    "search_placeholder": "ᱥᱮᱸᱫᱽᱨᱟᱭ (ᱞᱮᱠᱟᱛᱮ Jul 2028)...",
+    "col_date": "ᱢᱟᱹᱦᱤᱛ",
+    "col_weekday": "ᱢᱟᱦᱟᱸ",
+    "col_cycle_day": "ᱟᱹᱪᱩᱨ ᱢᱟᱦᱟᱸ",
+    "col_status": "ᱦᱟᱞᱚᱛ",
+    "prev_btn": "ᱞᱟᱦᱟ ᱛᱮᱭᱟᱜ",
+    "next_btn": "ᱛᱟᱭᱚᱢ ᱛᱮᱭᱟᱜ",
+    "import_btn": "ᱰᱟᱴᱟ ᱟᱹᱜᱩᱭ",
+    "export_btn": "ᱰᱟᱴᱟ ᱵᱟᱦᱮᱨ",
+    "print_title": "ᱢᱟ ᱢᱟᱦᱟᱣᱟᱨᱤ ᱞᱟᱭ ᱦᱚᱲᱢᱚ ᱨᱤᱯᱚᱨᱴ",
+    "print_subtitle": "ᱵᱮᱱᱟᱣ ᱟᱠᱟᱱ ᱠᱞᱤᱱᱤᱠᱮᱞ ᱨᱩᱜᱤ ᱨᱤᱯᱚᱨᱴ • ᱩᱠᱩ ᱛᱮ ᱞᱚᱠᱮᱞ ᱵᱮᱱᱟᱣ",
+    "cycle_history_title": "Cycle Length History",
+    "cycle_history_subtitle": "Track your menstrual cycle consistency and lengths over time.",
+    "cycle_history_empty": "Please log at least two periods in the calendar above to see your cycle history chart.",
+    "symptom_correlation_title": "Symptom Correlation Dashboard",
+    "symptom_correlation_subtitle": "See which symptoms occur most frequently during different phases of your cycle.",
+    "symptom_correlation_empty": "Log symptoms using the Quick Log or Calendar to visualize your symptom patterns.",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "गुपुत कुकली-तेलआ",
+    "subtitle": "निरापोद् ते जाहाँनाक् गे कुली मे। लोगिन बाङ् लाक्ती।",
+    "placeholder": "आम आक् कुकली नोन्डे ताईप मे...",
+    "category_general": "साधारण",
+    "category_hygiene": "साफा",
+    "category_health": "होड़मो सावा़र",
+    "category_nutrition": "जोम् ञु",
+    "category_emotional": "भावनात्मक",
+    "submit_btn": "गुपुत ते जामा मे",
+    "demo_answer": "तेलआ",
+    "time_ago": "नितोक् गे",
+    "filter_all": "ᱡᱚᱛᱚ",
+    "filter_general": "ᱥᱟᱫᱷᱟᱨᱚᱱ",
+    "filter_hygiene": "ᱥᱟᱯᱷᱟ",
+    "filter_health": "ᱦᱚᱲᱢᱚ",
+    "filter_nutrition": "ᱡᱚᱢᱟᱜ",
+    "filter_user": "ᱤᱧᱟᱹᱜ ᱥᱟᱵᱽᱢᱤᱥᱟᱱ"
+  },
+  "schemes": {
+    "title": "सोरकार योजना आर रिसोर्स",
+    "subtitle": "मिनिस्ट्री ओफ हेल्थ एण्ड फेमिली वेलफेयर (MoHFW) आर MWCD खोन ओफिसियल सोहोद् ञाम मे।"
+  },
+  "insights": {
+    "title": "बाडाय आर ब्लोग",
+    "subtitle": "सा़री काथा आर एक्सपार्ट सुझव।"
+  },
+  "impact": {
+    "title": "आलेयाक् ओरसोङ्",
+    "reached": "कुड़ी को ठेन् सेटेर्",
+    "questions": "कुकली तेलआ एम् अकादा",
+    "regions": "ओरसोङ् आकान पनोत को",
+    "urban": "बाजार सेटेर्",
+    "rural": "आतो सेटेर्"
+  },
+  "team": {
+    "title": "दोल् सालाक् ञापाम",
+    "founder": "बुनियाद",
+    "tech": "टेक्नोलोजी लिड",
+    "health": "होड़मो सावा़र एडभाईजार"
+  },
+  "footer": {
+    "about": "MAA by Rigel बाबत",
+    "contact": "आले सालाक् जोगाजोग मे",
+    "disclaimer": "नोवा प्लेटफार्म सेचेद् जानकारी एमा, आर नोवा दो मेडीकेल सुझव रेयाक् बोदोल बाङ् काना।",
+    "privacy": "आम आक् निज बाडाय लाक्ती। आले आम आक् निज डाटा जाहाँ सर्भार रे बाले ट्रेक् से स्टोर एदा।"
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}

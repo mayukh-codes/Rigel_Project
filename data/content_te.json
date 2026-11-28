@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "హోమ్",
+    "learn": "నేర్చుకోండి",
+    "tracker": "ట్రాకర్",
+    "qa": "ప్రశ్నోత్తరాలు",
+    "schemes": "పథకాలు",
+    "insights": "వివరాలు",
+    "impact": "ప్రభావం",
+    "research": "డేటా & పరిశోధన",
+    "team": "బృందం"
+  },
+  "hero": {
+    "badge": "🌸 సురక్షితం · గోప్యం · సాధికారత",
+    "headline": "అవగాహన మరియు సంరక్షణ ద్వారా మహిళా సాధికారత",
+    "subtext": "నేర్చుకోవడానికి, ట్రాక్ చేయడానికి ఒక సురక్షితమైన ప్రదేశం. WHO మార్గదర్శకాలు మరియు భారత ప్రభుత్వ వనరుల మద్దతుతో.",
+    "cta_track": "పీరియడ్ ట్రాక్ చేయండి",
+    "cta_ask": "ప్రశ్న అడగండి",
+    "cta_learn": "మరింత తెలుసుకోండి",
+    "tagline": "💜 మీరు ఒంటరి కాదు."
+  },
+  "learn": {
+    "title": "ఋతుచక్ర ఆరోగ్య విద్య",
+    "subtitle": "ప్రపంచ ఆరోగ్య సంస్థ (WHO) ప్రకారం, ఋతుచక్ర ఆరోగ్యం అనేది లైంగిక మరియు పునరుత్పత్తి ఆరోగ్య హక్కులలో ఒక ముఖ్యమైన భాగం.",
+    "source_who": "మూలం: WHO ఫ్యాక్ట్ షీట్",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "చక్రం బేసిక్స్",
+    "basics_content": "ఒక ఋతుచక్రం సాధారణంగా 21 నుండి 35 రోజుల వరకు ఉంటుంది. ఇది గర్భాశయం తన పొరను తొలగించే సహజ ప్రక్రియ.",
+    "hygiene_title": "పరిశుభ్రత పద్ధతులు",
+    "hygiene_content": "ఇన్ఫెక్షన్లను నివారించడానికి ప్రతి 4-6 గంటలకు మీ ప్యాడ్ లేదా టాంపన్‌ను మార్చండి. శుభ్రమైన నీరు మరియు తేలికపాటి సబ్బుతో బయట కడగాలి.",
+    "myths_title": "అపోహలు మరియు వాస్తవాలు",
+    "myths_content": "అపోహ: మీ పీరియడ్స్ సమయంలో మీరు తలస్నానం చేయకూడదు. వాస్తవం: వ్యక్తిగత పరిశుభ్రత చాలా ముఖ్యం, మరియు స్నానం చేయడం/తలస్నానం చేయడం పూర్తిగా సురక్షితం.",
+    "nutrition_title": "పోషకాహార చిట్కాలు",
+    "nutrition_content": "బచ్చలికూర మరియు కాయధాన్యాలు వంటి ఇనుము అధికంగా ఉండే ఆహారాలు రక్త నష్టాన్ని భర్తీ చేయడంలో సహాయపడతాయి. నొప్పులను తగ్గించడానికి హైడ్రేటెడ్‌గా ఉండండి."
+  },
+  "tracker": {
+    "title": "ప్రైవేట్ పీరియడ్ ట్రాకర్",
+    "subtitle": "మీ పరికరంలో మీ చక్రాన్ని స్థానికంగా ట్రాక్ చేయండి. మీ డేటా ఎప్పటికీ మీ ఫోన్‌ను విడిచి వెళ్ళదు.",
+    "last_period_label": "చివరి పీరియడ్ యొక్క మొదటి రోజు:",
+    "cycle_length_label": "సగటు చక్రం పొడవు (రోజులు):",
+    "calculate_btn": "లెక్కించు",
+    "next_period": "తదుపరి పీరియడ్",
+    "fertile_window": "అంచనా వేయబడిన ఫెర్టైల్ విండో",
+    "days_away": "రోజుల సమయం ఉంది",
+    "reset_btn": "డేటాను రీసెట్ చేయండి",
+    "today_btn": "నేడు",
+    "detailed_forecast": "వివరణాత్మక సూచన పట్టిక",
+    "search_placeholder": "వెతకండి (ఉదా. Jul 2028, అండోత్పత్తి)...",
+    "col_date": "తేదీ",
+    "col_weekday": "వారం",
+    "col_cycle_day": "చక్రం రోజు",
+    "col_status": "స్థితి",
+    "prev_btn": "మునుపటి",
+    "next_btn": "తదుపరి",
+    "import_btn": "డేటాను ఇంపోర్ట్ చేయండి",
+    "export_btn": "డేటాను ఎక్స్‌పోర్ట్ చేయండి",
+    "print_title": "మా రుతుచక్ర ఆరోగ్య నివేదిక",
+    "print_subtitle": "సృష్టించబడిన క్లినికల్ రోగి నివేదిక • క్లయింట్-సైడ్‌లో అత్యంత గోప్యంగా సిద్ధం చేయబడింది",
+    "cycle_history_title": "ఋతు చక్ర వ్యవధి చరిత్ర",
+    "cycle_history_subtitle": "కాలక్రమేణా మీ బహిష్టు చక్రం యొక్క స్థిరత్వాన్ని మరియు వ్యవధులను ట్రాక్ చేయండి।",
+    "cycle_history_empty": "మీ చక్ర చరిత్ర చార్టును చూడటానికి దయచేసి పైన ఉన్న క్యాలెండర్‌లో కనీసం రెండు బహిష్టులను నమోదు చేయండి।",
+    "symptom_correlation_title": "లక్షణాల పరస్పర సంబంధ డాష్‌బోర్డ్",
+    "symptom_correlation_subtitle": "మీ చక్రంలోని వివిధ దశల్లో ఏ ఏ లక్షణాలు ఎక్కువగా కనిపిస్తాయో చూడండి।",
+    "symptom_correlation_empty": "మీ లక్షణాల సరళిని చూడటానికి క్విక్ లాగ్ లేదా క్యాలెండర్ ఉపయోగించి లక్షణాలను నమోదు చేయండి।",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "అనామక ప్రశ్నోత్తరాలు",
+    "subtitle": "సురక్షితంగా ఏదైనా అడగండి. లాగిన్ అవసరం లేదు.",
+    "placeholder": "మీ ప్రశ్నను ఇక్కడ టైప్ చేయండి...",
+    "category_general": "సాధారణం",
+    "category_hygiene": "పరిశుభ్రత",
+    "category_health": "ఆరోగ్యం",
+    "category_nutrition": "పోషకాహారం",
+    "category_emotional": "భావోద్వేగ",
+    "submit_btn": "అనామకంగా సమర్పించండి",
+    "demo_answer": "సమాధానం",
+    "time_ago": "ఇప్పుడే",
+    "filter_all": "అన్నీ",
+    "filter_general": "సాధారణ",
+    "filter_hygiene": "పరిశుభ్రత",
+    "filter_health": "ఆరోగ్యం",
+    "filter_nutrition": "పోషకాహారం",
+    "filter_user": "నా ప్రశ్నలు"
+  },
+  "schemes": {
+    "title": "ప్రభుత్వ పథకాలు & వనరులు",
+    "subtitle": "ఆరోగ్య మరియు కుటుంబ సంక్షేమ మంత్రిత్వ శాఖ (MoHFW) & MWCD నుండి అధికారిక మద్దతును యాక్సెస్ చేయండి."
+  },
+  "insights": {
+    "title": "అంతర్దృష్టులు & బ్లాగ్",
+    "subtitle": "నిజమైన కథనాలు మరియు నిపుణుల సలహా."
+  },
+  "impact": {
+    "title": "మా ప్రభావం",
+    "reached": "మహిళలకు చేరువైంది",
+    "questions": "సమాధానం ఇచ్చిన ప్రశ్నలు",
+    "regions": "ప్రభావిత రాష్ట్రాలు",
+    "urban": "పట్టణ చేరుకోలు",
+    "rural": "గ్రామీణ చేరుకోలు"
+  },
+  "team": {
+    "title": "బృందాన్ని కలవండి",
+    "founder": "వ్యవస్థాపకుడు",
+    "tech": "టెక్నాలజీ లీడ్",
+    "health": "ఆరోగ్య సలహాదారు"
+  },
+  "footer": {
+    "about": "MAA by Rigel గురించి",
+    "contact": "మమ్మల్ని సంప్రదించండి",
+    "disclaimer": "ఈ ప్లాట్‌ఫారమ్ విద్యా సమాచారాన్ని అందిస్తుంది మరియు ఇది వైద్య సలహాకు ప్రత్యామ్నాయం కాదు.",
+    "privacy": "మీ గోప్యత ముఖ్యం. మేము మీ వ్యక్తిగత డేటాను ఏ సర్వర్‌లోనూ ట్రాక్ చేయము లేదా నిల్వ చేయము."
+  },
+  "hygiene_kit": {
+    "title": "హైజీన్ కిట్‌లో ఏముంటుంది?",
+    "subtitle": "రుతుచక్ర ఆరోగ్యానికి మద్దతుగా గ్రామీణ పాఠశాలల్లో పంపిణీ చేసే నిత్యావసర వస్తువులు."
+  },
+  "teacher_corner": {
+    "title": "పాఠశాల & ఉపాధ్యాయుల కార్నర్",
+    "subtitle": "విద్యార్థులకు మద్దతు ఇవ్వడానికి ఉపాధ్యాయుల కొరకు వనరులు మరియు మార్గదర్శకాలు."
+  },
+  "myth_quiz": {
+    "title": "అపోహ vs వాస్తవం",
+    "subtitle": "సత్యాన్ని తెలుసుకోవడానికి క్లిక్ చేయండి."
+  },
+  "ministry": {
+    "title": "మహిళా శిశు అభివృద్ధి మంత్రిత్వ శాఖ",
+    "subtitle": "మహిళల ఆరోగ్యం, భద్రత మరియు సాధికారత కోసం అధికారిక భారత ప్రభుత్వ పథకాలు."
+  },
+  "research": {
+    "title": "పరిశోధన అంతర్దృష్టులు",
+    "subtitle": "రుతుచక్ర సమానత్వంపై ప్రచురితమైన పబ్లిక్ హెల్త్ నివేదికల నుండి ముఖ్యమైన ఫలితాలు."
+  }
+}

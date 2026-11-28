@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Maa by Rigel</title>
+  <link rel="stylesheet" href="styles.css?v=25">
+  <style>
+    body {
+      background-color: var(--color-bg);
+      font-family: var(--font-family);
+    }
+
+    .blog-article {
+      max-width: 800px;
+      margin: 120px auto var(--space-16) auto;
+      background: #fff;
+      padding: var(--space-8);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--red-200);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: var(--space-6);
+      color: var(--color-text-muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      
+    }
+
+    .back-link:hover {
+      color: var(--color-crimson);
+    }
+
+    #blog-image {
+
+      width: 100%;
+      height: auto;
+      max-height: 450px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      margin-bottom: var(--space-6);
+    }
+
+    #blog-title {
+      color: var(--color-crimson);
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      margin-bottom: var(--space-6);
+      line-height: 1.2;
+    }
+
+    #blog-content {
+      line-height: 1.8;
+      color: var(--color-text);
+      font-size: 1.1rem;
+    }
+
+    #blog-content p {
+      margin-bottom: 1.5rem;
+    }
+
+    #blog-content h3 {
+      color: var(--color-crimson);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      font-family: var(--font-display);
+    }
+
+    #blog-content blockquote {
+      border-left: 4px solid var(--color-crimson);
+      margin: 2rem 0;
+      font-style: italic;
+      color: var(--red-900);
+      font-size: 1.25rem;
+      background: var(--red-50);
+      padding: 1.5rem;
+      border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+    }
+
+    #blog-content ul {
+      margin-bottom: 1.5rem;
+      padding-left: 2rem;
+    }
+
+    #blog-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .drop-cap::first-letter {
+      float: left;
+      font-size: 3.5rem;
+      line-height: 0.8;
+      font-weight: 700;
+      color: var(--color-crimson);
+      margin-right: 0.5rem;
+      margin-top: 0.2rem;
+      font-family: var(--font-display);
+    }
+
+    .loading-state,
+    .error-state {
+      text-align: center;
+      padding: var(--space-16) 0;
+    }
+
+    .error-state {
+      display: none;
+    }
+  </style>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header id="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <img src="media/Rigel%20Logo.png" alt="Rigel Logo" style="height: 64px; width: auto; object-fit: contain;">
+      </a>
+      <nav id="desktop-nav">
+        <ul>
+          <li><a href="index.html">← Back to Home</a></li>
+          <li><a href="https://rzp.io/rzp/maa-donation" target="_blank" style="color: var(--color-crimson); font-weight: 800;"><i data-lucide="heart"></i> Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="blog-article container">
+      <a href="blog.html" id="back-to-home-link" class="back-link">← Back to All Blogs</a>
+
+      <div id="loading" class="loading-state">
+        <h2>Loading...</h2>
+      </div>
+
+      <div id="error-msg" class="error-state">
+        <h2 style="color: var(--color-crimson);">Article Not Found</h2>
+        <p>The blog post you're looking for doesn't exist or has been removed.</p>
+        <a href="blog.html" class="btn btn-primary" style="margin-top: 1rem;">View All Blogs</a>
+      </div>
+
+      <!-- Single Blog View -->
+      <div id="blog-container" style="display: none;">
+        <img id="blog-image" src="" alt="Blog Cover">
+        <h1 id="blog-title"></h1>
+        <div id="blog-content"></div>
+      </div>
+
+      <!-- All Blogs List View -->
+      <div id="all-blogs-container" style="display: none; padding-top: 2rem;">
+        <div style="background: var(--gradient-hero); border-radius: var(--radius-xl); padding: var(--space-12) var(--space-6); text-align: center; margin-bottom: var(--space-12); position: relative; overflow: hidden; box-shadow: var(--shadow-sm);">
+          <div style="position: relative; z-index: 2;">
+            <span class="hero__badge"><i data-lucide="book-open"></i> Knowledge Hub</span>
+            <h1 style="color: var(--red-800); font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: var(--space-3); line-height: 1.1;">Research &amp; Stories</h1>
+            <p style="color: var(--color-text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Explore deep dives, fieldwork insights, and expert advice on menstrual health, hygiene, and policy.</p>
+          </div>
+          <div style="position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: rgba(255, 71, 87, 0.05); border-radius: 50%; z-index: 1;"></div>
+          <div style="position: absolute; bottom: -50px; left: -50px; width: 150px; height: 150px; background: rgba(255, 160, 122, 0.05); border-radius: 50%; z-index: 1;"></div>
+        </div>
+        
+        <div id="all-blogs-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--space-8);">
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer id="site-footer" style="background:var(--red-900); padding:3rem 0 1.5rem 0; color:var(--red-100);">
+    <div class="container" style="text-align: center;">
+      <p class="copyright">&copy; 2025 Maa by Rigel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      // Use hash for routing (e.g., blog.html#1) because some local dev servers
+      // drop query parameters during URL rewrites.
+      const hashString = window.location.hash.substring(1);
+      const blogId = parseInt(hashString);
+
+      const loadingDiv = document.getElementById('loading');
+      const errorDiv = document.getElementById('error-msg');
+      const containerDiv = document.getElementById('blog-container');
+      const allBlogsDiv = document.getElementById('all-blogs-container');
+      const allBlogsGrid = document.getElementById('all-blogs-grid');
+      const backLink = document.getElementById('back-to-home-link');
+
+      try {
+        const response = await fetch('data/blog.json');
+        if (!response.ok) throw new Error('Failed to fetch blogs');
+
+        const blogs = await response.json();
+
+        // If no ID is provided, show ALL blogs
+        if (!blogId || isNaN(blogId)) {
+          backLink.style.display = 'none'; // Hide back link on main listing
+
+          allBlogsGrid.innerHTML = blogs.map(blog => `
+            <a href="blog.html#${blog.id}" onclick="setTimeout(() => window.location.reload(), 50)" class="card glassmorphism-card" style="text-align: left; text-decoration: none; display: flex; flex-direction: column; padding: var(--space-5);">
+              <div style="overflow: hidden; border-radius: var(--radius-md); margin-bottom: var(--space-4);">
+                <img src="${blog.image}" alt="${blog.title}" style="width: 100%; height: 220px; object-fit: cover; transition: transform 0.4s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+              </div>
+              <h3 style="color: var(--red-800); margin-bottom: 0.8rem; font-family: var(--font-display); font-size: 1.3rem; line-height: 1.3;">${blog.title}</h3>
+              <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; flex-grow: 1; line-height: 1.6;">${blog.excerpt}</p>
+              <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--color-crimson); font-size: 0.9rem; margin-top: auto;">
+                Read Article <span style="font-size: 1.2rem;"><i data-lucide="arrow-right"></i></span>
+              </div>
+            </a>
+          `).join('');
+
+          loadingDiv.style.display = 'none';
+          allBlogsDiv.style.display = 'block';
+          return;
+        }
+
+        // Show specific blog
+        const blog = blogs.find(b => b.id === blogId);
+
+        if (!blog) {
+          loadingDiv.style.display = 'none';
+          errorDiv.style.display = 'block';
+          return;
+        }
+
+        // Populate content
+        document.title = `${blog.title} | Maa by Rigel`;
+        document.getElementById('blog-image').src = blog.image;
+        document.getElementById('blog-image').alt = blog.title;
+        document.getElementById('blog-title').textContent = blog.title;
+        document.getElementById('blog-content').innerHTML = blog.content;
+
+        loadingDiv.style.display = 'none';
+        containerDiv.style.display = 'block';
+      } catch (error) {
+        console.error('Error loading blog:', error);
+        loadingDiv.style.display = 'none';
+        errorDiv.style.display = 'block';
+      }
+    });
+  </script>
+  <script>lucide.createIcons();</script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "Home",
+    "learn": "Learn",
+    "tracker": "Tracker",
+    "qa": "Q&A",
+    "schemes": "Schemes",
+    "insights": "Insights",
+    "impact": "Impact",
+    "research": "Data & Research",
+    "team": "Team"
+  },
+  "hero": {
+    "badge": "\ud83c\udf38 Safe \u00b7 Private \u00b7 Empowering",
+    "headline": "\"Empowering Women Through Awareness & Care\"",
+    "subtext": "A safe, private space to learn, track, and connect. Backed by WHO guidelines and Government of India resources.",
+    "cta_track": "Track Period",
+    "cta_ask": "Ask a Question",
+    "cta_learn": "Learn More",
+    "tagline": "\ud83d\udc9c You're not alone."
+  },
+  "learn": {
+    "title": "Menstrual Health Education",
+    "subtitle": "According to the World Health Organization (WHO), menstrual health is an integral part of sexual and reproductive health and rights.",
+    "source_who": "Source: WHO Fact Sheets",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "Cycle Basics",
+    "basics_content": "A menstrual cycle typically lasts 21 to 35 days. It is a natural process where the uterus sheds its lining.",
+    "hygiene_title": "Hygiene Practices",
+    "hygiene_content": "Change your pad or tampon every 4-6 hours to prevent infections. Wash externally with clean water and mild soap.",
+    "myths_title": "Myths vs Facts",
+    "myths_content": "Myth: You shouldn't wash your hair during your period. Fact: Personal hygiene is crucial, and showering/washing hair is perfectly safe.",
+    "nutrition_title": "Nutrition Tips",
+    "nutrition_content": "Iron-rich foods like spinach and lentils help replenish blood loss. Stay hydrated to reduce cramps."
+  },
+  "tracker": {
+    "title": "Private Period Tracker",
+    "subtitle": "Track your cycle locally on your device. Your data never leaves your phone.",
+    "last_period_label": "First day of last period:",
+    "cycle_length_label": "Average cycle length (days):",
+    "calculate_btn": "Calculate",
+    "next_period": "Next Period",
+    "fertile_window": "Estimated Fertile Window",
+    "days_away": "days away",
+    "reset_btn": "Reset Data",
+    "today_btn": "Today",
+    "detailed_forecast": "Detailed Forecast Table",
+    "search_placeholder": "Search (e.g. Jul 2028, Ovulation)...",
+    "col_date": "Date",
+    "col_weekday": "Weekday",
+    "col_cycle_day": "Cycle Day",
+    "col_status": "Status",
+    "prev_btn": "Prev",
+    "next_btn": "Next",
+    "import_btn": "Import Data",
+    "export_btn": "Export Data",
+    "print_title": "Maa Menstrual Health Report",
+    "print_subtitle": "Generated Clinical Patient Report \u2022 Confidentially Prepared Client-Side",
+    "cycle_history_title": "Cycle Length History",
+    "cycle_history_subtitle": "Track your menstrual cycle consistency and lengths over time.",
+    "cycle_history_empty": "Please log at least two periods in the calendar above to see your cycle history chart.",
+    "symptom_correlation_title": "Symptom Correlation Dashboard",
+    "symptom_correlation_subtitle": "See which symptoms occur most frequently during different phases of your cycle.",
+    "symptom_correlation_empty": "Log symptoms using the Quick Log or Calendar to visualize your symptom patterns.",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "Anonymous Q&A",
+    "subtitle": "Ask anything safely. No login required.",
+    "placeholder": "Type your question here...",
+    "category_general": "General",
+    "category_hygiene": "Hygiene",
+    "category_health": "Health",
+    "category_nutrition": "Nutrition",
+    "category_emotional": "Emotional",
+    "submit_btn": "Submit Anonymously",
+    "demo_answer": "Demo Answer",
+    "time_ago": "Just now",
+    "filter_all": "All",
+    "filter_general": "General",
+    "filter_hygiene": "Hygiene",
+    "filter_health": "Health",
+    "filter_nutrition": "Nutrition",
+    "filter_user": "My Submissions"
+  },
+  "schemes": {
+    "title": "Government Schemes & Resources",
+    "subtitle": "Access official support from the Ministry of Health and Family Welfare (MoHFW) & MWCD."
+  },
+  "insights": {
+    "title": "Insights & Blog",
+    "subtitle": "Real stories and expert advice."
+  },
+  "impact": {
+    "title": "Our Impact",
+    "reached": "Women Reached",
+    "questions": "Questions Answered",
+    "regions": "States Impacted",
+    "urban": "Urban Reach",
+    "rural": "Rural Reach"
+  },
+  "team": {
+    "title": "Meet the Team",
+    "founder": "Founder & Visionary",
+    "tech": "Technology Lead",
+    "health": "Health Advisor"
+  },
+  "footer": {
+    "about": "About Maa by Rigel",
+    "contact": "Contact Us",
+    "disclaimer": "This platform provides educational information and is not a substitute for medical advice.",
+    "privacy": "Your privacy matters. We do not track or store your personal data on any servers."
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}

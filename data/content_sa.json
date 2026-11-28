@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "गृहम्",
+    "learn": "अधीष्व",
+    "tracker": "अन्वेषकः",
+    "qa": "प्रश्नोत्तराणि",
+    "schemes": "योजनाः",
+    "insights": "अन्तर्दृष्टिः",
+    "impact": "प्रभावः",
+    "research": "दत्तांशः शोधञ्च",
+    "team": "समूहः"
+  },
+  "hero": {
+    "badge": "🌸 सुरक्षितम् · वैयक्तिकम् · सशक्तिकरणम्",
+    "headline": "जागरूकतया परिचर्यया च महिलानां सशक्तिकरणम्",
+    "subtext": "ज्ञातुम्, अन्वेष्टुम्, संयोजयितुं च एकं सुरक्षितं, वैयक्तिकं स्थानम्। विश्वस्वास्थ्यसङ्गठनस्य मार्गदर्शनेन भारतसर्वकारस्य च संसाधनेन समर्थितम्।",
+    "cta_track": "ऋतुचक्रम् अन्वेषय",
+    "cta_ask": "प्रश्नं पृच्छ",
+    "cta_learn": "अधिकं जानीहि",
+    "tagline": "💜 त्वम् एकाकिनी नासि।"
+  },
+  "learn": {
+    "title": "ऋतुस्रावस्वास्थ्यशिक्षा",
+    "subtitle": "विश्वस्वास्थ्यसङ्गठनस्य (WHO) अनुसारं, ऋतुस्रावस्वास्थ्यं यौनप्रजननस्वास्थ्यस्य अधिकाराणां च अभिन्नम् अङ्गम् अस्ति।",
+    "source_who": "स्रोतः: WHO तथ्यपत्रम्",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "ऋतुचक्रस्य आधाराः",
+    "basics_content": "एकं ऋतुचक्रं सामान्यतया २१ तः ३५ दिनानि यावत् भवति। इयं एका प्राकृतिकी प्रक्रिया यस्यां गर्भाशयः स्वस्य आवरणं त्यजति।",
+    "hygiene_title": "स्वच्छतायाः अभ्यासाः",
+    "hygiene_content": "सङ्क्रमणं निवारयितुं प्रति ४-६ होरासु भवती स्वस्य प्याड् अथवा ट्याम्पोन परिवर्तयतु। स्वच्छजलेन मृदुसाबुनेन च बहिः प्रक्षालयतु।",
+    "myths_title": "भ्रमाः तथ्यानि च",
+    "myths_content": "भ्रमः: भवती ऋतुस्रावसमये केशान् न क्षालयेत्। तथ्यम्: व्यक्तिगतस्वच्छता अतीव महत्त्वपूर्णा अस्ति, तथा च स्नानं/केशक्षालनं पूर्णतया सुरक्षितम् अस्ति।",
+    "nutrition_title": "पोषणपरामर्शाः",
+    "nutrition_content": "पालक्याः सूपस्य च सदृशाणि लौहयुक्तानि अन्नानि रक्तक्षयं पूरयितुं साहाय्यं कुर्वन्ति। वेदनां न्यूनीकर्तुं जलं पिबतु।"
+  },
+  "tracker": {
+    "title": "वैयक्तिकः ऋतुस्रावान्वेषकः",
+    "subtitle": "स्वयन्त्रे स्वस्य ऋतुचक्रम् अन्वेषयतु। भवत्याः दत्तांशः कदापि भवत्याः दूरभाषयन्त्रात् बहिः न गच्छति।",
+    "last_period_label": "अन्तिमस्य ऋतुस्रावस्य प्रथमं दिनम्:",
+    "cycle_length_label": "ऋतुचक्रस्य साधारणी लम्बता (दिनानि):",
+    "calculate_btn": "गणयतु",
+    "next_period": "आगामी ऋतुस्रावः",
+    "fertile_window": "अनुमानितः गर्भाधानसमयः",
+    "days_away": "दिनानि अवशिष्टानि",
+    "reset_btn": "दत्तांशं पुनः स्थापयतु",
+    "today_btn": "अद्य",
+    "detailed_forecast": "विस्तृत पूर्वानुमान सारणी",
+    "search_placeholder": "अन्वेषयतु (यथा Jul 2028, डिम्बोत्सर्ग)...",
+    "col_date": "दिनाङ्कः",
+    "col_weekday": "वासरः",
+    "col_cycle_day": "चक्रदिवसः",
+    "col_status": "स्थितिः",
+    "prev_btn": "पूर्वम्",
+    "next_btn": "अग्रिमम्",
+    "import_btn": "दत्त आयातयतु",
+    "export_btn": "दत्त निर्यातयतु",
+    "print_title": "मा मासिक धर्म स्वास्थ्य विवरणम्",
+    "print_subtitle": "सृजितं क्लिनिकल रुग्ण विवरणम् • गोपनीयतया क्लाइंट-पक्षे सज्जम्",
+    "cycle_history_title": "Cycle Length History",
+    "cycle_history_subtitle": "Track your menstrual cycle consistency and lengths over time.",
+    "cycle_history_empty": "Please log at least two periods in the calendar above to see your cycle history chart.",
+    "symptom_correlation_title": "Symptom Correlation Dashboard",
+    "symptom_correlation_subtitle": "See which symptoms occur most frequently during different phases of your cycle.",
+    "symptom_correlation_empty": "Log symptoms using the Quick Log or Calendar to visualize your symptom patterns.",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "अनामप्रश्नोत्तराणि",
+    "subtitle": "सुरक्षिततया किमपि पृच्छतु। प्रवेशस्य (Login) आवश्यकता नास्ति।",
+    "placeholder": "अत्र भवत्याः प्रश्नं लिखतु...",
+    "category_general": "सामान्यम्",
+    "category_hygiene": "स्वच्छता",
+    "category_health": "स्वास्थ्यम्",
+    "category_nutrition": "पोषणम्",
+    "category_emotional": "भावनात्मकम्",
+    "submit_btn": "अनामतया प्रेषयतु",
+    "demo_answer": "उत्तरम्",
+    "time_ago": "इदानीमेव",
+    "filter_all": "सर्वे",
+    "filter_general": "सामान्यम्",
+    "filter_hygiene": "स्वच्छता",
+    "filter_health": "स्वास्थ्यम्",
+    "filter_nutrition": "पोषणम्",
+    "filter_user": "मम प्रविष्टयः"
+  },
+  "schemes": {
+    "title": "सर्वकारीययोजनाः संसाधनानि च",
+    "subtitle": "स्वास्थ्य-परिवारकल्याणमन्त्रालयात् (MoHFW) MWCD तः च आधिकारिकं समर्थनं प्राप्नोतु।"
+  },
+  "insights": {
+    "title": "अन्तर्दृष्टिः ब्लग् च",
+    "subtitle": "वास्तविक्यः कथाः विशेषज्ञपरामर्शाः च।"
+  },
+  "impact": {
+    "title": "अस्माकं प्रभावः",
+    "reached": "महिलाः प्राप्ताः",
+    "questions": "प्रश्नानाम् उत्तराणि दत्तानि",
+    "regions": "प्रभावितानि राज्यानि",
+    "urban": "नगरप्राप्तिः",
+    "rural": "ग्रामप्राप्तिः"
+  },
+  "team": {
+    "title": "समूहं मिलतु",
+    "founder": "संस्थापकः",
+    "tech": "प्रौद्योगिकीप्रमुखः",
+    "health": "स्वास्थ्यपरामर्शदाता"
+  },
+  "footer": {
+    "about": "MAA by Rigel विषये",
+    "contact": "अस्मान् सम्पर्कयतु",
+    "disclaimer": "इदं मञ्चं शैक्षिकतथ्यानि प्रदाति, इदं वैद्यकीयपरामर्शस्य विकल्पः नास्ति।",
+    "privacy": "भवत्याः गोपनीयता महत्त्वपूर्णा। वयं भवत्याः व्यक्तिगतदत्तांशं कस्मिंश्चित् सर्वरमध्ये न अन्वेषयामः न वा सङ्ग्रहीयामः।"
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}

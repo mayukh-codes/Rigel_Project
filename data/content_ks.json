@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "مُکھ صَفحہ",
+    "learn": "ہؠچھو",
+    "tracker": "ٹریکر",
+    "qa": "سَوال-جَواب",
+    "schemes": "سِکیمہٕ",
+    "insights": "معلومات",
+    "impact": "اَثر",
+    "research": "ڈیٹا تہٕ تحقیق",
+    "team": "ٹیم"
+  },
+  "hero": {
+    "badge": "🌸 مَحفوٗظ · نجی · بااِختیار",
+    "headline": "بیداری تہٕ دؠکھ بھال ذٔریعہٕ زنانن بااِختیار بناوُن",
+    "subtext": "ہؠچھنہٕ، ٹریک کرنہٕ تہٕ جُڑنہٕ خٲطرٕ اَکھ مَحفوٗظ تہٕ نجی جاے۔ WHO ہٕنٛدیو ہِدایاتو تہٕ بَہارَت سَرکار کیو وَسیٖلو سٟتؠ تَعاوُن یافتہٕ۔",
+    "cta_track": "پیٖریڈ ٹریک کٔرِو",
+    "cta_ask": "سَوال پٕرژھِو",
+    "cta_learn": "مزید زٲنِو",
+    "tagline": "💜 تُہؠ چھِو نہٕ کُنۍ زَن۔"
+  },
+  "learn": {
+    "title": "حیضٕچ صِحَتٕچ تٔعلیٖم",
+    "subtitle": "ورلڈ ہیلتھ آرگنائزیشن (WHO) مُطٲبِق، حیضٕچ صِحَت چھِ جِنسی تہٕ تَولیٖدی صِحَت تہٕ حُقوٗقُک اَکھ اَہَم حِصہٕ۔",
+    "source_who": "حَوالہٕ: WHO فیکٹ شیٹ",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "سائیکلٕک بُنیاد",
+    "basics_content": "اَکھ حیضُک دَور چھُ عام پٲٹھؠ 21 پیٚٹھٕ 35 دۄہو تام روزان۔ یِہ چھُ اَکھ قُدرَتی عَمل یَتھ مَنٛز رَحَم پَنٕنؠ أنٛدرِم پَرٕژ ترٛاوان چھُ۔",
+    "hygiene_title": "صَفٲیی ہٕنٛدؠ اُصوٗل",
+    "hygiene_content": "اِنفیکشن نِش بَچنہٕ خٲطرٕ بَدلٲوِو پَنُن پیڈ یا ٹیمپون پرَٛتھ 4-6 گَنٛٹو پَتہٕ۔ صاف آب تہٕ ہَلکہٕ صابنہٕ سٟتؠ نؠبرٕ کِنہِ چھَلِو۔",
+    "myths_title": "غَلَط فَہمی تہٕ حٔقیٖقَت",
+    "myths_content": "غَلَط فَہمی: تُہؠ پَزِو نہٕ پَننِس پیٖریڈس دَوران مَس چھَلُن۔ حٔقیٖقَت: ذٲتی صَفٲیی چَھ واریاہ ضروٗری، تہٕ سِران کرُن/مَس چھَلُن چھُ مُکَمَل مَحفوٗظ۔",
+    "nutrition_title": "غِذٲیِتٕک مَشورٕ",
+    "nutrition_content": "آئرن سٟتؠ بَھرپوٗر کھؠن یِتھ کٔنؠ زَن پالَک تہٕ دال چھِ خوٗنٕچ کَمی پوٗرٕ کرَن۔ دَگ کَم کرنہٕ خٲطرٕ چیٚو واریاہ آب۔"
+  },
+  "tracker": {
+    "title": "پرٛایویٹ پیٖریڈ ٹریکر",
+    "subtitle": "پَننِس ٲلَس پیٚٹھ کٔرِو پَنُن سائیکل ٹریک مَقٲمی پٲٹھؠ۔ تُہُنٛد ڈیٹا چھُنہٕ زانٛہہ تُہنٛدِس فونَس نؠبر گَژھان۔",
+    "last_period_label": "ٲخٕری پیٖریڈُک گۄڈنیُٛک دۄہ:",
+    "cycle_length_label": "سائیکلٕچ اَوسط زیٖٹھَر (دۄہ):",
+    "calculate_btn": "حِساب کٔرِو",
+    "next_period": "آیَندٕ پیٖریڈ",
+    "fertile_window": "حَمَل ٹَہرنٕک تۄقَع دار دۄہ",
+    "days_away": "دۄہ باقی",
+    "reset_btn": "ڈیٹا رِسیٹ کٔرِو",
+    "today_btn": "अज़ / اظ",
+    "detailed_forecast": "तफ्सीली अंदाज़ा ताल (تفصیلی تخمینہ جدول)",
+    "search_placeholder": "खोज (مثال جولائی 2028)...",
+    "col_date": "तारीख / تاریخ",
+    "col_weekday": "दह / دن",
+    "col_cycle_day": "चक्र दह / سرکل دن",
+    "col_status": "हालत / حالت",
+    "prev_btn": "पतकुन / پیچھے",
+    "next_btn": "ब्रोंठकुन / آگے",
+    "import_btn": "डेटा दरआमद करुण (درآمد ڈیٹا)",
+    "export_btn": "डेटा बरामद करुण (برآمد ڈیٹا)",
+    "print_title": "मा माहवारी सेहत रिपोर्ट",
+    "print_subtitle": "क्लिनिकल मरीज़ रिपोर्ट • ख़ुफ़िया तौर पानस पैठ तय्यार करमुत",
+    "cycle_history_title": "Cycle Length History",
+    "cycle_history_subtitle": "Track your menstrual cycle consistency and lengths over time.",
+    "cycle_history_empty": "Please log at least two periods in the calendar above to see your cycle history chart.",
+    "symptom_correlation_title": "Symptom Correlation Dashboard",
+    "symptom_correlation_subtitle": "See which symptoms occur most frequently during different phases of your cycle.",
+    "symptom_correlation_empty": "Log symptoms using the Quick Log or Calendar to visualize your symptom patterns.",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "گُمنام سَوال-جَواب",
+    "subtitle": "مَحفوٗظ پٲٹھؠ پٕرژھِو کینٛہہ تِہ۔ لاگ اِنٕچ ضروٗرَت چھِ نہٕ۔",
+    "placeholder": "پَنُن سَوال کٔرِو ییٚتہِ ٹائپ...",
+    "category_general": "عام",
+    "category_hygiene": "صَفٲیی",
+    "category_health": "صِحَت",
+    "category_nutrition": "غِذٲیِت",
+    "category_emotional": "جَذباتی",
+    "submit_btn": "گُمنام پٲٹھؠ جَمَع کٔرِو",
+    "demo_answer": "جَواب",
+    "time_ago": "وُنِکیٚن",
+    "filter_all": "सोरुई / تمام",
+    "filter_general": "आमतौर / عام",
+    "filter_hygiene": "सफ़ाई / حفظان صحت",
+    "filter_health": "सेहत / صحت",
+    "filter_nutrition": "ग़िज़ा / غذائیت",
+    "filter_user": "म्यॉन सबमिशन / میری گذارشات"
+  },
+  "schemes": {
+    "title": "سَرکٲرؠ سِکیمہٕ تہٕ وَسیٖلہٕ",
+    "subtitle": "وزارت صحت تہٕ خاندانی بہبود (MoHFW) تہٕ MWCD پؠٹھٕ کٔرِو رَسٲیی حٲصِل سَرکٲرؠ تَعاوُنَس۔"
+  },
+  "insights": {
+    "title": "معلومات تہٕ بلاگ",
+    "subtitle": "اَصلی دٔلیٖلہٕ تہٕ ماہِرؠن ہِنٛد مَشورٕ۔"
+  },
+  "impact": {
+    "title": "سٲنؠ اَثر",
+    "reached": "زنانن تام رَسٲیی",
+    "questions": "سَوالن ہِنٛد جَواب دِتؠ",
+    "regions": "مُتٲثِر رِیاسَتھ",
+    "urban": "شَہَری رَسٲیی",
+    "rural": "گامٕچ رَسٲیی"
+  },
+  "team": {
+    "title": "ٹیمَس سٟتؠ مِلِو",
+    "founder": "بانی",
+    "tech": "ٹیکنالوجی لیڈ",
+    "health": "ہیلتھ ایڈوائزر"
+  },
+  "footer": {
+    "about": "MAA by Rigel مُتعلِق",
+    "contact": "أِسؠ سٟتؠ کٔرِو رٲبطہٕ",
+    "disclaimer": "یِہ پلیٹ فارم چھُ تٔعلیٖمی معلومات فَراہَم کران تہٕ یِہ چھُنہٕ طِبی مَشورُک مُتبادِل۔",
+    "privacy": "تُہنٛز پرٛایویسی چَھ ضروٗری۔ أِسؠ چھِنہٕ تُہُنٛد ذٲتی ڈیٹا کُنہِ تِہ سَرورَس پیٚٹھ ٹریک یا مَحفوٗظ کران۔"
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}

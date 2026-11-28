@@ -1,0 +1,2388 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menstrual Health Awareness India | Period Tracker & Education — Maa by Rigel</title>
+  <meta name="description" content="Free period tracker, PCOS & endometriosis education, and government scheme access for women across India. WHO-backed, 100% private. By Rigel Foundation." />
+  <meta name="keywords" content="menstrual health India, period tracker, PCOS symptoms, endometriosis, period poverty, menstrual hygiene, women health NGO India, Rigel Foundation" />
+  <meta name="author" content="Rigel Foundation" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#dc2626">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://maa.rigelfoundation.org.in/" />
+
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="en-in" href="https://maa.rigelfoundation.org.in/" />
+  <link rel="alternate" hreflang="hi" href="https://maa.rigelfoundation.org.in/?lang=hi" />
+  <link rel="alternate" hreflang="x-default" href="https://maa.rigelfoundation.org.in/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maa.rigelfoundation.org.in/" />
+  <meta property="og:title" content="Maa by Rigel | Menstrual Health Awareness & Support India" />
+  <meta property="og:description" content="Free period tracker, PCOS education, and government scheme access. WHO-backed, 100% private." />
+  <meta property="og:image" content="https://maa.rigelfoundation.org.in/media/og-cover.png" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="Maa by Rigel" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maa by Rigel | Menstrual Health Awareness" />
+  <meta name="twitter:description" content="WHO-backed menstrual health education, free period tracker, and government scheme access for women across India." />
+  <meta name="twitter:image" content="https://maa.rigelfoundation.org.in/media/og-cover.png" />
+
+  <!-- Geo -->
+  <meta name="geo.region" content="IN" />
+  <link rel="icon" type="image/png" href="media/rigel circle logo.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="styles.css?v=31">
+  <!-- Tailwind CSS v3 Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            rose: {
+              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 300: '#fda4af',
+              400: '#fb7185', 500: '#f43f5e', 600: '#e11d48', 700: '#be123c',
+              800: '#9f1239', 900: '#881337',
+            },
+            crimson: '#FF4757',
+          },
+          fontFamily: {
+            outfit: ['Outfit', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          animation: {
+            'gradient-shift': 'gradientShift 8s ease infinite',
+            'float-slow': 'floatSlow 7s ease-in-out infinite',
+            'float-medium': 'floatSlow 5s ease-in-out infinite',
+            'shimmer': 'shimmer 2s linear infinite',
+            'scale-in': 'scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) both',
+            'fade-up': 'fadeUp 0.6s ease both',
+            'spin-slow': 'spin 8s linear infinite',
+            'blob': 'blob 9s infinite',
+          },
+          keyframes: {
+            gradientShift: {
+              '0%, 100%': { backgroundPosition: '0% 50%' },
+              '50%': { backgroundPosition: '100% 50%' },
+            },
+            floatSlow: {
+              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+              '50%': { transform: 'translateY(-20px) rotate(5deg)' },
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '-200% 0' },
+              '100%': { backgroundPosition: '200% 0' },
+            },
+            scaleIn: {
+              '0%': { transform: 'scale(0.85)', opacity: '0' },
+              '100%': { transform: 'scale(1)', opacity: '1' },
+            },
+            fadeUp: {
+              '0%': { transform: 'translateY(30px)', opacity: '0' },
+              '100%': { transform: 'translateY(0)', opacity: '1' },
+            },
+            blob: {
+              '0%': { transform: 'translate(0px, 0px) scale(1)' },
+              '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+              '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+              '100%': { transform: 'translate(0px, 0px) scale(1)' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <!-- Outfit premium font -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Animate.css for rich entrance/hover micro-animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <!-- AOS (Animate on Scroll) for smooth section reveal triggers -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- GSAP & ScrollTrigger for high-performance physics-based visual sequences -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Typed.js for interactive headline generation -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <!-- VanillaTilt for 3D card tilt effect -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <!-- Fuse.js for fuzzy search matching in Q&A -->
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/media/favicon.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/media/apple-touch-icon.png" sizes="180x180" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Maa by Rigel",
+    "url": "https://maa.rigelfoundation.org.in/",
+    "logo": "https://maa.rigelfoundation.org.in/media/rigel%20circle%20logo.png",
+    "description": "India's first NGO dedicated to menstrual health awareness, period poverty elimination, and reproductive education for women.",
+    "email": "maa@rigelfoundation.org.in",
+    "foundingDate": "2020",
+    "areaServed": "IN",
+    "sameAs": [
+      "https://www.instagram.com/rigelfoundation/",
+      "https://www.linkedin.com/company/rigelfoundation/",
+      "https://rigelfoundation.org.in"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is exercising during your period safe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Gentle exercise is completely safe during menstruation and can actually help reduce cramps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is PCOS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PCOS (Polycystic Ovary Syndrome) is a common hormonal disorder causing irregular periods, weight gain, acne, and fertility challenges."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is period poverty?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Period poverty is the inability to access affordable menstrual products, affecting millions of women in India and globally."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://maa.rigelfoundation.org.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Menstrual Health Education",
+        "item": "https://maa.rigelfoundation.org.in/#learn"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Period Tracker",
+        "item": "https://maa.rigelfoundation.org.in/#tracker"
+      }
+    ]
+  }
+  </script>
+  <!-- Google Search Console -->
+  <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE" />
+</head>
+
+<body>
+
+
+
+  <!-- Header -->
+  <header id="site-header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <img src="media/rigel%20circle%20logo.png" alt="Rigel Logo"
+          style="height: 50px; width: auto; object-fit: contain;">
+      </a>
+      <nav id="desktop-nav">
+        <ul>
+          <li><a href="#home" aria-label="Go to Home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#learn" aria-label="Learn about menstrual health" title="Menstrual health education in 22 Indian languages" data-i18n="nav.learn">Learn</a></li>
+          <li><a href="#insights-pdf" aria-label="View Research Insights">Research Insights</a></li>
+          <li><a href="#tracker" aria-label="Free private period tracker tool" title="Free private period tracker — no login required" data-i18n="nav.tracker">Tracker</a></li>
+          <li><a href="#qa" aria-label="Anonymous Q&A" title="Ask menstrual health questions anonymously" data-i18n="nav.qa">Q&amp;A</a></li>
+          <li><a href="#schemes" aria-label="Government Schemes for Women" title="Government of India schemes for women's health" data-i18n="nav.schemes">Schemes</a></li>
+          <li><a href="#impact" aria-label="View our Impact" data-i18n="nav.impact">Impact</a></li>
+          <li><a href="#research" aria-label="Data and Reports" data-i18n="nav.research">Data &amp; Reports</a></li>
+          <li><a href="#team" aria-label="Meet our Team" data-i18n="nav.team">Team</a></li>
+          <li><a href="#community" aria-label="Join our Community">Community</a></li>
+          <li><a href="admin.html" aria-label="Admin Dashboard" target="_blank" style="color: var(--red-600);"><i data-lucide="shield" style="width:14px; height:14px; display:inline; margin-right:4px;"></i>Admin</a></li>
+          <li style="display: flex; align-items: center; margin-left: 1rem;"><a href="https://rigelfoundation.org.in/category/blog/" target="_blank" class="btn btn-ghost" style="padding: 0.5rem 1.2rem; font-size: 1rem; font-weight: 800; white-space: nowrap;"><i data-lucide="book-open" style="width:18px; height:18px;"></i> Blog</a></li>
+          <li style="display: flex; align-items: center; margin-left: 1rem;"><a href="https://rzp.io/rzp/maa-donation?utm_source=maa_website&utm_medium=hero_cta&utm_campaign=donate_2026" rel="noopener noreferrer nofollow" target="_blank" class="btn btn-primary pulse" style="padding: 0.5rem 1.2rem; font-size: 1rem; font-weight: 800; white-space: nowrap;"><i data-lucide="heart" style="width:18px; height:18px;"></i> Donate</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <select id="lang-selector" aria-label="Select Language">
+          <option value="en">English</option>
+          <option value="as">Assamese</option>
+          <option value="bn">Bengali</option>
+          <option value="brx">Bodo</option>
+          <option value="doi">Dogri</option>
+          <option value="gu">Gujarati</option>
+          <option value="hi">Hindi</option>
+          <option value="kn">Kannada</option>
+          <option value="ks">Kashmiri</option>
+          <option value="gom">Konkani</option>
+          <option value="mai">Maithili</option>
+          <option value="ml">Malayalam</option>
+          <option value="mni">Manipuri</option>
+          <option value="mr">Marathi</option>
+          <option value="ne">Nepali</option>
+          <option value="or">Odia</option>
+          <option value="pa">Punjabi</option>
+          <option value="sa">Sanskrit</option>
+          <option value="sat">Santali</option>
+          <option value="sd">Sindhi</option>
+          <option value="ta">Tamil</option>
+          <option value="te">Telugu</option>
+          <option value="ur">Urdu</option>
+        </select>
+
+        <button id="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" role="dialog" aria-modal="true" class="hidden">
+      <ul>
+        <li><a href="#home" aria-label="Go to Home" class="mobile-link">Home</a></li>
+        <li><a href="#learn" aria-label="Learn about menstrual health" title="Menstrual health education in 22 Indian languages" class="mobile-link">Learn</a></li>
+        <li><a href="#insights-pdf" aria-label="View Research Insights" class="mobile-link">Research Insights</a></li>
+        <li><a href="#tracker" aria-label="Free private period tracker tool" title="Free private period tracker — no login required" class="mobile-link">Tracker</a></li>
+        <li><a href="#qa" aria-label="Anonymous Q&A" title="Ask menstrual health questions anonymously" class="mobile-link">Q&amp;A</a></li>
+        <li><a href="#schemes" aria-label="Government Schemes for Women" title="Government of India schemes for women's health" class="mobile-link">Schemes</a></li>
+        <li><a href="#impact" aria-label="View our Impact" class="mobile-link">Impact</a></li>
+        <li><a href="#research" aria-label="Data and Reports" class="mobile-link">Data &amp; Reports</a></li>
+        <li><a href="#team" aria-label="Meet our Team" class="mobile-link">Team</a></li>
+        <li><a href="#community" aria-label="Join our Community" class="mobile-link">Community</a></li>
+        <li><a href="admin.html" aria-label="Admin Dashboard" target="_blank" class="mobile-link" style="color: var(--red-600);"><i data-lucide="shield" style="display: inline-block; vertical-align: middle; margin-right: 0.25rem; width: 18px; height: 18px;"></i> Admin</a></li>
+        <li><a href="https://rigelfoundation.org.in/category/blog/" target="_blank" class="mobile-link"><i data-lucide="book-open" style="display: inline-block; vertical-align: middle; margin-right: 0.25rem; width: 18px; height: 18px;"></i> Blog</a></li>
+        <li style="margin-top: 1rem;"><a href="https://rzp.io/rzp/maa-donation?utm_source=maa_website&utm_medium=hero_cta&utm_campaign=donate_2026" rel="noopener noreferrer nofollow" target="_blank" class="btn btn-primary pulse" style="display: flex; justify-content: center; font-weight: 800; text-align: center;"><i data-lucide="heart"></i>
+            Donate</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero fade-in-up reveal" style="position: relative; overflow: hidden;">
+      <!-- Premium animated gradient blobs -->
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+        <div class="animate-blob absolute -top-20 -left-20 w-96 h-96 rounded-full opacity-30 blur-3xl" style="background: radial-gradient(circle, #FF4757 0%, #ff6b81 100%); animation-delay: 0s;"></div>
+        <div class="animate-blob absolute top-1/3 -right-20 w-80 h-80 rounded-full opacity-25 blur-3xl" style="background: radial-gradient(circle, #FFA07A 0%, #FFB5A7 100%); animation-delay: 3s;"></div>
+        <div class="animate-blob absolute -bottom-20 left-1/3 w-72 h-72 rounded-full opacity-20 blur-3xl" style="background: radial-gradient(circle, #1E90FF 0%, #74b9ff 100%); animation-delay: 6s;"></div>
+      </div>
+
+      <!-- Original floating shapes kept -->
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="hero__content" style="position: relative; z-index: 2;">
+        <!-- Premium badge -->
+        <div class="hero__badge inline-flex items-center gap-2 animate-fade-up" style="animation-delay: 0.1s; backdrop-filter: blur(12px); border: 1px solid rgba(255,71,87,0.25); background: rgba(255,71,87,0.08);" data-i18n="hero.badge">🌸 Safe · Private · Empowering</div>
+        
+        <!-- Main title with animated gradient -->
+        <h1 class="sr-only" style="position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0;">Menstrual Health Awareness, Education & Support for Women in India</h1>
+        <div class="reveal" style="font-size: clamp(4rem, 10vw, 7rem); margin-bottom: 0; line-height: 1.1; font-family: 'Outfit', sans-serif; animation-delay: 0.2s;" aria-hidden="true">
+          <span class="text-gradient" style="font-weight: 900; background-size: 200% auto; animation: gradientShift 4s ease infinite;">MAA</span>
+        </div>
+        
+        <h2 id="hero-headline" data-typed-i18n="hero.headline"
+          style="font-family: 'Outfit', sans-serif; font-size: clamp(1.2rem, 2.8vw, 2.2rem); color: var(--red-800); margin-top: 0.5rem; margin-bottom: var(--space-4); font-weight: 800; letter-spacing: -0.015em; min-height: 60px;">
+          "Empowering Women Through Awareness &amp; Care"</h2>
+        
+        <p class="hero__subtext" data-i18n="hero.subtext" style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-muted); max-width: 580px; margin: 0 auto 2rem;">
+          A safe, private space to learn, track, and connect — backed by WHO guidelines and Government of India resources.
+        </p>
+        
+        <!-- Premium CTA Buttons -->
+        <div class="hero__cta" style="gap: 1rem; margin-bottom: 2rem;">
+          <a href="#tracker" aria-label="Free private period tracker tool" title="Free private period tracker — no login required" class="btn btn-primary pulse group" style="font-family: 'Outfit', sans-serif; font-weight: 800; letter-spacing: 0.02em; padding: 0.9rem 2rem; background: linear-gradient(135deg, #FF4757, #e11d48, #FF4757); background-size: 200% auto;">
+            <i data-lucide="droplet" style="width: 20px; height: 20px;"></i> Track Period
+          </a>
+          <a href="#qa" aria-label="Anonymous Q&A" title="Ask menstrual health questions anonymously" class="btn btn-secondary group" style="font-family: 'Outfit', sans-serif; font-weight: 700; padding: 0.9rem 2rem;">
+            <i data-lucide="message-circle" style="width: 20px; height: 20px;"></i> Ask Anonymously
+          </a>
+          <a href="#insights-pdf" aria-label="View Research Insights" class="btn btn-ghost group" style="font-family: 'Outfit', sans-serif; font-weight: 700; padding: 0.9rem 2rem;">
+            <i data-lucide="bar-chart-2" style="width: 20px; height: 20px;"></i> View Research
+          </a>
+          <a href="https://rzp.io/rzp/maa-donation?utm_source=maa_website&utm_medium=hero_cta&utm_campaign=donate_2026" rel="noopener noreferrer nofollow" target="_blank" class="btn btn-secondary group" style="font-family: 'Outfit', sans-serif; font-weight: 700; padding: 0.9rem 2rem;">
+            <i data-lucide="heart" style="width: 20px; height: 20px;"></i> Donate Now
+          </a>
+        </div>
+        
+        <p class="hero__tagline" style="font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 600; color: var(--red-700);">
+          <i data-lucide="heart" style="width: 16px; height: 16px; fill: currentColor;"></i> You're not alone. Millions of women stand with you.
+        </p>
+        
+        <!-- Hero Image with premium frame -->
+        <div class="hero-image-placeholder" style="position: relative; margin-top: 2rem;">
+          <div style="position: absolute; inset: -6px; background: linear-gradient(135deg, #FF4757, #FFA07A, #1E90FF, #FF4757); border-radius: 30px; background-size: 300% auto; animation: gradientShift 6s ease infinite; opacity: 0.4; blur: 0px; z-index: 0; filter: blur(8px);"></div>
+          <img src="media/Hero.png" alt="Indian women supporting each other in menstrual health awareness — Maa by Rigel" loading="eager" fetchpriority="high" width="800" height="600"
+            style="position: relative; z-index: 1; width: 100%; height: auto; max-height: 500px; object-fit: cover; object-position: center 20%; border-radius: 24px; box-shadow: 0 20px 60px rgba(255,71,87,0.15), 0 8px 20px rgba(0,0,0,0.08);">
+        </div>
+        
+        <!-- Premium Stats Strip -->
+        <div class="hero-stats" style="margin-top: 2.5rem; background: rgba(255,255,255,0.8); backdrop-filter: blur(20px); border: 1px solid rgba(255,71,87,0.15); box-shadow: 0 8px 32px rgba(255,71,87,0.08); border-radius: 24px; padding: 2rem 1.5rem;">
+          <div class="hero-stat group" style="cursor: default; transition: transform 0.3s ease;">
+            <div class="hero-stat-num js-counter" data-target="50" data-suffix="%" data-prefix="1 in " style="font-family: 'Outfit', sans-serif; font-size: 2.2rem; font-weight: 900; color: var(--red-700);">1 in 2</div>
+            <div class="hero-stat-label" style="font-size: 0.78rem; color: var(--color-text-muted); font-weight: 500; margin-top: 0.3rem; line-height: 1.4;">Girls get no education<br>before first period</div>
+          </div>
+          <div class="hero-stat group" style="cursor: default; transition: transform 0.3s ease;">
+            <div class="hero-stat-num js-counter" data-target="71" data-suffix="%" style="font-family: 'Outfit', sans-serif; font-size: 2.2rem; font-weight: 900; color: var(--red-700);">71%</div>
+            <div class="hero-stat-label" style="font-size: 0.78rem; color: var(--color-text-muted); font-weight: 500; margin-top: 0.3rem; line-height: 1.4;">Rural women use unsafe<br>menstrual materials</div>
+          </div>
+          <div class="hero-stat group" style="cursor: default; transition: transform 0.3s ease;">
+            <div class="hero-stat-num js-counter" data-target="67" data-suffix="%" data-prefix="2 in 3 — " style="font-family: 'Outfit', sans-serif; font-size: 2.2rem; font-weight: 900; color: var(--red-700);">2 in 3</div>
+            <div class="hero-stat-label" style="font-size: 0.78rem; color: var(--color-text-muted); font-weight: 500; margin-top: 0.3rem; line-height: 1.4;">Girls fear discussing<br>periods with adults</div>
+          </div>
+          <div class="hero-stat group" style="cursor: default; transition: transform 0.3s ease;">
+            <div class="hero-stat-num js-counter" data-target="45" data-suffix="+" style="font-family: 'Outfit', sans-serif; font-size: 2.2rem; font-weight: 900; color: var(--red-700);">45+</div>
+            <div class="hero-stat-label" style="font-size: 0.78rem; color: var(--color-text-muted); font-weight: 500; margin-top: 0.3rem; line-height: 1.4;">Countries where<br>menstruation is taboo</div>
+          </div>
+        </div>
+      </div>
+      <div class="custom-shape-divider-bottom">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+            class="shape-fill"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Learn -->
+    <section id="learn" class="section fade-in-up reveal">
+      <div class="container">
+        <h2 class="section-title" data-i18n="learn.title">Menstrual Health Education</h2>
+        <p class="section-subtitle" data-i18n="learn.subtitle">According to the World Health Organization (WHO),
+          menstrual health is an integral part of overall reproductive health and rights.</p>
+        <a href="https://www.unicef.org/press-releases/fact-sheet-menstrual-health-and-hygiene-management-still-out-reach-many" target="_blank" rel="noopener noreferrer"
+          class="link-source">Source: UNICEF Fact Sheets <i data-lucide="arrow-up-right"></i></a>
+        <div class="grid" id="learn-grid">
+          <div class="card learn-card">
+            <h3><i data-lucide="droplet"></i> The Basics of Menstruation</h3>
+            <p>Understand the science behind your period, the menstrual cycle timeline, and normal biological functions. Knowledge is your first step to health.</p>
+          </div>
+          <div class="card learn-card">
+            <h3><i data-lucide="package"></i> Hygiene & Product Choices</h3>
+            <p>Learn about different menstrual products—from pads and tampons to menstrual cups and cloth pads—and safe disposal practices.</p>
+          </div>
+          <div class="card learn-card">
+            <h3>🥑 Nutrition & Self-Care</h3>
+            <p>Discover foods that help alleviate cramps (like iron and magnesium), the importance of hydration, and what to avoid during your cycle.</p>
+          </div>
+          <div class="card learn-card">
+            <h3>🛑 Myths vs. Facts</h3>
+            <p>Bust common cultural taboos and myths. Menstruation is a natural biological process, not a reason for isolation or restriction.</p>
+          </div>
+          <div class="card learn-card">
+            <h3><i data-lucide="stethoscope"></i> When to See a Doctor</h3>
+            <p>Recognize red flags such as severe pain, abnormally heavy bleeding, consistently missing periods, or other signs that need medical care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disorders Section -->
+    <section id="disorders" class="section bg-soft fade-in-up reveal">
+      <div class="container">
+        <h2 class="section-title text-center">Menstrual Related Disorders</h2>
+        <p class="section-subtitle text-center" style="max-width: 700px; margin: 0 auto 3rem auto;">Awareness is the
+          first step to care. Understanding what's normal and what isn't can save years of silent suffering.</p>
+
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem;">
+
+          <!-- 1. PMOS -->
+          <div class="card disorder-card" onclick="openDisorderModal('Polyendocrine Metabolic Ovarian Syndrome (PMOS)', 'A hormonal disorder causing enlarged ovaries with small cysts on the outer edges, leading to irregular periods, excess hair growth, and sometimes fertility issues.')">
+            <span class="disorder-tag">Hormonal</span>
+            <h3>Polyendocrine Metabolic Ovarian Syndrome (PMOS)</h3>
+            <ul>
+              <li>Irregular periods</li>
+              <li>Weight gain & Acne</li>
+              <li>Excess facial/body hair & Hair thinning</li>
+              <li>Difficulty conceiving</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> One of the most common hormonal disorders in
+              young women.</p>
+          </div>
+
+          <!-- 2. Endometriosis -->
+          <div class="card disorder-card" onclick="openDisorderModal('Endometriosis', 'A painful condition where tissue similar to the lining inside the uterus grows outside it, often on the ovaries or fallopian tubes, causing severe pelvic pain.')">
+            <span class="disorder-tag">Chronic Pain</span>
+            <h3>Endometriosis</h3>
+            <ul>
+              <li>Extremely painful periods</li>
+              <li>Pain during bowel movements</li>
+              <li>Chronic pelvic pain & Heavy bleeding</li>
+              <li>Infertility</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> Diagnosis often takes years because pain is
+              dismissed as “normal.”</p>
+          </div>
+
+          <!-- 3. Dysmenorrhea -->
+          <div class="card disorder-card" onclick="openDisorderModal('Dysmenorrhea (Severe Cramps)', 'Severe and frequent menstrual cramps and pelvic pain associated with menstruation that significantly interferes with daily activities.')">
+            <span class="disorder-tag">Pain Disorder</span>
+            <h3>Dysmenorrhea (Severe Cramps)</h3>
+            <ul>
+              <li>Severe cramps</li>
+              <li>Nausea & Vomiting</li>
+              <li>Fainting</li>
+              <li>Missing school/work</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> Many girls suffer silently thinking
+              debilitating pain is completely normal.</p>
+          </div>
+
+          <!-- 4. Menorrhagia -->
+          <div class="card disorder-card" onclick="openDisorderModal('Menorrhagia (Heavy Bleeding)', 'Menstrual periods with abnormally heavy or prolonged bleeding that can lead to fatigue, anemia, and disruption of normal life.')">
+            <span class="disorder-tag">Bleeding Disorder</span>
+            <h3>Menorrhagia (Heavy Bleeding)</h3>
+            <ul>
+              <li>Bleeding for more than 7 days</li>
+              <li>Soaking pads rapidly</li>
+              <li>Blood clots</li>
+              <li>Fatigue and anemia</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> Can severely affect daily life, productivity, and overall
+              physical health.</p>
+          </div>
+
+          <!-- 5. Amenorrhea -->
+          <div class="card disorder-card" onclick="openDisorderModal('Amenorrhea', 'The absence of menstruation. It can be primary (never starting periods by age 15) or secondary (missing three or more periods in a row).')">
+            <span class="disorder-tag">Cycle Absence</span>
+            <h3>Amenorrhea</h3>
+            <ul>
+              <li>Never getting periods</li>
+              <li>Periods suddenly stopping</li>
+              <li>Caused by stress, malnutrition, or hormonal imbalance</li>
+              <li>Can result from excessive exercise or PMOS</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> Absence of menstruation is a critical health indicator
+              that requires medical attention.</p>
+          </div>
+
+          <!-- 6. Adenomyosis -->
+          <div class="card disorder-card" onclick="openDisorderModal('Adenomyosis', 'A condition where the inner lining of the uterus breaks through the muscle wall of the uterus, causing menstrual cramps, lower abdominal pressure, and bloating.')">
+            <span class="disorder-tag">Uterine Disorder</span>
+            <h3>Adenomyosis</h3>
+            <ul>
+              <li>Heavy bleeding</li>
+              <li>Severe cramps</li>
+              <li>Enlarged uterus</li>
+              <li>Pelvic pressure</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> Often confused with normal period pain, leading to
+              delayed diagnosis.</p>
+          </div>
+
+          <!-- 7. PMS -->
+          <div class="card disorder-card" onclick="openDisorderModal('Premenstrual Syndrome (PMS)', 'A common combination of physical and emotional symptoms that occur 1 to 2 weeks before menstruation, including mood swings, tender breasts, food cravings, fatigue, irritability, and depression.')">
+            <span class="disorder-tag">Physical/Emotional</span>
+            <h3>Premenstrual Syndrome (PMS)</h3>
+            <ul>
+              <li>Mood swings & Irritability</li>
+              <li>Bloating & Fatigue</li>
+              <li>Breast tenderness</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> Very common but often misunderstood or trivialized by
+              society.</p>
+          </div>
+
+          <!-- 8. PMDD -->
+          <div class="card disorder-card" onclick="openDisorderModal('Premenstrual Dysphoric Disorder', 'A severe, sometimes disabling extension of premenstrual syndrome (PMS). It causes extreme mood shifts that can disrupt work and damage relationships.')">
+            <span class="disorder-tag">Mental Health</span>
+            <h3>Premenstrual Dysphoric Disorder</h3>
+            <ul>
+              <li>Severe depression</li>
+              <li>Extreme anxiety</li>
+              <li>Anger and irritability</li>
+              <li>Emotional instability</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> This is a serious condition that affects mental health
+              significantly and requires support.</p>
+          </div>
+
+          <!-- 9. Uterine Fibroids -->
+          <div class="card disorder-card" onclick="openDisorderModal('Uterine Fibroids', 'Noncancerous growths of the uterus that often appear during childbearing years. They aren\'t associated with an increased risk of uterine cancer and almost never develop into cancer.')">
+            <span class="disorder-tag">Growths</span>
+            <h3>Uterine Fibroids</h3>
+            <ul>
+              <li>Heavy bleeding</li>
+              <li>Pelvic pain</li>
+              <li>Frequent urination</li>
+              <li>Unusually long periods</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> Non-cancerous growths that are very common in adult
+              women.</p>
+          </div>
+
+          <!-- 10. Irregular Cycles -->
+          <div class="card disorder-card" onclick="openDisorderModal('Irregular Menstrual Cycles', 'Menstrual cycles where the length of the cycle varies significantly from month to month. Can be caused by various factors including stress, diet, extreme exercise, or underlying conditions like PMOS or thyroid issues.')">
+            <span class="disorder-tag">Symptom</span>
+            <h3>Irregular Menstrual Cycles</h3>
+            <ul>
+              <li>Often a sign of PMOS</li>
+              <li>Can indicate thyroid disorders</li>
+              <li>Triggered by stress or malnutrition</li>
+              <li>Hormonal imbalances</li>
+            </ul>
+            <p class="disorder-note"><strong>Why It Matters:</strong> A highly crucial awareness topic for teenagers
+              navigating puberty.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PDF RESEARCH INSIGHTS -->
+    <section id="insights-pdf" class="section insights-pdf-section fade-in-up">
+      <div class="container">
+        <h2 class="section-title" data-i18n="research.title">Research Insights</h2>
+        <p class="section-subtitle" data-i18n="research.subtitle">Key findings from our three published public health
+          reports on menstrual equity in
+          India and globally.</p>
+
+        <!-- Tabs -->
+        <div class="insights-tabs">
+          <button class="tab-btn active" data-tab="stigma"><i data-lucide="megaphone"></i> Stigma &amp; Silence</button>
+          <button class="tab-btn" data-tab="education"><i data-lucide="graduation-cap"></i> Education Gap</button>
+          <button class="tab-btn" data-tab="poverty"><i data-lucide="package"></i> Period Poverty</button>
+        </div>
+
+        <!-- Tab 1: Stigma -->
+        <div class="tab-panel active" id="tab-stigma">
+          <div class="pdf-insight-hero">
+            <h3>The Silence That Harms: How Stigma Blocks Menstrual Discussion</h3>
+            <p>Across cultures, income levels, and education systems, menstruation remains one of the most silenced
+              subjects in a girl's life. This silence is not passive — it is enforced, learned, and inherited. Breaking
+              it is one of the most urgent challenges in adolescent health.</p>
+          </div>
+          <div class="stats-row">
+            <div class="stat-bubble">
+              <div class="stat-num">2 in 3</div>
+              <div class="stat-label">Adolescent girls say stigma made them afraid to discuss periods with any adult
+              </div>
+            </div>
+            <div class="stat-bubble">
+              <div class="stat-num">48%</div>
+              <div class="stat-label">Teachers in a global survey felt uncomfortable addressing menstruation in class
+              </div>
+            </div>
+            <div class="stat-bubble">
+              <div class="stat-num">70%+</div>
+              <div class="stat-label">Girls in South Asia report their mothers never spoke openly about menstruation
+              </div>
+            </div>
+          </div>
+          <div class="quote-block">
+            <p>Stigma does not just silence individuals — it silences entire systems. When a teacher refuses to say the
+              word menstruation in class, she is transmitting an institutional message: this is not something we
+              discuss.</p>
+          </div>
+          <div class="insights-cards-grid">
+            <div class="insight-card">
+              <h4><i data-lucide="home"></i> At Home</h4>
+              <p>Mothers whisper warnings in private. Fathers are excluded entirely. Menstruation is framed as a secret
+                rather than a normal biological event, teaching girls their bodies require concealment.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="school"></i> In Schools</h4>
+              <p>Teachers skip or rush through reproductive health units. Mixed-gender classrooms make frank discussion
+                feel impossible. The curriculum exists on paper but is rarely delivered with honesty.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="users"></i> Among Peers</h4>
+              <p>Menstruation becomes a source of teasing and embarrassment. Girls who are visibly unprepared face
+                ridicule, deepening pressure to stay silent about anything period-related.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="globe"></i> In Communities</h4>
+              <p>Religious, cultural, and traditional norms label menstruating women as impure or spiritually dangerous,
+                actively suppressing factual conversation at every level.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="trending-down"></i> On Education</h4>
+              <p>Absenteeism during menstruation, withdrawal from sports, dropout in settings without WASH facilities,
+                and reduced classroom confidence are direct documented outcomes.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="stethoscope"></i> On Health</h4>
+              <p>Untreated dysmenorrhea, PMOS, endometriosis and poor menstrual hygiene increase infection risk. Girls
+                delay seeking reproductive care due to shame enforced by stigma.</p>
+            </div>
+          </div>
+          <div class="pdf-download-bar">
+            <div>
+              <h4>Full Report: Stigma &amp; Menstrual Silence</h4>
+              <p>Qualitative &amp; quantitative data on societal stigma surrounding menstruation</p>
+            </div>
+            <a href="insights-details/stigma-menstrual-silence.pdf" target="_blank" class="btn btn-white">📄 Download
+              PDF</a>
+          </div>
+        </div>
+
+        <!-- Tab 2: Education Gap -->
+        <div class="tab-panel" id="tab-education">
+          <div class="pdf-insight-hero">
+            <h3>Arriving Unprepared: The Menstrual Education Gap</h3>
+            <p>Millions of girls experience their first period without any prior knowledge, causing fear, shame, and
+              long-term consequences for their health, education, and wellbeing. A girl who understands her body arrives
+              at menarche with confidence instead of fear.</p>
+          </div>
+          <div class="stats-row">
+            <div class="stat-bubble">
+              <div class="stat-num">1 in 2</div>
+              <div class="stat-label">Girls in low-income settings receive no menstrual education before menarche</div>
+            </div>
+            <div class="stat-bubble">
+              <div class="stat-num">79%</div>
+              <div class="stat-label">Of girls in some regions report fear or shock upon experiencing their first period
+              </div>
+            </div>
+            <div class="stat-bubble">
+              <div class="stat-num">45+</div>
+              <div class="stat-label">Countries where menstruation remains a taboo topic in schools and homes</div>
+            </div>
+          </div>
+          <div class="quote-block">
+            <p>The first period is a formative moment. When girls are unprepared, the effects ripple across their
+              education, health, and sense of self for years to come.</p>
+          </div>
+          <div class="insights-cards-grid">
+            <div class="insight-card">
+              <h4><i data-lucide="frown"></i> Emotional Impact</h4>
+              <p>Studies across South Asia and Sub-Saharan Africa document girls believing they were bleeding to death
+                or had contracted a disease. Acute fears evolve into lasting anxiety and negative body image.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="library"></i> Educational Impact</h4>
+              <p>Unprepared girls are more likely to miss school, avoid communal activities, and in regions without
+                sanitation, permanently withdraw from formal education.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="hospital"></i> Health Consequences</h4>
+              <p>Uninformed girls rarely recognise severe dysmenorrhea, PMOS, or endometriosis. They don't seek care and
+                don't practice adequate hygiene, increasing infection risk.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="target"></i> What Works: Early Education</h4>
+              <p>Teaching menstrual health before age 10 normalises it and reduces fear. Education before menarche is
+                measurably more effective than remedial education after the fact.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="users"></i> Caregiver Training</h4>
+              <p>Equipping parents and guardians with language and confidence to talk openly with girls at home
+                dramatically improves outcomes. Girls whose mothers spoke openly report far less fear.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="user"></i> Including Boys Matters</h4>
+              <p>Including boys in menstrual health education reduces stigma at the community level and builds empathy
+                in shared spaces such as schools and homes.</p>
+            </div>
+          </div>
+          <div class="pdf-download-bar">
+            <div>
+              <h4>Full Report: Prior Menstrual Education Gap</h4>
+              <p>Survey results on the education gap before a girl's first period</p>
+            </div>
+            <a href="insights-details/menstrual-education-gap.pdf"
+              target="_blank" class="btn btn-white">📄 Download PDF</a>
+          </div>
+        </div>
+
+        <!-- Tab 3: Period Poverty -->
+        <div class="tab-panel" id="tab-poverty">
+          <div class="pdf-insight-hero">
+            <h3>Period Poverty: When Products Are Out of Reach</h3>
+            <p>Period poverty — the inability to access safe, affordable menstrual products — affects hundreds of
+              millions of women globally. It is entirely solvable. What has been lacking is political will. Access to
+              sanitary products is not a privilege. It is a basic health right.</p>
+          </div>
+          <div class="stats-row">
+            <div class="stat-bubble">
+              <div class="stat-num">65%</div>
+              <div class="stat-label">Girls in Sub-Saharan Africa lack consistent access to any commercial menstrual
+                product</div>
+            </div>
+            <div class="stat-bubble">
+              <div class="stat-num">71%</div>
+              <div class="stat-label">Women in rural South Asia use homemade cloth as their primary menstrual material
+              </div>
+            </div>
+            <div class="stat-bubble">
+              <div class="stat-num">1 in 3</div>
+              <div class="stat-label">Low-income girls in Latin America reported missing school during their period
+                (2022 survey)</div>
+            </div>
+            <div class="stat-bubble">
+              <div class="stat-num">60 days</div>
+              <div class="stat-label">School days lost per year by girls who miss 3–5 days each cycle due to period
+                poverty</div>
+            </div>
+          </div>
+          <div class="quote-block">
+            <p>A girl who cannot afford a pad is not simply inconvenienced. She faces a concrete health risk every month
+              that accumulates across years of reproductive life.</p>
+          </div>
+          <div class="insights-cards-grid">
+            <div class="insight-card">
+              <h4><i data-lucide="library"></i> The Education Penalty</h4>
+              <p>Girls who cannot manage their periods miss 3–5 school days per cycle. Across a year, this means 36–60
+                missed school days, directly linked to lower exam performance and dropout.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="refresh-cw"></i> The Poverty Trap</h4>
+              <p>Period poverty and economic poverty are mutually reinforcing. When a girl drops out due to menstrual
+                management failure, lifetime earnings decrease — and the cycle repeats for her daughters.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="alert-triangle"></i> Unsafe Substitutes</h4>
+              <p>Rags, newspaper, leaves, bark, and ash are used as substitutes globally — each carrying serious
+                bacterial and fungal infection risks. Overextended product use elevates toxic shock risk.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="landmark"></i> Policy Solutions</h4>
+              <p>20+ countries have eliminated the tampon tax since 2024 (UK, Canada, Australia, Germany, Kenya),
+                reducing prices by 5–20%. Tax repeal paired with access programmes transforms outcomes.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="recycle"></i> Reusable Products</h4>
+              <p>Reusable cloth pads and menstrual cups transform access where supply chains for disposables are
+                unreliable. A single cup can last 10 years, eliminating monthly product costs entirely.</p>
+            </div>
+            <div class="insight-card">
+              <h4><i data-lucide="brain"></i> Mental Health Impact</h4>
+              <p>Period poverty causes anxiety, humiliation, and social withdrawal. Repeated monthly deprivation creates
+                long-term psychological burden and erodes self-confidence in public settings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flowcharts & Data -->
+    <section id="flowcharts" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title">Physiology & Lifestyle Impacts</h2>
+        <p class="section-subtitle">Visualizing the effects of the menstrual cycle and urbanization based on our
+          longitudinal research data.</p>
+
+        <div class="insights-cards-grid" style="grid-template-columns: 1fr; margin-top: 2rem;">
+          <div class="insight-card card" style="background: var(--color-surface); position: relative;">
+            <h4
+              style="text-align:center; font-family: var(--font-display); font-size: 1.5rem; color: var(--color-crimson); display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+              Cycle Phases & Physiological Changes <button class="info-btn" data-modal="cycle-modal"
+                aria-label="More Info"
+                style="background: none; border: none; cursor: pointer; font-size: 1.2rem; transition: transform 0.2s;"
+                title="Learn more about Cycle Phases"><i data-lucide="info"></i></button></h4>
+            <pre class="mermaid"
+              style="display:flex; justify-content:center; padding: 2rem 0; background: transparent; border: none;">
+              graph TD
+              A[Menstrual Phase] --> B[Follicular Phase]
+              B --> C[Ovulation]
+              C --> D[Luteal Phase]
+              A -->|Low Estrogen/Progesterone| E(Fatigue, Lower BBT)
+              B -->|Rising Estrogen| F(High Energy, Improved Mood)
+              C -->|Estrogen Peak| G(Peak Energy, Slight BBT rise)
+              D -->|Rising Progesterone| H(PMS Symptoms, Higher BBT, Shift in Metabolism)
+            </pre>
+            <p style="text-align: center; margin-top: 0.5rem;"><a
+                href="https://iris.who.int/server/api/core/bitstreams/c71c27c5-91c0-4412-bdf3-65a099f841ac/content" target="_blank" rel="noopener noreferrer"
+                class="link-source" style="font-size: 0.9rem;">Source: World Health Organization (WHO) & Rigel
+                Foundation Research <i data-lucide="arrow-up-right"></i></a></p>
+          </div>
+
+          <div class="insight-card card"
+            style="background: var(--color-surface); margin-top: 2rem; position: relative;">
+            <h4
+              style="text-align:center; font-family: var(--font-display); font-size: 1.5rem; color: var(--color-crimson); display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+              Urbanization Impact on Menstrual Health <button class="info-btn" data-modal="urban-modal"
+                aria-label="More Info"
+                style="background: none; border: none; cursor: pointer; font-size: 1.2rem; transition: transform 0.2s;"
+                title="Learn more about Urbanization Impacts"><i data-lucide="info"></i></button></h4>
+            <pre class="mermaid"
+              style="display:flex; justify-content:center; padding: 2rem 0; background: transparent; border: none;">
+              flowchart LR
+              U((Urbanization)) --> S[Higher Stress Levels]
+              U --> D[Dietary Changes/Processed Foods]
+              U --> A[Better Access to Hygiene Products]
+              S --> I(Cycle Irregularity)
+              D --> I
+              A --> M(Improved Hygiene)
+            </pre>
+            <p style="text-align: center; margin-top: 0.5rem;"><a href="#insights-pdf" aria-label="View Research Insights" class="link-source"
+                style="font-size: 0.9rem;">Source: Rigel Foundation Field Data & Longitudinal Research <i data-lucide="arrow-up-right"></i></a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracker -->
+    <section id="tracker" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title" data-i18n="tracker.title">Private Period Tracker</h2>
+        <p class="section-subtitle" data-i18n="tracker.subtitle">Track your cycle locally on your device. Your data
+          never leaves your phone.</p>
+        <div class="tracker-card card">
+          <form id="tracker-form">
+            <div class="form-group">
+              <label for="last-period" data-i18n="tracker.last_period_label">First day of last period:</label>
+              <input type="date" id="last-period" required>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label for="cycle-length" data-i18n="tracker.cycle_length_label">Cycle length (days):</label>
+                <input type="number" id="cycle-length" value="28" min="21" max="45" required>
+              </div>
+              <div class="form-group">
+                <label for="period-duration">Period duration (days):</label>
+                <input type="number" id="period-duration" value="5" min="1" max="10" required>
+              </div>
+            </div>
+
+            <h4 style="margin-top: 0.5rem; margin-bottom: 0.8rem; color: var(--color-crimson); font-family: var(--font-display); font-size: 1.1rem;">Health Profile (Optional)</h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="user-age">Age:</label>
+                <input type="number" id="user-age" placeholder="e.g. 24" min="10" max="80">
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label>Height (ft & in):</label>
+                <div style="display: flex; gap: 0.5rem;">
+                  <input type="number" id="user-height-ft" placeholder="ft" min="1" max="8">
+                  <input type="number" id="user-height-in" placeholder="in" min="0" max="11">
+                </div>
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="user-weight">Weight (kg):</label>
+                <input type="number" id="user-weight" placeholder="e.g. 60" min="30" max="200">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n="tracker.calculate_btn">Calculate</button>
+          </form>
+          <div id="tracker-result" class="hidden">
+            <!-- Clinical Print Header -->
+            <div class="print-clinical-header">
+              <h1 data-i18n="tracker.print_title">Maa Menstrual Health Tracker</h1>
+              <p data-i18n="tracker.print_subtitle">Generated Clinical Patient Report • Confidentially Prepared Client-Side</p>
+            </div>
+            <div class="current-status-box">
+              <h3>Today: Day <span id="current-cycle-day"></span> of your cycle</h3>
+              <div id="cycle-ring-container">
+                <svg id="cycle-ring-svg" viewBox="0 0 200 200"></svg>
+                <div id="phaseIcon"></div>
+              </div>
+              <p class="phase-name" id="current-phase-name"></p>
+              <p class="phase-insight" id="current-phase-insight"></p>
+            </div>
+
+            <div class="tracker-grid">
+              <div class="result-box">
+                <h3 data-i18n="tracker.next_period">Next Period</h3>
+                <p id="next-date" class="highlight-date"></p>
+                <p class="countdown"><span id="days-countdown"></span> <span data-i18n="tracker.days_away">days
+                    away</span></p>
+              </div>
+              <div class="result-box">
+                <h3 data-i18n="tracker.fertile_window">Estimated Fertile Window</h3>
+                <p id="fertile-dates"></p>
+              </div>
+              <div class="result-box" id="unicef-insight-box" style="display: none; grid-column: 1 / -1; background: var(--color-surface); border-left: 4px solid var(--color-primary);">
+                <h3 id="unicef-insight-title" style="color: var(--color-primary); display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;"><i data-lucide="info"></i> Health Insight (UNICEF)</h3>
+                <p id="unicef-insight-text" style="font-size: 0.95rem; margin-top: 0.5rem;"></p>
+              </div>
+            </div>
+
+            <div class="symptom-logger">
+              <h4 data-i18n="tracker.quick_log_title">Quick Log Today</h4>
+              <div class="symptom-tags">
+                <button type="button" class="tag-btn" data-symptom="cramps"><i data-lucide="droplet"></i> <span data-i18n="tracker.symptom_cramps">Cramps</span></button>
+                <button type="button" class="tag-btn" data-symptom="headache"><i data-lucide="thermometer"></i> <span data-i18n="tracker.symptom_headache">Headache</span></button>
+                <button type="button" class="tag-btn" data-symptom="bloating"><i data-lucide="wind"></i> <span data-i18n="tracker.symptom_bloating">Bloating</span></button>
+                <button type="button" class="tag-btn" data-symptom="fatigue"><i data-lucide="moon"></i> <span data-i18n="tracker.symptom_fatigue">Fatigue</span></button>
+                <button type="button" class="tag-btn" data-symptom="happy"><i data-lucide="smile"></i> <span data-i18n="tracker.symptom_happy">Happy</span></button>
+                <button type="button" class="tag-btn" data-symptom="sad"><i data-lucide="frown"></i> <span data-i18n="tracker.symptom_sad">Sad</span></button>
+              </div>
+              <div style="display: flex; gap: 0.5rem; justify-content: center; margin-top: 1rem;">
+                <button type="button" id="save-symptoms-btn" class="btn btn-primary btn-sm" style="display: flex; align-items: center; gap: 0.3rem; padding: 0.5rem 1.2rem; border-radius: 9999px;">
+                  <i data-lucide="save" style="width: 16px; height: 16px;"></i> <span data-i18n="tracker.save_symptoms">Save Symptoms</span>
+                </button>
+              </div>
+              <p class="log-msg" id="log-msg" style="margin-top: 0.5rem; min-height: 1.2rem; text-align: center; color: var(--color-crimson); font-weight: 600;"></p>
+            </div>
+
+            <!-- Smart Cycle Reminders -->
+            <div class="reminders-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="bell"></i> <span data-i18n="tracker.reminders_title">Smart Cycle Reminders</span>
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;" data-i18n="tracker.reminders_desc">
+                Receive gentle browser notifications to prepare you for your upcoming period, ovulation day, or fertile window. No background trackers, 100% private.
+              </p>
+              
+              <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <!-- Access State Control -->
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-bottom: 1rem; border-bottom: 1px dashed var(--red-100);">
+                  <div>
+                    <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminders_access_title">Notification Access</strong>
+                    <span style="font-size: 0.82rem; color: var(--color-text-muted);" id="notification-status-text" data-i18n="tracker.reminders_access_desc">Enable notifications to toggle specific reminders.</span>
+                  </div>
+                  <button type="button" id="enable-notifications-btn" class="btn btn-primary btn-sm" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="bell-ring"></i> <span data-i18n="tracker.enable_reminders_btn">Enable Reminders</span>
+                  </button>
+                </div>
+                
+                <!-- Specific Alert Toggles -->
+                <div id="reminder-options-container" style="display: none; flex-direction: column; gap: 1rem; margin-top: 0.5rem;">
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminder_period_title">Period Alert</strong>
+                      <span style="font-size: 0.82rem; color: var(--color-text-muted);" data-i18n="tracker.reminder_period_desc">Notify me 2 days before my predicted period is due.</span>
+                    </div>
+                    <label class="switch-toggle" aria-label="Toggle Period Alert Reminder">
+                      <input type="checkbox" id="reminder-period-toggle" checked>
+                      <span class="slider-round"></span>
+                    </label>
+                  </div>
+                  
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminder_ovulation_title">Ovulation Alert</strong>
+                      <span style="font-size: 0.82rem; color: var(--color-text-muted);" data-i18n="tracker.reminder_ovulation_desc">Notify me on my predicted peak ovulation day.</span>
+                    </div>
+                    <label class="switch-toggle" aria-label="Toggle Ovulation Alert Reminder">
+                      <input type="checkbox" id="reminder-ovulation-toggle" checked>
+                      <span class="slider-round"></span>
+                    </label>
+                  </div>
+                  
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminder_fertile_title">Fertile Window Alert</strong>
+                      <span style="font-size: 0.82rem; color: var(--color-text-muted);" data-i18n="tracker.reminder_fertile_desc">Notify me when my estimated fertile window begins.</span>
+                    </div>
+                    <label class="switch-toggle" aria-label="Toggle Fertile Window Alert Reminder">
+                      <input type="checkbox" id="reminder-fertile-toggle">
+                      <span class="slider-round"></span>
+                    </label>
+                  </div>
+                  
+                  <div style="margin-top: 0.5rem; display: flex; justify-content: flex-end;">
+                    <button type="button" id="test-reminder-btn" class="btn btn-ghost btn-sm" style="border: 1px solid var(--red-200); color: var(--color-crimson); font-size: 0.8rem; padding: 0.3rem 0.8rem; display: flex; align-items: center; gap: 0.3rem;">
+                      <i data-lucide="send"></i> <span data-i18n="tracker.test_notification_btn">Test Notification</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Period History Calendar & Logging -->
+            <div class="calendar-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="calendar"></i> Period History Calendar
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                Tap on any day in the calendar to view, log, or edit your period flow and spotting.
+              </p>
+
+              <!-- Calendar Header -->
+              <div class="calendar-header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                <button type="button" id="prev-month-btn" class="btn btn-ghost btn-sm" style="padding: 0.4rem 0.8rem; border: 1px solid var(--red-200);"><i data-lucide="chevron-left"></i></button>
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 0.25rem;">
+                  <h4 id="calendar-month-year" style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-obsidian); margin: 0; font-weight: 700;">Month Year</h4>
+                  <button type="button" id="today-month-btn" class="btn btn-ghost btn-xs" style="padding: 0.2rem 0.6rem; border: 1px solid var(--red-200); font-size: 0.75rem; font-weight: 600; border-radius: 4px; color: var(--color-crimson);" data-i18n="tracker.today_btn">Today</button>
+                </div>
+                <button type="button" id="next-month-btn" class="btn btn-ghost btn-sm" style="padding: 0.4rem 0.8rem; border: 1px solid var(--red-200);"><i data-lucide="chevron-right"></i></button>
+              </div>
+
+              <!-- Weekdays -->
+              <div class="calendar-weekdays" style="display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-weight: 700; font-size: 0.85rem; color: var(--color-crimson); margin-bottom: 0.5rem;">
+                <div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div>
+              </div>
+
+              <!-- Days Grid -->
+              <div id="calendar-days" class="calendar-days-grid">
+                <!-- Dynamically filled -->
+              </div>
+
+              <!-- Legend -->
+              <div class="calendar-legend" style="display: flex; flex-wrap: wrap; gap: 0.8rem; font-size: 0.8rem; padding-top: 1.2rem; border-top: 1px solid var(--red-100); margin-bottom: 1.5rem; justify-content: center;">
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #FDA4AF; border: 1px solid #E11D48; display: inline-block;"></span>
+                  <span>Light Flow</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #FB7185; border: 1px solid #E11D48; display: inline-block;"></span>
+                  <span>Medium Flow</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #E11D48; border: 1px solid #9F1239; display: inline-block;"></span>
+                  <span>Heavy Flow</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #9F1239; border: 1px solid #4C0519; display: inline-block;"></span>
+                  <span>Super Heavy</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #DBEAFE; border: 2px solid #3B82F6; display: inline-block;"></span>
+                  <span>Fertile/Ovulation</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; border: 2px dashed #F0635A; display: inline-block; background: transparent;"></span>
+                  <span>Predicted Period</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 8px; height: 8px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                  <span>Red Spotting</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 8px; height: 8px; border-radius: 50%; background: #78350F; display: inline-block;"></span>
+                  <span>Brown Spotting</span>
+                </div>
+              </div>
+
+              <!-- Day Logging Panel (Hidden until a day is clicked) -->
+              <div id="day-log-panel" class="day-log-panel" style="background: rgba(255,255,255,0.7); border-radius: var(--radius-md); padding: 1.2rem; border: 1px solid var(--red-200); display: none;">
+                <h4 style="margin-top: 0; margin-bottom: 0.8rem; color: var(--color-obsidian); font-family: var(--font-display); font-size: 1.1rem; font-weight: 700;">
+                  Log for <span id="log-selected-date" style="color: var(--color-crimson);">Select a date</span>
+                </h4>
+                
+                <!-- Period Flow Level Selection -->
+                <div style="margin-bottom: 1rem;">
+                  <span style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--color-obsidian); margin-bottom: 0.4rem;">Period Flow:</span>
+                  <div class="flow-selector-group" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm active" data-flow="none" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200);">None</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="light" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Light</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="medium" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Medium</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="heavy" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Heavy</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="super-heavy" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Super Heavy</button>
+                  </div>
+                </div>
+
+                <!-- Spotting Section -->
+                <div style="margin-bottom: 1rem;">
+                  <span style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--color-obsidian); margin-bottom: 0.4rem;">Spotting:</span>
+                  <div class="spotting-selector-group" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <button type="button" class="spot-btn btn btn-ghost btn-sm active" data-spotting="none" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200);">None</button>
+                    <button type="button" class="spot-btn btn btn-ghost btn-sm" data-spotting="red" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #EF4444;">Red Spotting</button>
+                    <button type="button" class="spot-btn btn btn-ghost btn-sm" data-spotting="brown" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #78350F;">Brown Spotting</button>
+                  </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div style="display: flex; gap: 0.5rem; justify-content: flex-end; margin-top: 1.2rem;">
+                  <button type="button" id="clear-day-log-btn" class="btn btn-ghost btn-sm" style="color: var(--color-crimson); border: 1px solid var(--red-200);">Clear Log</button>
+                  <button type="button" id="save-day-log-btn" class="btn btn-primary btn-sm">Save Log</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 10-Year Period & Fertility Forecast Dashboard -->
+            <div class="forecast-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="line-chart"></i> 10-Year Period &amp; Fertility Forecast Dashboard
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                Explore your projected period, fertile window, and ovulation calendars for the next 10 years (2026 - 2036).
+              </p>
+
+              <!-- Forecast Overview Stats -->
+              <div class="forecast-stats-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+                <div class="forecast-stat-card" style="background: var(--red-50); border: 1px solid var(--red-100); padding: 1rem; border-radius: var(--radius-md); text-align: center;">
+                  <span style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Projected Cycles</span>
+                  <strong id="forecast-total-cycles" style="font-size: 1.75rem; color: var(--color-crimson); display: block; margin-top: 0.2rem;">--</strong>
+                </div>
+                <div class="forecast-stat-card" style="background: var(--red-50); border: 1px solid var(--red-100); padding: 1rem; border-radius: var(--radius-md); text-align: center;">
+                  <span style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Bleeding Days</span>
+                  <strong id="forecast-total-flow-days" style="font-size: 1.75rem; color: var(--color-crimson); display: block; margin-top: 0.2rem;">--</strong>
+                </div>
+                <div class="forecast-stat-card" style="background: var(--red-50); border: 1px solid var(--red-100); padding: 1rem; border-radius: var(--radius-md); text-align: center;">
+                  <span style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Peak Ovulation Days</span>
+                  <strong id="forecast-total-ovulations" style="font-size: 1.75rem; color: var(--color-crimson); display: block; margin-top: 0.2rem;">--</strong>
+                </div>
+              </div>
+
+              <!-- Forecast Export Buttons -->
+              <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
+                <button type="button" id="export-forecast-csv" class="btn btn-secondary btn-sm" style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="file-spreadsheet"></i> Export 10-Year CSV</button>
+                <button type="button" id="export-forecast-json" class="btn btn-ghost btn-sm" style="display: flex; align-items: center; gap: 0.5rem; border: 1px solid var(--red-200);"><i data-lucide="file-json"></i> Export 10-Year JSON</button>
+              </div>
+
+              <!-- Interactive Year Selector -->
+              <div class="forecast-year-tabs-container" style="margin-bottom: 1.5rem;">
+                <span style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--color-obsidian); margin-bottom: 0.5rem;">Select Calendar Year:</span>
+                <div id="forecast-year-tabs" class="forecast-year-tabs" style="display: flex; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.5rem; -webkit-overflow-scrolling: touch;">
+                  <!-- Dynamically filled with tabs for next 10 years -->
+                </div>
+              </div>
+
+              <!-- Visual Forecast Timeline -->
+              <div class="forecast-visual-section" style="margin-bottom: 1.5rem;">
+                <h4 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--color-obsidian); margin-top: 0; margin-bottom: 0.8rem;">
+                  Yearly Timeline (<span id="forecast-selected-year" style="color: var(--color-crimson);">2026</span>)
+                </h4>
+                <div id="forecast-timeline" style="display: flex; flex-direction: column; gap: 0.6rem; max-height: 250px; overflow-y: auto; padding-right: 0.5rem; border: 1px solid var(--red-100); padding: 0.8rem; border-radius: var(--radius-md); background: #fafafa;">
+                  <!-- Dynamically filled timeline items -->
+                </div>
+              </div>
+
+
+            </div>
+
+            <!-- Cycle Insights & History Section -->
+            <div class="insights-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="bar-chart-3"></i> <span data-i18n="tracker.cycle_history_title">Cycle Length History</span>
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;" data-i18n="tracker.cycle_history_subtitle">
+                Track your menstrual cycle consistency and lengths over time.
+              </p>
+              
+              <!-- Container for dynamic SVG chart -->
+              <div id="cycle-insights-chart-container" style="position: relative; width: 100%; border: 1px solid var(--red-100); border-radius: var(--radius-md); background: white; padding: 1rem; min-height: 220px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                <!-- Filled dynamically by JavaScript -->
+              </div>
+            </div>
+
+            <!-- Symptom Correlation Dashboard Section -->
+            <div class="symptom-correlation-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="activity"></i> <span data-i18n="tracker.symptom_correlation_title">Symptom Correlation Dashboard</span>
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;" data-i18n="tracker.symptom_correlation_subtitle">
+                See which symptoms occur most frequently during different phases of your cycle.
+              </p>
+              
+              <!-- Container for dynamic heatmap -->
+              <div id="symptom-correlation-container" style="position: relative; width: 100%; border: 1px solid var(--red-100); border-radius: var(--radius-md); background: white; padding: 1.2rem; min-height: 250px; overflow: hidden;">
+                <!-- Filled dynamically by JavaScript -->
+              </div>
+              
+              <!-- Smart Clinical Insight Box -->
+              <div id="symptom-insights-box" class="insight-box" style="margin-top: 1.2rem; display: none; background: var(--red-50); border: 1px solid var(--red-100); border-left: 4px solid var(--color-primary); padding: 1rem; border-radius: var(--radius-md);">
+                <h4 style="font-family: var(--font-display); color: var(--color-crimson); margin: 0 0 0.4rem 0; font-size: 1.05rem; display: flex; align-items: center; gap: 0.4rem;">
+                  <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Dynamic Symptom Analysis
+                </h4>
+                <p id="symptom-insights-text" style="font-size: 0.9rem; color: var(--color-obsidian); margin: 0; line-height: 1.4;"></p>
+              </div>
+            </div>
+
+
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem; justify-content: center; flex-wrap: wrap;">
+              <button id="reset-tracker" class="btn btn-ghost btn-sm" data-i18n="tracker.reset_btn">Reset Data</button>
+              <button id="import-tracker" class="btn btn-ghost btn-sm" style="display: flex; align-items: center; gap: 0.5rem; border: 1px solid var(--red-200); color: var(--color-crimson);"><i data-lucide="upload"></i> <span data-i18n="tracker.import_btn">Import Data</span></button>
+              <input type="file" id="import-file-input" style="display: none;" accept=".json">
+              <button id="export-tracker" class="btn btn-secondary btn-sm" style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="download"></i> <span data-i18n="tracker.export_btn">Export Data</span></button>
+              <button id="generate-report-btn" class="btn btn-primary btn-sm" style="display: flex; align-items: center; gap: 0.5rem; background: var(--color-crimson); color: white;"><i data-lucide="printer"></i> <span data-i18n="tracker.generate_report_btn">Generate Doctor Report</span></button>
+            </div>
+
+            <!-- Clinical Print-Only Laboratory-Style Report -->
+            <div id="clinical-report-print-area" class="print-only">
+              <div class="report-header">
+                <div class="logo-area">
+                  <h1 data-i18n="tracker.clinical_report_title">Maa Menstrual Health Clinical Report</h1>
+                  <span class="confidential-badge" data-i18n="tracker.confidential_badge">Patient Confidential</span>
+                </div>
+                <p class="subtitle" data-i18n="tracker.clinical_report_subtitle">Prepared confidentially on device for medical consultation</p>
+              </div>
+
+              <div class="report-section patient-info-section">
+                <h2 data-i18n="tracker.patient_info">Patient Information</h2>
+                <div class="report-grid-3">
+                  <div><strong><span data-i18n="tracker.age">Age</span>:</strong> <span id="print-patient-age">--</span></div>
+                  <div><strong><span data-i18n="tracker.height">Height</span>:</strong> <span id="print-patient-height">--</span></div>
+                  <div><strong><span data-i18n="tracker.weight">Weight</span>:</strong> <span id="print-patient-weight">--</span></div>
+                </div>
+                <div class="report-grid-3" style="margin-top: 0.5rem;">
+                  <div><strong><span data-i18n="tracker.bmi">Calculated BMI</span>:</strong> <span id="print-patient-bmi">--</span></div>
+                  <div><strong><span data-i18n="tracker.generated_on">Generated On</span>:</strong> <span id="print-report-date">--</span></div>
+                  <div>&nbsp;</div>
+                </div>
+              </div>
+
+              <div class="report-section stats-section">
+                <h2 data-i18n="tracker.cycle_stats">Cycle Baseline Statistics</h2>
+                <div class="report-grid-3">
+                  <div>
+                    <span class="stat-label" data-i18n="tracker.avg_cycle_len">Average Cycle Length</span>
+                    <strong class="stat-val" id="print-avg-cycle-len">--</strong>
+                  </div>
+                  <div>
+                    <span class="stat-label" data-i18n="tracker.avg_flow_len">Average Period Flow</span>
+                    <strong class="stat-val" id="print-avg-flow-len">--</strong>
+                  </div>
+                  <div>
+                    <span class="stat-label" data-i18n="tracker.cycle_regularity">Cycle Regularity Score</span>
+                    <strong class="stat-val" id="print-cycle-regularity">--</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="report-section heatmap-section">
+                <h2 data-i18n="tracker.symptom_frequency_distribution">Symptom Phase Frequency Distribution</h2>
+                <p class="section-desc" data-i18n="tracker.heatmap_print_desc">Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).</p>
+                <div id="print-symptom-table-container">
+                  <!-- Generated dynamically in JS as a clean B&W table -->
+                </div>
+              </div>
+
+              <div class="report-section history-section">
+                <h2 data-i18n="tracker.last_six_cycles">Cycle Duration History</h2>
+                <div id="print-history-table-container">
+                  <!-- Generated dynamically in JS -->
+                </div>
+              </div>
+
+              <div class="report-section forecast-section-print">
+                <h2 data-i18n="tracker.three_month_forecast">Three-Month Clinical Forecast</h2>
+                <div id="print-forecast-table-container">
+                  <!-- Generated dynamically in JS -->
+                </div>
+              </div>
+
+              <div class="print-footer">
+                <p data-i18n="tracker.print_footer_note">Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Q&A -->
+    <section id="qa" class="section fade-in-up reveal">
+      <div class="container">
+        <h2 class="section-title" data-i18n="qa.title">Anonymous Q&amp;A</h2>
+        <p class="section-subtitle" data-i18n="qa.subtitle">Ask anything safely. No login required.</p>
+        <div class="qa-filter-container" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem auto 1.5rem auto; justify-content: center; max-width: 600px;">
+          <button type="button" class="qa-filter-pill active" data-category="all" data-i18n="qa.filter_all">All</button>
+          <button type="button" class="qa-filter-pill" data-category="General" data-i18n="qa.filter_general">General</button>
+          <button type="button" class="qa-filter-pill" data-category="Hygiene" data-i18n="qa.filter_hygiene">Hygiene</button>
+          <button type="button" class="qa-filter-pill" data-category="Health" data-i18n="qa.filter_health">Health</button>
+          <button type="button" class="qa-filter-pill" data-category="Nutrition" data-i18n="qa.filter_nutrition">Nutrition</button>
+          <button type="button" class="qa-filter-pill" data-category="User" data-i18n="qa.filter_user">My Submissions</button>
+        </div>
+        <form id="qa-form" class="qa-form card">
+          <textarea id="qa-input" rows="4" placeholder="Type your question here..." required
+            data-i18n-placeholder="qa.placeholder"></textarea>
+          <div class="qa-controls">
+            <select id="qa-category" required>
+              <option value="General">General</option>
+              <option value="Hygiene">Hygiene</option>
+              <option value="Health">Health</option>
+              <option value="Nutrition">Nutrition</option>
+              <option value="Emotional">Emotional</option>
+            </select>
+            <button type="submit" class="btn btn-secondary" data-i18n="qa.submit_btn">Submit Anonymously</button>
+            <button type="button" id="qa-clear-btn" class="btn btn-ghost"
+              style="margin-left: 0.5rem; padding: 0.5rem 1rem; border: 1px solid var(--red-200); color: var(--color-crimson); font-weight: 600;">Clear
+              Data</button>
+          </div>
+        </form>
+        <div id="qa-list" class="qa-list"></div>
+      </div>
+    </section>
+
+    <!-- Ministry of Women & Child Development Section -->
+    <section id="schemes" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title">Ministry of Women &amp; Child Development</h2>
+        <p class="section-subtitle">Official Government of India schemes for women's health, safety, and empowerment.
+          Access support, subsidised products, and crisis helplines.</p>
+
+        <!-- Ministry Banner -->
+        <div class="ministry-banner">
+          <div class="ministry-banner__left">
+            <div class="ministry-logo-icon"><i data-lucide="landmark"></i></div>
+            <div>
+              <h3>Government of India</h3>
+              <p>Ministry of Women &amp; Child Development (MoWCD)</p>
+              <p style="font-size:0.82rem;opacity:.8;">wcd.gov.in &nbsp;|&nbsp; 011-23388074</p>
+            </div>
+          </div>
+          <div class="ministry-banner__right">
+            <div class="ministry-helpline">
+              <span class="helpline-label">Women Helpline</span>
+              <span class="helpline-number"><i data-lucide="phone"></i> 181</span>
+              <span class="helpline-note">Free · 24×7 · All India</span>
+            </div>
+            <div class="ministry-helpline">
+              <span class="helpline-label">Child Helpline</span>
+              <span class="helpline-number"><i data-lucide="phone"></i> 1098</span>
+              <span class="helpline-note">Free · 24×7 · All India</span>
+            </div>
+            <div class="ministry-helpline">
+              <span class="helpline-label">Suvidha Pad</span>
+              <span class="helpline-number">₹1/pad</span>
+              <span class="helpline-note">10,000+ Janaushadhi Kendras</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ministry Quick Facts -->
+        <div class="ministry-facts">
+          <div class="mfact">
+            <div class="mfact-num">8+</div>
+            <div class="mfact-label">Active Schemes for Women</div>
+          </div>
+          <div class="mfact">
+            <div class="mfact-num">700+</div>
+            <div class="mfact-label">Sakhi One Stop Centres</div>
+          </div>
+          <div class="mfact">
+            <div class="mfact-num">10,000+</div>
+            <div class="mfact-label">Janaushadhi Kendras</div>
+          </div>
+          <div class="mfact">
+            <div class="mfact-num">₹1</div>
+            <div class="mfact-label">Cost per Suvidha Pad</div>
+          </div>
+        </div>
+
+        <!-- Scheme Category Filter -->
+        <div class="scheme-filters">
+          <button class="scheme-filter-btn active" data-ministry="all">All Schemes</button>
+          <button class="scheme-filter-btn" data-ministry="MoWCD"><i data-lucide="landmark"></i> MoWCD</button>
+          <button class="scheme-filter-btn" data-ministry="MoHFW"><i data-lucide="stethoscope"></i> Health Ministry</button>
+          <button class="scheme-filter-btn" data-ministry="MoE"><i data-lucide="school"></i> Education</button>
+          <button class="scheme-filter-btn" data-ministry="PMBJP"><i data-lucide="package"></i> Jan Aushadhi</button>
+        </div>
+
+        <div id="schemes-grid" class="schemes-grid-layout"></div>
+
+        <!-- Mission Shakti Deep-Dive -->
+        <div class="mission-shakti-card">
+          <div class="ms-header">
+            <span class="ms-icon" style="display: flex; align-items: center; justify-content: center;"><i data-lucide="shield"></i></span>
+            <div>
+              <h3>Mission Shakti — Deep Dive</h3>
+              <p>India's integrated umbrella scheme for women's safety &amp; empowerment (launched 2021)</p>
+            </div>
+          </div>
+          <div class="ms-grid">
+            <div class="ms-sub">
+              <h4 style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="swords"></i> Sambal — Safety Sub-scheme</h4>
+              <ul>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>One Stop Centres (Sakhi) — 700+ centres nationwide</span></li>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>Women Helpline <strong>181</strong> — 24×7 crisis support</span></li>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>Beti Bachao Beti Padhao campaign</span></li>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>Nari Adalat — local grievance courts</span></li>
+              </ul>
+            </div>
+            <div class="ms-sub">
+              <h4 style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="activity"></i> Samarthya — Empowerment Sub-scheme</h4>
+              <ul>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>Shakti Sadan — shelter &amp; rehabilitation homes</span></li>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>Sakhi Niwas — working women's hostels</span></li>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>Palna — daycare for working mothers' children</span></li>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>PMMVY — ₹5,000 maternity benefit</span></li>
+                <li><span class="ms-check" style="color: var(--color-success); display: flex; align-items: center; justify-content: center;"><i data-lucide="check-circle-2" style="width: 1.2rem; height: 1.2rem;"></i></span> <span>SANKALP Hubs — single-window scheme info</span></li>
+              </ul>
+            </div>
+          </div>
+          <div style="text-align: center; margin-top: 1.5rem;">
+            <a href="https://missionshakti.wcd.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Visit Portal <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- School & Teacher Corner -->
+    <section id="teacher-corner" class="section fade-in-up reveal" style="background-color: var(--color-sand);">
+      <div class="container">
+        <h2 class="section-title text-center" style="color: var(--color-obsidian); text-align: center;">School &amp;
+          Teacher Corner <i data-lucide="school"></i></h2>
+        <p class="section-subtitle text-center" style="margin-bottom: 3rem;">Empowering educators to build safe,
+          stigma-free environments for students.</p>
+
+        <div class="teacher-grid"
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+
+          <div class="teacher-card"
+            style="background: #fff; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border-left: 5px solid var(--color-crimson); transition: transform 0.3s ease;">
+            <h3 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 1rem;"><i data-lucide="megaphone"></i> How to
+              Talk About Periods</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6;">A
+              brief guide on using inclusive, medically accurate language in the classroom to prevent shame and
+              bullying.</p>
+            <a href="media/maa_01_how_to_talk_about_periods.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary btn-sm">Read Guidelines</a>
+          </div>
+
+          <div class="teacher-card"
+            style="background: #fff; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border-left: 5px solid var(--color-secondary); transition: transform 0.3s ease;">
+            <h3 style="color: var(--color-secondary); font-family: var(--font-display); margin-bottom: 1rem;">📄 1-Page
+              Lesson Plan</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6;">A
+              downloadable, WHO-backed lesson plan tailored for 5th to 8th-grade students to safely introduce menstrual
+              hygiene.</p>
+            <a href="media/maa_02_lesson_plan.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary btn-sm">Download PDF</a>
+          </div>
+
+          <div class="teacher-card"
+            style="background: #fff; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border-left: 5px solid var(--red-500); transition: transform 0.3s ease;">
+            <h3 style="color: var(--red-500); font-family: var(--font-display); margin-bottom: 1rem;"><i data-lucide="stethoscope"></i> Counselor
+              Scripts</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6;">
+              Pre-written, gentle scripts for school counselors or nurses to support girls experiencing their first
+              period at school.</p>
+            <a href="media/maa_03_counselor_scripts.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary btn-sm">View Scripts</a>
+          </div>
+
+        </div>
+
+        <!-- Request a Seminar CTA -->
+        <div class="seminar-cta"
+          style="margin-top: 4rem; background: var(--color-crimson); color: white; padding: 3rem 2rem; border-radius: var(--radius-xl); text-align: center; box-shadow: var(--shadow-lg); position: relative; overflow: hidden;">
+          <div style="position: relative; z-index: 2;">
+            <h2 style="font-family: var(--font-display); font-size: 2.2rem; margin-bottom: 1rem; color: white;"><i data-lucide="school"></i>
+              Invite Rigel to Your Institute</h2>
+            <p
+              style="font-size: 1.1rem; margin-bottom: 2rem; max-width: 650px; margin-left: auto; margin-right: auto; opacity: 0.95; line-height: 1.6;">
+              Want to break the stigma in your community? Request a menstrual health & hygiene seminar at your school or
+              college. Our team will review the feasibility and organize an impactful, educational session for your
+              students!
+            </p>
+            <a href="mailto:maa@rigelfoundation.org.in?subject=Request%20a%20Menstrual%20Health%20Seminar%20at%20Our%20Institute"
+              class="btn btn-primary pulse"
+              style="background: white; color: var(--color-crimson); font-weight: 800; border: none;"><i data-lucide="mail"></i> Request a
+              Seminar</a>
+          </div>
+          <!-- Decorative shape -->
+          <div
+            style="position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: rgba(255,255,255,0.1); border-radius: 50%; z-index: 1;">
+          </div>
+          <div
+            style="position: absolute; bottom: -50px; left: -50px; width: 150px; height: 150px; background: rgba(255,255,255,0.1); border-radius: 50%; z-index: 1;">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- Hygiene Kit Visual Guide -->
+    <section id="hygiene-kit" class="section fade-in-up reveal">
+      <div class="container">
+        <h2 class="section-title text-center" style="text-align: center;">Inside a Rigel Hygiene Kit</h2>
+        <p class="section-subtitle text-center">Every kit we distribute in rural areas is carefully packed for dignity,
+          safety, and education.</p>
+
+        <div class="kit-grid"
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem;">
+
+          <div class="kit-item"
+            style="text-align: center; padding: 2rem; background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border: 1px solid var(--red-100); transition: transform 0.3s ease;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem;"><i data-lucide="droplet"></i></div>
+            <h3 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 0.5rem;">Sanitary
+              Pads</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem;">High-quality, safe sanitary napkins
+              sufficient for a complete menstrual cycle.</p>
+          </div>
+
+          <div class="kit-item"
+            style="text-align: center; padding: 2rem; background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border: 1px solid var(--red-100); transition: transform 0.3s ease;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem;"><i data-lucide="shield-check"></i></div>
+            <h3 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 0.5rem;">Antiseptic
+              Soap</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem;">Essential for maintaining personal hygiene
+              and preventing infections safely.</p>
+          </div>
+
+          <div class="kit-item"
+            style="text-align: center; padding: 2rem; background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border: 1px solid var(--red-100); transition: transform 0.3s ease;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem;"><i data-lucide="trash-2"></i></div>
+            <h3 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 0.5rem;">Disposal
+              Bags</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem;">Eco-friendly paper bags for the discreet and
+              safe disposal of used products.</p>
+          </div>
+
+          <div class="kit-item"
+            style="text-align: center; padding: 2rem; background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border: 1px solid var(--red-100); transition: transform 0.3s ease;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem;"><i data-lucide="book-open"></i></div>
+            <h3 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 0.5rem;">
+              Educational Booklet</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem;">An easy-to-read comic guide answering common
+              questions in local languages.</p>
+          </div>
+
+          <div class="kit-item"
+            style="text-align: center; padding: 2rem; background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); border: 1px solid var(--red-100); transition: transform 0.3s ease;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem;"><i data-lucide="calendar"></i></div>
+            <h3 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 0.5rem;">Tracker
+              Card</h3>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem;">A simple, offline paper calendar to help
+              girls predict their next cycle without stress.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Myth vs Fact Interactive Quiz -->
+    <section id="myths" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title text-center" style="text-align: center;">Myth vs. Fact Quiz</h2>
+        <p class="section-subtitle text-center" style="margin-bottom: 3rem;">Tap the cards to reveal the truth and bust
+          common menstrual myths!</p>
+        <div class="myth-grid"
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+
+          <div class="myth-card" onclick="this.classList.toggle('flipped')">
+            <div class="myth-inner">
+              <div class="myth-front">
+                <h3 style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--color-crimson);"><i data-lucide="x-circle"></i> Myth</h3>
+                <p>"You shouldn't wash your hair or exercise during your periods."</p>
+                <span class="flip-hint" style="display: flex; align-items: center; justify-content: center; gap: 0.25rem;">Tap to reveal truth <i data-lucide="pointer" style="width: 1rem; height: 1rem;"></i></span>
+              </div>
+              <div class="myth-back">
+                <h3 style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--color-success);"><i data-lucide="check-circle-2"></i> Fact</h3>
+                <p>Gentle exercise and good hygiene (including washing your hair) are completely safe and can actually
+                  help reduce cramps!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="myth-card" onclick="this.classList.toggle('flipped')">
+            <div class="myth-inner">
+              <div class="myth-front">
+                <h3 style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--color-crimson);"><i data-lucide="x-circle"></i> Myth</h3>
+                <p>"Period pain is just in your head and you should endure it quietly."</p>
+                <span class="flip-hint" style="display: flex; align-items: center; justify-content: center; gap: 0.25rem;">Tap to reveal truth <i data-lucide="pointer" style="width: 1rem; height: 1rem;"></i></span>
+              </div>
+              <div class="myth-back">
+                <h3 style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--color-success);"><i data-lucide="check-circle-2"></i> Fact</h3>
+                <p>Menstrual cramps are real medical conditions. Severe pain should not be endured—please talk to a
+                  doctor or ASHA worker.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="myth-card" onclick="this.classList.toggle('flipped')">
+            <div class="myth-inner">
+              <div class="myth-front">
+                <h3 style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--color-crimson);"><i data-lucide="x-circle"></i> Myth</h3>
+                <p>"Using sanitary pads or tampons will make you lose your purity."</p>
+                <span class="flip-hint" style="display: flex; align-items: center; justify-content: center; gap: 0.25rem;">Tap to reveal truth <i data-lucide="pointer" style="width: 1rem; height: 1rem;"></i></span>
+              </div>
+              <div class="myth-back">
+                <h3 style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--color-success);"><i data-lucide="check-circle-2"></i> Fact</h3>
+                <p>Pads, cups, and tampons are simply medical hygiene tools. They have absolutely nothing to do with
+                  purity or morality.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section id="impact" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title" style="font-size:3rem;">Our Impact <span style="font-weight:300;">At a Glance</span>
+        </h2>
+
+        <div class="impact-glance-grid">
+
+          <div class="glance-card">
+            <div class="glance-icon"><i data-lucide="school"></i></div>
+            <div class="glance-num counter" data-target="15">0</div>
+            <h4 class="glance-title">Schools Partnered</h4>
+            <p class="glance-desc">We've established strong partnerships with educational institutions to integrate our
+              awareness programs.</p>
+          </div>
+
+          <div class="glance-card">
+            <div class="glance-icon"><i data-lucide="calendar-days"></i></div>
+            <div class="glance-num counter" data-target="6" data-no-plus="true">0</div>
+            <h4 class="glance-title">Annual Editions</h4>
+            <p class="glance-desc">Held successfully every year since 2020, our event continues to grow in reach and
+              influence.</p>
+          </div>
+
+          <div class="glance-card">
+            <div class="glance-icon"><i data-lucide="package"></i></div>
+            <div class="glance-num counter" data-target="2000">0</div>
+            <h4 class="glance-title">Hygiene Kits Distributed</h4>
+            <p class="glance-desc">Essential sanitary products have been provided to underprivileged women, ensuring
+              their dignity and health.</p>
+          </div>
+
+          <div class="glance-card">
+            <div class="glance-icon"><i data-lucide="graduation-cap"></i></div>
+            <div class="glance-num counter" data-target="1000">0</div>
+            <h4 class="glance-title">Students Educated</h4>
+            <p class="glance-desc">Through our engaging debates, seminars, and quizzes, we're empowering the next
+              generation.</p>
+          </div>
+
+          <div class="glance-card">
+            <div class="glance-icon"><i data-lucide="users"></i></div>
+            <div class="glance-num counter" data-target="300">0</div>
+            <h4 class="glance-title">Women Reached</h4>
+            <p class="glance-desc">Our direct field engagement and donations have provided vital support to women in
+              need.</p>
+          </div>
+
+          <div class="glance-card">
+            <div class="glance-icon"><i data-lucide="handshake"></i></div>
+            <div class="glance-num counter" data-target="80">0</div>
+            <h4 class="glance-title">Dedicated Volunteers</h4>
+            <p class="glance-desc">The heart of our initiative, our volunteers work tirelessly to make each edition a
+              success.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="section fade-in-up reveal">
+      <div class="container">
+        <h2 class="section-title">Our Distribution Journey</h2>
+        <p class="section-subtitle">Since 2020, we have distributed <strong>2,000+ hygiene kits</strong> and reached
+          over <strong>300 women</strong> through direct grassroots engagement.</p>
+
+        <div class="timeline-container">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <h3><i data-lucide="map-pin"></i> 7 No Rail Gate, Michal Nagar</h3>
+              <p class="timeline-date">20th October 2020</p>
+              <p>Our inaugural distribution drive, taking the first step towards menstrual equity and awareness at the
+                grassroots level.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <h3><i data-lucide="map-pin"></i> Sovabazar</h3>
+              <p class="timeline-date">3rd December 2023</p>
+              <p>Continued our mission by providing essential sanitary kits and educating young women in the historic
+                district of Sovabazar.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <h3><i data-lucide="map-pin"></i> Sovabazar</h3>
+              <p class="timeline-date">22nd June 2024</p>
+              <p>Returned to Sovabazar for our summer edition, expanding our reach and reinforcing the importance of
+                menstrual hygiene.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <h3><i data-lucide="map-pin"></i> Vani Vihar, Odisha</h3>
+              <p class="timeline-date">30th October 2025</p>
+              <p>Expanded our operations into Odisha, partnering with local communities to distribute kits and spread
+                awareness.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research / Downloads -->
+    <section id="research" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title">Open Data &amp; Research Reports</h2>
+        <p class="section-subtitle">Empowering researchers and policymakers with transparent, verifiable datasets on
+          menstrual health in India.</p>
+        <div class="grid">
+          <div class="card research-card glassmorphism-card">
+            <div class="icon-wrap"><i data-lucide="package"></i></div>
+            <h3>Period Poverty &amp; Access</h3>
+            <p>Comprehensive dataset detailing access to menstrual hygiene products across socioeconomic brackets
+              globally, including India-specific findings.</p>
+            <a href="insights-details/period-poverty-access.pdf" target="_blank" class="btn btn-primary btn-sm"
+              style="margin-top:1rem;">Download PDF ↓</a>
+          </div>
+          <div class="card research-card glassmorphism-card">
+            <div class="icon-wrap"><i data-lucide="graduation-cap"></i></div>
+            <h3>Prior Menstrual Education</h3>
+            <p>Survey results highlighting the critical gap in menstrual education before a girl's first period, with
+              recommendations for governments.</p>
+            <a href="insights-details/menstrual-education-gap.pdf"
+              target="_blank" class="btn btn-primary btn-sm" style="margin-top:1rem;">Download PDF ↓</a>
+          </div>
+          <div class="card research-card glassmorphism-card">
+            <div class="icon-wrap"><i data-lucide="megaphone"></i></div>
+            <h3>Stigma &amp; Menstrual Silence</h3>
+            <p>Qualitative and quantitative data on the societal stigma surrounding menstruation in schools, homes,
+              communities, and institutions.</p>
+            <a href="insights-details/stigma-menstrual-silence.pdf" target="_blank" class="btn btn-primary btn-sm"
+              style="margin-top:1rem;">Download PDF ↓</a>
+          </div>
+        </div>
+        <div class="data-callout card glassmorphism-card mt-6 text-center">
+          <h3>Are you a Researcher?</h3>
+          <p>We provide anonymised API access to our Q&amp;A metadata to help drive further academic research into
+            menstrual health in India.</p>
+          <a href="#site-footer" class="btn btn-secondary" style="margin-top:1rem;">Request API Access</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Rigel Foundation -->
+    <section id="about-rigel" class="section bg-primary fade-in-up">
+      <div class="container">
+        <h2 class="section-title text-white text-center" style="font-size: 2.5rem; margin-bottom: 1rem;">Who We Are</h2>
+        <div class="card"
+          style="max-width: 800px; margin: 2rem auto 0; background: var(--color-surface); padding: var(--space-8); border-radius: var(--radius-xl);">
+          <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+            <img src="media/Rigel%20Logo.png" loading="lazy" alt="Rigel Logo" style="height: 80px; width: auto; object-fit: contain;">
+          </div>
+          <p
+            style="font-size: 1.25rem; line-height: 1.8; color: var(--color-obsidian); font-weight: 600; text-align: center; font-family: var(--font-display);">
+            <span style="color: var(--color-crimson);">Rigel Foundation</span> is India's first home-grown non-profit
+            organization dedicated entirely to fighting against women's menstrual problems and period poverty.
+          </p>
+          <div style="height: 2px; width: 60px; background: var(--color-sand); margin: 1.5rem auto;"></div>
+          <p style="font-size: 1.05rem; line-height: 1.8; color: var(--color-text-muted); text-align: center;">
+            Born from a deeply rooted desire to shatter centuries-old stigmas, our foundation operates directly at the
+            grassroots level. From our very first distribution drive to our expanding reach across multiple states, we
+            operate on a simple, unwavering belief: <strong>menstrual health is a fundamental human right, not a
+              luxury.</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voices from the Street -->
+    <section id="street-voices" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title text-center">Voices from the Street</h2>
+        <p class="section-subtitle text-center">Real people. Real messages. Real change.</p>
+
+        <div class="street-grid">
+          <div class="street-card">
+            <img src="media/BOARD1.JPG" loading="lazy" alt="Make fun of blood stains...">
+          </div>
+          <div class="street-card">
+            <img src="media/BOARD2.JPG" loading="lazy" alt="Empower girls with knowledge...">
+          </div>
+          <div class="street-card">
+            <img src="media/BOARD3.JPG" loading="lazy" alt="End Period Poverty">
+          </div>
+          <div class="street-card">
+            <img src="media/BOARD4.JPG" loading="lazy" alt="Pure Ambubachi Impure periods">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Person Behind MAA -->
+    <section id="team" class="section fade-in-up reveal">
+      <div class="container">
+
+        <h2 class="section-title">Meet the Person Behind MAA</h2>
+        <p class="section-subtitle">The vision, heart, and leadership driving menstrual health awareness across India.
+        </p>
+
+        <!-- Featured Leader Card -->
+        <div class="leader-card">
+          <div class="leader-card__visual">
+            <div class="leader-avatar-ring">
+              <img src="media/Udayaditya.png" loading="lazy" alt="Udayaditya Parbat"
+                style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+            </div>
+            <div class="leader-badge-row">
+              <span class="leader-badge"><i data-lucide="target"></i> Programme Director</span>
+              <span class="leader-badge">🇮🇳 MAA by Rigel</span>
+            </div>
+          </div>
+
+          <div class="leader-card__content">
+            <div class="leader-tag">The Changemaker</div>
+            <h3 class="leader-name">Udayaditya Parbat</h3>
+            <p class="leader-title">Programme Director, Maa by Rigel</p>
+
+            <p class="leader-bio">
+              Udayaditya Parbat leads the Maa by Rigel programme with a deep commitment to breaking the silence around
+              menstrual health in India. As Programme Director, he oversees the strategy, research, community outreach,
+              and technology behind the platform — ensuring that every woman and girl, regardless of geography or
+              income, has access to accurate, stigma-free information and support.
+            </p>
+            <p class="leader-bio">
+              Driven by the belief that menstrual health is a fundamental human right, Udayaditya has been instrumental
+              in building Maa from the ground up — curating evidence-based educational content, establishing connections
+              with government health bodies, and creating a safe digital space that respects the privacy and dignity of
+              its users.
+            </p>
+
+            <div class="leader-pillars">
+              <div class="pillar">
+                <span class="pillar-icon"><i data-lucide="microscope"></i></span>
+                <span class="pillar-text">Research & Evidence</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-icon"><i data-lucide="handshake"></i></span>
+                <span class="pillar-text">Community Outreach</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-icon"><i data-lucide="smartphone"></i></span>
+                <span class="pillar-text">Digital Access</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-icon"><i data-lucide="landmark"></i></span>
+                <span class="pillar-text">Policy Advocacy</span>
+              </div>
+            </div>
+
+            <blockquote class="leader-quote">
+              "Every girl deserves to understand her own body — without fear, without shame, and without silence. That
+              is what Maa stands for."
+              <cite>— Udayaditya Parbat</cite>
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- Rest of Team -->
+        <h3 class="team-subheading">The Team Behind the Mission</h3>
+        <div class="team-grid">
+          <div class="team-card card">
+            <div class="avatar bg-1" style="overflow: hidden;">
+              <img src="media/Suvaiyu%20Saha.png" loading="lazy" alt="Suvaiyu Saha"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+            </div>
+            <h3>Suvaiyu Saha</h3>
+            <p class="role">Chairman</p>
+          </div>
+          <div class="team-card card">
+            <div class="avatar bg-2" style="overflow: hidden;">
+              <img src="media/Suraj%20Kumar%20Midya.png" loading="lazy" alt="Suraj Kumar Midya"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+            </div>
+            <h3>Suraj Kumar Midya</h3>
+            <p class="role">COO</p>
+          </div>
+          <div class="team-card card">
+            <div class="avatar bg-3" style="overflow: hidden;">
+              <img src="media/Anushka%20Chanda.png" loading="lazy" alt="Anushka Chanda"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+            </div>
+            <h3>Anushka Chanda</h3>
+            <p class="role">President Odisha Branch</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Join Us / Face of Maa -->
+    <section id="join" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title text-center">Be the Face of Maa</h2>
+        <p class="section-subtitle text-center">Join our mission to end period poverty. Whether you love creating
+          content, working on the ground, or diving into data, there is a place for you.</p>
+
+        <div class="join-grid">
+          <div class="join-card card">
+            <div class="join-icon"><i data-lucide="camera"></i></div>
+            <h3>Content Creator</h3>
+            <p>Help us spread awareness through engaging social media posts, videos, and storytelling. Break the stigma
+              digitally.</p>
+            <a href="mailto:maa@rigelfoundation.org.in?subject=Apply%20as%20Content%20Creator%20-%20Maa" class="btn btn-ghost"
+              style="margin-top: 1rem;">Apply Now <i data-lucide="arrow-right"></i></a>
+          </div>
+
+          <div class="join-card card">
+            <div class="join-icon"><i data-lucide="handshake"></i></div>
+            <h3>Volunteer</h3>
+            <p>Join our grassroots distribution drives, coordinate local events, and work directly with women in the
+              community.</p>
+            <a href="mailto:maa@rigelfoundation.org.in?subject=Apply%20as%20Volunteer%20-%20Maa" class="btn btn-ghost"
+              style="margin-top: 1rem;">Apply Now <i data-lucide="arrow-right"></i></a>
+          </div>
+
+          <div class="join-card card">
+            <div class="join-icon"><i data-lucide="microscope"></i></div>
+            <h3>Research</h3>
+            <p>Work with our data team to study menstrual equity, write impactful reports, and advocate for policy
+              change.</p>
+            <a href="mailto:maa@rigelfoundation.org.in?subject=Apply%20as%20Researcher%20-%20Maa" class="btn btn-ghost"
+              style="margin-top: 1rem;">Apply Now <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Community Stories Section -->
+  <section id="community" class="section bg-soft fade-in-up">
+    <div class="container text-center">
+      <h2 class="section-title text-center">Community Stories</h2>
+      <p class="section-subtitle text-center">A safe space to share your experiences, struggles, and triumphs. Swipe through stories from our community.</p>
+      
+      <!-- Horizontal Scrolling Container -->
+      <div id="stories-row" style="display: flex; overflow-x: auto; gap: 1.5rem; padding-bottom: 2rem; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--color-primary-light) transparent;">
+        <!-- Loading State -->
+        <div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed var(--color-border); color: var(--color-text-muted);">
+          Loading stories...
+        </div>
+      </div>
+      
+      <button class="btn btn-primary mt-8" onclick="document.getElementById('submitModal').classList.add('active')" style="border-radius: 999px; padding: 1rem 2rem; font-weight: 600; box-shadow: 0 4px 15px rgba(225, 29, 72, 0.2);">
+        Share Your Story
+      </button>
+    </div>
+  </section>
+
+  <!-- Submit Story Modal (For Homepage) -->
+  <style>
+    .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); backdrop-filter: blur(4px); display: flex; justify-content: center; align-items: center; z-index: 9999; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+    .modal-overlay.active { opacity: 1; pointer-events: all; }
+    .modal-content { background: white; border-radius: 20px; padding: 2rem; width: 90%; max-width: 500px; transform: translateY(20px); transition: transform 0.3s; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+    .modal-overlay.active .modal-content { transform: translateY(0); }
+    .story-card-sm { min-width: 280px; max-width: 320px; background: white; border-radius: 20px; padding: 1.5rem; text-align: left; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid var(--color-border); scroll-snap-align: start; flex-shrink: 0; display: flex; flex-direction: column; justify-content: space-between; }
+    .story-card-sm p { font-size: 0.95rem; color: var(--color-text); line-height: 1.5; margin-bottom: 1rem; }
+    .story-card-sm .author { font-weight: 600; color: var(--color-primary); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; }
+    .story-card-sm .author::before { content: ''; display: inline-block; width: 24px; height: 24px; background: var(--color-primary-light); border-radius: 50%; }
+  </style>
+
+  <div class="modal-overlay" id="submitModal">
+    <div class="modal-content text-left">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h2 style="margin: 0; color: var(--color-primary); font-size: 1.5rem; font-weight: 700;">Share Your Journey</h2>
+        <button onclick="document.getElementById('submitModal').classList.remove('active')" style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--color-text-muted);">&times;</button>
+      </div>
+      
+      <div style="background: #fef2f2; border: 1px solid #fecaca; padding: 1rem; border-radius: 10px; margin-bottom: 1.5rem; font-size: 0.9rem; color: #991b1b;">
+        <strong>Want to share a video?</strong><br>
+        Please email your video to <b>maa@rigelfoundation.org.in</b> and we will feature it!
+      </div>
+
+      <form id="storyForm">
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your Name (or Anonymous)</label>
+          <input type="text" id="authorName" style="width: 100%; padding: 0.8rem; border: 1px solid var(--color-border); border-radius: 8px; font-family: inherit;" placeholder="Jane Doe" required>
+        </div>
+        <div style="margin-bottom: 1.5rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your Story</label>
+          <textarea id="storyText" style="width: 100%; padding: 0.8rem; border: 1px solid var(--color-border); border-radius: 8px; font-family: inherit; resize: vertical; min-height: 100px;" placeholder="Share your experience..." required></textarea>
+        </div>
+        <button type="submit" id="submitBtn" style="background: var(--color-primary); color: white; width: 100%; padding: 1rem; border: none; border-radius: 8px; font-size: 1.1rem; font-weight: 600; cursor: pointer;">Submit for Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Maa by Rigel</h4>
+          <p>Empowering women with knowledge, tools, and a safe community to manage their menstrual health across India.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Research Reports</h4>
+          <p>
+            <a href="insights-details/stigma-menstrual-silence.pdf" target="_blank"><i data-lucide="arrow-right"></i> Stigma &amp; Menstrual
+              Silence</a><br>
+            <a href="insights-details/menstrual-education-gap.pdf"
+              target="_blank"><i data-lucide="arrow-right"></i> Education Gap Report</a><br>
+            <a href="insights-details/period-poverty-access.pdf" target="_blank"><i data-lucide="arrow-right"></i> Period Poverty &amp; Access</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>
+            <a href="mailto:maa@rigelfoundation.org.in"
+              style="color: inherit; text-decoration: underline;">maa@rigelfoundation.org.in</a><br>
+            <a href="https://www.instagram.com/rigelfoundation/" target="_blank"
+              style="color: inherit; text-decoration: underline;">Instagram</a><br>
+            <a href="https://www.linkedin.com/company/rigelfoundation/" target="_blank"
+              style="color: inherit; text-decoration: underline;">LinkedIn</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Privacy</h4>
+          <p>Your privacy matters. We do not track or store your personal data on any servers.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Rigel Tech Team</h4>
+          <p style="font-size: 1.05rem;">Meet the developers behind this platform.</p>
+          <a href="tech-team.html"
+            style="display: inline-block; margin-top: 0.8rem; padding: 0.6rem 1.4rem; border: 2px solid var(--color-crimson); color: var(--color-crimson); text-decoration: none; border-radius: 50px; font-weight: 700; font-size: 1.05rem; transition: transform 0.3s ease;">
+            View Profiles <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+        <div class="footer-col">
+          <h4>Rigel Foundation</h4>
+          <p>Explore our complete mission and other grassroots initiatives.</p>
+          <a href="https://www.rigelfoundation.org.in" target="_blank"
+            style="display: inline-block; margin-top: 0.8rem; padding: 0.5rem 1.2rem; background: var(--color-crimson); color: #fff; text-decoration: none; border-radius: 50px; font-weight: 600; font-size: 0.9rem; transition: transform 0.3s ease;">
+            www.rigelfoundation.org.in <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">This platform provides educational information and this website is only for general
+          suggestion. Please consult to your nearest gynecologist. Sources: WHO, UNICEF, UNFPA, WaterAid, Plan
+          International.</p>
+        <p class="copyright">&copy; 2026 Maa by Rigel. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+  <!-- Info Modals for Flowcharts -->
+  <div id="cycle-modal" class="modal hidden">
+    <div class="modal-content" style="max-width: 650px; padding: var(--space-8);">
+      <button class="close-btn" data-close="cycle-modal">&times;</button>
+      <h2 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: var(--space-4);">Cycle
+        Phases Breakdown</h2>
+      <div style="text-align: left; line-height: 1.7; color: var(--color-text);">
+        <p><strong>1. Menstrual Phase (Days 1-5):</strong> The uterus sheds its lining. Estrogen and progesterone levels
+          drop, often leading to fatigue, lower basal body temperature (BBT), and cramping.</p>
+        <p><strong>2. Follicular Phase (Days 1-13):</strong> The pituitary gland releases FSH to stimulate follicles.
+          Rising estrogen levels often bring a boost in energy, improved mood, and clearer skin.</p>
+        <p><strong>3. Ovulation (Day 14):</strong> A mature egg is released. Estrogen peaks and testosterone rises
+          slightly. Energy levels are typically at their highest, and BBT dips slightly before rising.</p>
+        <p><strong>4. Luteal Phase (Days 15-28):</strong> The ruptured follicle becomes the corpus luteum, secreting
+          progesterone. This prepares the uterus for pregnancy but can also cause PMS symptoms like bloating, mood
+          swings, and a noticeable rise in BBT.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="urban-modal" class="modal hidden">
+    <div class="modal-content" style="max-width: 650px; padding: var(--space-8);">
+      <button class="close-btn" data-close="urban-modal">&times;</button>
+      <h2 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: var(--space-4);">Impact
+        of Urbanization on Menstrual Health</h2>
+      <div style="text-align: left; line-height: 1.7; color: var(--color-text);">
+        <p>Urbanization brings both positive advancements and unique challenges to menstrual health and overall
+          well-being:</p>
+        <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+          <li style="margin-bottom: 1rem;">🌆 <strong>Higher Stress Levels:</strong> The fast-paced urban lifestyle,
+            career pressures, and commuting can elevate cortisol levels, which directly impacts the hypothalamus and can
+            lead to irregular cycles or amenorrhea.</li>
+          <li style="margin-bottom: 1rem;">🍔 <strong>Dietary Shifts:</strong> Urban diets often lean heavily toward
+            ultra-processed foods that are high in sugars and unhealthy fats. This can exacerbate inflammation,
+            worsening PMS and menstrual cramps.</li>
+          <li style="margin-bottom: 1rem;">🏭 <strong>Pollution & Endocrine Disruptors:</strong> Increased exposure to
+            air pollution and synthetic chemicals (found in city water or certain plastics) act as endocrine disruptors,
+            potentially affecting estrogen levels and cycle regularity.</li>
+          <li style="margin-bottom: 1rem;">🛒 <strong>Improved Access (The Positive):</strong> On the bright side,
+            urbanization vastly improves access to a variety of menstrual hygiene products, specialized healthcare, and
+            educational resources, drastically reducing period poverty in localized areas.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOS Floating Button & Modal -->
+  <button id="sos-btn" class="sos-btn" title="Emergency Helplines" style="font-size: 1.2rem;">SOS</button>
+
+  <!-- SOS Modal -->
+  <div id="sos-modal" class="modal hidden">
+    <div class="modal-content" style="max-width: 500px;">
+      <button class="close-btn" id="close-sos-modal">&times;</button>
+      <h2 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 1rem;">🆘 Emergency
+        Helplines</h2>
+      <p style="margin-bottom: 1.5rem; color: var(--color-text-muted);">You are not alone. These numbers are free and
+        available 24/7.</p>
+
+      <div class="sos-list">
+        <div class="sos-item"
+          style="display:flex; justify-content:space-between; align-items:center; padding:1rem; border:1px solid var(--red-200); border-radius:var(--radius-md); margin-bottom:1rem; background:var(--red-50);">
+          <div>
+            <h4 style="margin:0; color:var(--color-obsidian);">Childline India</h4>
+            <p style="margin:0; font-size:0.85rem; color:var(--color-text-muted);">For children in distress</p>
+          </div>
+          <a href="tel:1098" class="btn btn-primary btn-sm" style="padding:0.4rem 1rem;"><i data-lucide="phone"></i> 1098</a>
+        </div>
+        <div class="sos-item"
+          style="display:flex; justify-content:space-between; align-items:center; padding:1rem; border:1px solid var(--red-200); border-radius:var(--radius-md); margin-bottom:1rem; background:var(--red-50);">
+          <div>
+            <h4 style="margin:0; color:var(--color-obsidian);">Women Helpline</h4>
+            <p style="margin:0; font-size:0.85rem; color:var(--color-text-muted);">For abuse or violence</p>
+          </div>
+          <a href="tel:181" class="btn btn-primary btn-sm" style="padding:0.4rem 1rem;"><i data-lucide="phone"></i> 181</a>
+        </div>
+        <div class="sos-item"
+          style="display:flex; justify-content:space-between; align-items:center; padding:1rem; border:1px solid var(--red-200); border-radius:var(--radius-md); margin-bottom:1rem; background:var(--red-50);">
+          <div>
+            <h4 style="margin:0; color:var(--color-obsidian);">iCall Mental Health</h4>
+            <p style="margin:0; font-size:0.85rem; color:var(--color-text-muted);">Professional counseling</p>
+          </div>
+          <a href="tel:9152987821" class="btn btn-primary btn-sm" style="padding:0.4rem 1rem;"><i data-lucide="phone"></i> Call Now</a>
+        </div>
+        <div class="sos-item"
+          style="display:flex; justify-content:space-between; align-items:center; padding:1rem; border:1px solid var(--color-sand); border-radius:var(--radius-md); background:#fff;">
+          <div>
+            <h4 style="margin:0; color:var(--color-obsidian);">Need Cheap Pads?</h4>
+            <p style="margin:0; font-size:0.85rem; color:var(--color-text-muted);">Jan Aushadhi Kendras sell pads for ₹1
+            </p>
+          </div>
+          <a href="https://janaushadhi.gov.in/near-by-kendra" target="_blank" class="btn btn-secondary btn-sm"
+            style="padding:0.4rem 1rem;"><i data-lucide="map-pin"></i> Find Nearest</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Welcome Language Modal -->
+  <div id="welcome-lang-modal" class="modal hidden" style="z-index: 9999; backdrop-filter: blur(10px);">
+    <div class="modal-content text-center" style="max-width: 450px; padding: var(--space-8);">
+      <img src="media/Rigel%20Logo.png" loading="lazy" alt="Maa by Rigel"
+        style="height: 60px; margin: 0 auto var(--space-4); display: block;">
+      <h2 style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: var(--space-2);">Welcome
+        to Maa</h2>
+      <p style="color: var(--color-text-muted); margin-bottom: var(--space-6);">Please select your preferred language to
+        continue.</p>
+
+      <select id="welcome-lang-selector" class="form-control"
+        style="font-size: 1.1rem; padding: 0.8rem; margin-bottom: var(--space-6);">
+        <!-- Options will be populated by JS to match header -->
+      </select>
+
+      <button id="welcome-lang-btn" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;">Continue</button>
+    </div>
+  </div>
+
+  <!-- Google Translate Widget (Hidden) -->
+  <style>
+    /* Hide Google Translate UI elements */
+    #google_translate_element {
+      display: none !important;
+    }
+
+    .goog-te-banner-frame.skiptranslate {
+      display: none !important;
+    }
+
+    body {
+      top: 0px !important;
+    }
+
+    #goog-gt-tt {
+      display: none !important;
+      top: 0px !important;
+    }
+
+    .goog-tooltip skiptranslate {
+      display: none !important;
+    }
+
+    .goog-tooltip:hover {
+      display: none !important;
+    }
+
+    .goog-text-highlight {
+      background-color: transparent !important;
+      box-shadow: none !important;
+    }
+  </style>
+  <div id="google_translate_element"></div>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript"
+    src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <!-- Disorder Modal -->
+  <div id="disorder-modal" class="modal-overlay">
+    <div class="modal-content glassmorphism-card">
+      <button class="modal-close" onclick="closeDisorderModal()" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; cursor: pointer; color: var(--color-text-muted);"><i data-lucide="x"></i></button>
+      <h3 id="disorder-modal-title" style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 1rem; padding-right: 2rem;"></h3>
+      <p id="disorder-modal-desc" style="color: var(--color-text); line-height: 1.6;"></p>
+    </div>
+  </div>
+
+
+
+  <script src="script.js?v=32" defer></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: 'base', themeVariables: { primaryColor: '#FCE1E5', lineColor: '#C26B74', fontColor: '#4A3B3C' } });
+  </script>
+  <!-- Testing Mode Script -->
+  <script>
+    fetch('testing_mode.txt', { method: 'HEAD' })
+      .then(res => {
+        if (res.ok) {
+          const banner = document.getElementById('testing-mode-banner');
+          banner.style.display = 'flex';
+
+          // Wait a tick for banner height to compute
+          setTimeout(() => {
+            const bannerHeight = banner.offsetHeight;
+            const header = document.getElementById('site-header');
+
+            // Push the fixed header down below the banner (plus its original 20px top margin)
+            header.style.top = (20 + bannerHeight) + 'px';
+
+            // Push the entire body down so the hero isn't cut off by the banner
+            document.body.style.paddingTop = bannerHeight + 'px';
+
+            // Push the Hero content down specifically so the lowered header doesn't cover it
+            const hero = document.getElementById('home');
+            if (hero) {
+              const currentPadding = parseInt(window.getComputedStyle(hero).paddingTop);
+              hero.style.paddingTop = (currentPadding + bannerHeight + 20) + 'px';
+            }
+          }, 50);
+        }
+      })
+      .catch(() => { /* file doesn't exist, do nothing */ });
+      
+  </script>
+  <script>lucide.createIcons();</script>
+  <!-- PWA Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js')
+          .then(reg => {
+            console.log('Maa Offline Service Worker registered!');
+            
+            // Check for service worker updates
+            reg.addEventListener('updatefound', () => {
+              const newWorker = reg.installing;
+              newWorker.addEventListener('statechange', () => {
+                if (newWorker.state === 'installed') {
+                  if (navigator.serviceWorker.controller) {
+                    // Update is available and waiting!
+                    if (window.showUpdateToast) {
+                      window.showUpdateToast(newWorker);
+                    }
+                  }
+                }
+              });
+            });
+          })
+          .catch(err => console.error('Service worker registration failed:', err));
+
+        // Reload page once the new service worker skipWaiting activates
+        let refreshing = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (!refreshing) {
+            window.location.reload();
+            refreshing = true;
+          }
+        });
+      });
+    }
+  </script>
+
+  <!-- PHP/MySQL Community Stories Logic -->
+  <script>
+    async function loadStories() {
+      const row = document.getElementById('stories-row');
+      try {
+        const response = await fetch('api/get_stories.php');
+        if (!response.ok) throw new Error('Network response was not ok');
+        const stories = await response.json();
+
+        if(stories.length === 0) {
+          row.innerHTML = `<div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed var(--color-border); color: var(--color-text-muted);">No stories yet. Be the first!</div>`;
+          return;
+        }
+
+        row.innerHTML = stories.map(story => `
+          <div class="story-card-sm">
+            <p>"${story.text}"</p>
+            <div class="author">${story.name}</div>
+          </div>
+        `).join('');
+      } catch (err) {
+        console.error(err);
+        row.innerHTML = `<div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed #fca5a5; color: #b91c1c;">Failed to load stories.</div>`;
+      }
+    }
+
+    document.getElementById('storyForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = 'Submitting...';
+      btn.disabled = true;
+
+      const newStory = {
+        name: document.getElementById('authorName').value,
+        text: document.getElementById('storyText').value
+      };
+
+      try {
+        const response = await fetch('api/add_story.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(newStory)
+        });
+        
+        if (!response.ok) throw new Error('Network response was not ok');
+        
+        alert('Your story has been submitted and is awaiting review!');
+        document.getElementById('submitModal').classList.remove('active');
+        document.getElementById('storyForm').reset();
+      } catch (err) {
+        console.error(err);
+        alert('Error submitting story.');
+      } finally {
+        btn.textContent = 'Submit for Review';
+        btn.disabled = false;
+      }
+    });
+
+    // Load stories once DOM is ready
+    document.addEventListener('DOMContentLoaded', loadStories);
+  </script>
+  
+  <!-- Subtle Admin Link -->
+  <a href="admin.html" style="position: fixed; bottom: 10px; left: 10px; font-size: 0.75rem; color: #9ca3af; text-decoration: none; z-index: 9999; opacity: 0.6; transition: opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">Admin</a>
+
+</body>
+
+</html>

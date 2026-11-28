@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "मुख्यपृष्ठ",
+    "learn": "शिका",
+    "tracker": "ट्रॅकर",
+    "qa": "प्रश्नोत्तरे",
+    "schemes": "योजना",
+    "insights": "माहिती",
+    "impact": "प्रभाव",
+    "research": "डेटा आणि संशोधन",
+    "team": "टीम"
+  },
+  "hero": {
+    "badge": "🌸 सुरक्षित · खाजगी · सक्षमीकरण",
+    "headline": "जागरूकता आणि काळजी याद्वारे महिलांचे सक्षमीकरण",
+    "subtext": "शिकण्यासाठी, ट्रॅक करण्यासाठी आणि जोडण्यासाठी एक सुरक्षित, खाजगी जागा. WHO मार्गदर्शक तत्त्वे आणि भारत सरकारच्या संसाधनांचा पाठिंबा.",
+    "cta_track": "मासिक पाळी ट्रॅक करा",
+    "cta_ask": "प्रश्न विचारा",
+    "cta_learn": "अधिक जाणून घ्या",
+    "tagline": "💜 तुम्ही एकटे नाही आहात."
+  },
+  "learn": {
+    "title": "मासिक पाळी आरोग्य शिक्षण",
+    "subtitle": "जागतिक आरोग्य संघटनेच्या (WHO) मते, मासिक पाळीचे आरोग्य हा लैंगिक आणि प्रजनन आरोग्य आणि अधिकारांचा एक अविभाज्य भाग आहे.",
+    "source_who": "स्रोत: WHO फॅक्ट शीट",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "पाळीच्या मूलभूत गोष्टी",
+    "basics_content": "मासिक पाळी सामान्यतः 21 ते 35 दिवस टिकते. ही एक नैसर्गिक प्रक्रिया आहे जिथे गर्भाशय आपले अस्तर सोडते.",
+    "hygiene_title": "स्वच्छता पद्धती",
+    "hygiene_content": "संसर्ग टाळण्यासाठी दर 4-6 तासांनी तुमचा पॅड किंवा टॅम्पोन बदला. स्वच्छ पाणी आणि सौम्य साबणाने बाहेरून धुवा.",
+    "myths_title": "गैरसमज आणि तथ्ये",
+    "myths_content": "गैरसमज: तुम्ही तुमच्या पाळीदरम्यान केस धुवू नयेत. तथ्य: वैयक्तिक स्वच्छता महत्त्वपूर्ण आहे आणि आंघोळ करणे/केस धुणे पूर्णपणे सुरक्षित आहे.",
+    "nutrition_title": "पोषक तत्त्वांच्या टिप्स",
+    "nutrition_content": "पालक आणि मसूर यांसारखे लोहयुक्त पदार्थ रक्ताची हानी भरून काढण्यास मदत करतात. क्रॅम्प कमी करण्यासाठी हायड्रेटेड रहा."
+  },
+  "tracker": {
+    "title": "खाजगी मासिक पाळी ट्रॅकर",
+    "subtitle": "तुमच्या डिव्हाइसवर तुमच्या सायकलचा मागोवा घ्या. तुमचा डेटा तुमच्या फोनवरच सुरक्षित राहील.",
+    "last_period_label": "मागील मासिक पाळीचा पहिला दिवस:",
+    "cycle_length_label": "सायकलची सरासरी लांबी (दिवस):",
+    "calculate_btn": "गणना करा",
+    "next_period": "पुढील पाळी",
+    "fertile_window": "अंदाजित सुपीक काळ",
+    "days_away": "दिवस बाकी",
+    "reset_btn": "डेटा रीसेट करा",
+    "today_btn": "आज",
+    "detailed_forecast": "सविस्तर अंदाज तक्ता",
+    "search_placeholder": "शोधा (उदा. जुलै 2028, ओव्हुलेशन)...",
+    "col_date": "तारीख",
+    "col_weekday": "वार",
+    "col_cycle_day": "चक्र दिवस",
+    "col_status": "स्थिती",
+    "prev_btn": "मागील",
+    "next_btn": "पुढील",
+    "import_btn": "डेटा आयात करा",
+    "export_btn": "डेटा निर्यात करा",
+    "print_title": "मा मासिक पाळी आरोग्य अहवाल",
+    "print_subtitle": "तयार केलेला क्लिनिकल रुग्ण अहवाल • गोपनीयपणे क्लायंट-साइड तयार केला",
+    "cycle_history_title": "मासिक पाळी चक्राचा इतिहास",
+    "cycle_history_subtitle": "काळानुसार तुमच्या मासिक पाळीच्या चक्राची सुसंगतता आणि लांबी ट्रॅक करा।",
+    "cycle_history_empty": "तुमचा चक्र इतिहास चार्ट पाहण्यासाठी कृपया वरील कॅलेंडरमध्ये किमान दोन मासिक पाळीची नोंद करा।",
+    "symptom_correlation_title": "लक्षण परस्परसंबंध डॅशबोर्ड",
+    "symptom_correlation_subtitle": "तुमच्या चक्राच्या वेगवेगळ्या टप्प्यात कोणती लक्षणे वारंवार उद्भवतात ते पहा।",
+    "symptom_correlation_empty": "तुमच्या लक्षणांचा पॅटर्न पाहण्यासाठी क्विक लॉग किंवा कॅलेंडर वापरून लक्षणे नोंदवा।",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "अनामिक प्रश्नोत्तरे",
+    "subtitle": "सुरक्षितपणे काहीही विचारा. लॉगिनची आवश्यकता नाही.",
+    "placeholder": "तुमचा प्रश्न येथे टाइप करा...",
+    "category_general": "सामान्य",
+    "category_hygiene": "स्वच्छता",
+    "category_health": "आरोग्य",
+    "category_nutrition": "पोषण",
+    "category_emotional": "भावनिक",
+    "submit_btn": "अनामिकपणे सबमिट करा",
+    "demo_answer": "उत्तर",
+    "time_ago": "नुकतेच",
+    "filter_all": "सर्व",
+    "filter_general": "सामान्य",
+    "filter_hygiene": "स्वच्छता",
+    "filter_health": "आरोग्य",
+    "filter_nutrition": "पोषण",
+    "filter_user": "माझे सबमिशन"
+  },
+  "schemes": {
+    "title": "सरकारी योजना आणि संसाधने",
+    "subtitle": "आरोग्य आणि कुटुंब कल्याण मंत्रालय (MoHFW) आणि MWCD कडून अधिकृत समर्थन मिळवा."
+  },
+  "insights": {
+    "title": "माहिती आणि ब्लॉग",
+    "subtitle": "खऱ्या कथा आणि तज्ञांचा सल्ला."
+  },
+  "impact": {
+    "title": "आमचा प्रभाव",
+    "reached": "महिलांपर्यंत पोहोचलो",
+    "questions": "प्रश्नांची उत्तरे दिली",
+    "regions": "प्रभावित राज्ये",
+    "urban": "शहरी पोहोच",
+    "rural": "ग्रामीण पोहोच"
+  },
+  "team": {
+    "title": "टीम ला भेटा",
+    "founder": "संस्थापक",
+    "tech": "तंत्रज्ञान प्रमुख",
+    "health": "आरोग्य सल्लागार"
+  },
+  "footer": {
+    "about": "MAA by Rigel बद्दल",
+    "contact": "आमच्याशी संपर्क साधा",
+    "disclaimer": "हे प्लॅटफॉर्म शैक्षणिक माहिती प्रदान करते आणि हा वैद्यकीय सल्ल्याला पर्याय नाही.",
+    "privacy": "तुमची गोपनीयता महत्त्वाची आहे. आम्ही तुमचा वैयक्तिक डेटा कोणत्याही सर्व्हरवर ट्रॅक किंवा स्टोअर करत नाही."
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}

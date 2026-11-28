@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "home": "ഹോം",
+    "learn": "പഠിക്കുക",
+    "tracker": "ട്രാക്കർ",
+    "qa": "ചോദ്യോത്തരങ്ങൾ",
+    "schemes": "പദ്ധതികൾ",
+    "insights": "വസ്തുതകൾ",
+    "impact": "സ്വാധീനം",
+    "research": "ഗവേഷണവും ഡാറ്റയും",
+    "team": "ടീം"
+  },
+  "hero": {
+    "badge": "🌸 സുരക്ഷിതം · സ്വകാര്യം · ശാക്തീകരണം",
+    "headline": "അവബോധത്തിലൂടെയും പരിചരണത്തിലൂടെയും സ്ത്രീകളെ ശാക്തീകരിക്കുന്നു",
+    "subtext": "പഠിക്കാനും ട്രാക്ക് ചെയ്യാനും സംവദിക്കാനുമുള്ള സുരക്ഷിതവും സ്വകാര്യവുമായ ഇടം. WHO മാർഗ്ഗനിർദ്ദേശങ്ങളുടെയും ഇന്ത്യൻ ഗവൺമെന്റിന്റെയും പിന്തുണയോടെ.",
+    "cta_track": "ആർത്തവം ട്രാക്ക് ചെയ്യുക",
+    "cta_ask": "ചോദ്യം ചോദിക്കുക",
+    "cta_learn": "കൂടുതൽ അറിയുക",
+    "tagline": "💜 നിങ്ങൾ ഒറ്റയ്ക്കല്ല."
+  },
+  "learn": {
+    "title": "ആർത്തവ ആരോഗ്യ വിദ്യാഭ്യാസം",
+    "subtitle": "ലോകാരോഗ്യ സംഘടനയുടെ (WHO) അഭിപ്രായത്തിൽ, ആർത്തവ ആരോഗ്യം ലൈംഗികവും പ്രത്യുൽപാദനപരവുമായ ആരോഗ്യത്തിന്റെയും അവകാശങ്ങളുടെയും അവിഭാജ്യ ഘടകമാണ്.",
+    "source_who": "ഉറവിടം: WHO ഫാക്റ്റ് ഷീറ്റ്",
+    "source_who_link": "https://www.who.int/health-topics/menstrual-health",
+    "basics_title": "ആർത്തവചക്രം: അടിസ്ഥാന വിവരങ്ങൾ",
+    "basics_content": "ഒരു ആർത്തവചക്രം സാധാരണയായി 21 മുതൽ 35 ദിവസം വരെ നീണ്ടുനിൽക്കും. ഗർഭാശയ പാളി പുറന്തള്ളപ്പെടുന്ന സ്വാഭാവിക പ്രക്രിയയാണിത്.",
+    "hygiene_title": "ശുചിത്വ രീതികൾ",
+    "hygiene_content": "അണുബാധ തടയുന്നതിന് ഓരോ 4-6 മണിക്കൂറിലും പാഡ് അല്ലെങ്കിൽ ടാംപൺ മാറ്റുക. വീര്യം കുറഞ്ഞ സോപ്പും ശുദ്ധജലവും ഉപയോഗിച്ച് കഴുകുക.",
+    "myths_title": "തെറ്റിദ്ധാരണകളും വസ്തുതകളും",
+    "myths_content": "തെറ്റിദ്ധാരണ: ആർത്തവ സമയത്ത് തലമുടി കഴുകാൻ പാടില്ല. വസ്തുത: വ്യക്തിശുചിത്വം വളരെ പ്രധാനമാണ്, കുളിക്കുന്നതും മുടി കഴുകുന്നതും പൂർണ്ണമായും സുരക്ഷിതമാണ്.",
+    "nutrition_title": "പോഷകാഹാര വിവരങ്ങൾ",
+    "nutrition_content": "ചീര, പയറുവർഗ്ഗങ്ങൾ തുടങ്ങിയ ഇരുമ്പ് അടങ്ങിയ ഭക്ഷണങ്ങൾ രക്തനഷ്ടം പരിഹരിക്കാൻ സഹായിക്കുന്നു. വേദന കുറയ്ക്കാൻ ധാരാളം വെള്ളം കുടിക്കുക."
+  },
+  "tracker": {
+    "title": "സ്വകാര്യ ആർത്തവ ട്രാക്കർ",
+    "subtitle": "നിങ്ങളുടെ ആർത്തവചക്രം നിങ്ങളുടെ ഫോണിൽ ട്രാക്ക് ചെയ്യുക. വിവരങ്ങൾ പൂർണ്ണമായും സ്വകാര്യമാണ്.",
+    "last_period_label": "അവസാന ആർത്തവത്തിന്റെ ആദ്യ ദിവസം:",
+    "cycle_length_label": "ആർത്തവചക്രത്തിന്റെ ദൈർഘ്യം (ദിവസങ്ങൾ):",
+    "calculate_btn": "കണക്കാക്കുക",
+    "next_period": "അടുത്ത ആർത്തവം",
+    "fertile_window": "ഗർഭധാരണ സാധ്യത കൂടുതലുള്ള ദിവസങ്ങൾ",
+    "days_away": "ദിവസങ്ങൾ ബാക്കി",
+    "reset_btn": "റീസെറ്റ് ചെയ്യുക",
+    "today_btn": "ഇന്ന്",
+    "detailed_forecast": "വിശദമായ പ്രവചന പട്ടിക",
+    "search_placeholder": "തിരയുക (ഉദാ: Jul 2028, അണ്ഡോത്പാദനം)...",
+    "col_date": "തീയതി",
+    "col_weekday": "ആഴ്ചയിലെ ദിവസം",
+    "col_cycle_day": "ചക്ര ദിവസം",
+    "col_status": "സ്ഥിതി",
+    "prev_btn": "മുൻപത്തെ",
+    "next_btn": "അടുത്തത്",
+    "import_btn": "ഡാറ്റ ഇമ്പോർട്ട് ചെയ്യുക",
+    "export_btn": "ഡാറ്റ എക്സ്പോർട്ട് ചെയ്യുക",
+    "print_title": "മാ ആർത്തവ ആരോഗ്യ റിപ്പോർട്ട്",
+    "print_subtitle": "തയ്യാറാക്കിയ ക്ലിനിക്കൽ രോഗി റിപ്പോർട്ട് • ക്ലയന്റ് സൈഡിൽ രഹസ്യമായി തയ്യാറാക്കിയത്",
+    "cycle_history_title": "ആർത്തവചക്ര ദൈർഘ്യ ചരിത്രം",
+    "cycle_history_subtitle": "കാലക്രമേണ നിങ്ങളുടെ ആർത്തവചക്രത്തിന്റെ സ്ഥിരതയും ദൈർഘ്യവും ട്രാക്ക് ചെയ്യുക।",
+    "cycle_history_empty": "നിങ്ങളുടെ ആർത്തവചക്ര ചരിത്ര ഗ്രാഫ് കാണുന്നതിന് മുകളിലുള്ള കലണ്ടറിൽ കുറഞ്ഞത് രണ്ട് ആർത്തവങ്ങളെങ്കിലും രേഖപ്പെടുത്തുക।",
+    "symptom_correlation_title": "ലക്ഷണങ്ങളുടെ പരസ്പരബന്ധ ഡാഷ്‌ബോർഡ്",
+    "symptom_correlation_subtitle": "ആർത്തവചക്രത്തിന്റെ വിവിധ ഘട്ടങ്ങളിൽ ഏതൊക്കെ ലക്ഷണങ്ങളാണ് കൂടുതൽ ഉണ്ടാകുന്നത് എന്ന് മനസ്സിലാക്കുക।",
+    "symptom_correlation_empty": "ലക്ഷണങ്ങളുടെ പാറ്റേൺ കാണാൻ ക്വിക്ക് ലോഗ് അല്ലെങ്കിൽ കലണ്ടർ ഉപയോഗിച്ച് ലക്ഷണങ്ങൾ രേഖപ്പെടുത്തുക।",
+    "generate_report_btn": "Generate Doctor Report",
+    "clinical_report_title": "Maa Menstrual Health Clinical Report",
+    "clinical_report_subtitle": "Prepared confidentially on device for medical consultation",
+    "confidential_badge": "Patient Confidential",
+    "patient_info": "Patient Information",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "Calculated BMI",
+    "generated_on": "Generated On",
+    "cycle_stats": "Cycle Baseline Statistics",
+    "avg_cycle_len": "Average Cycle Length",
+    "avg_flow_len": "Average Period Flow",
+    "cycle_regularity": "Cycle Regularity Score",
+    "symptom_frequency_distribution": "Symptom Phase Frequency Distribution",
+    "heatmap_print_desc": "Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).",
+    "last_six_cycles": "Cycle Duration History",
+    "three_month_forecast": "Three-Month Clinical Forecast",
+    "print_footer_note": "Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.",
+    "days": "days",
+    "regularity_highly_regular": "Highly Regular",
+    "regularity_regular": "Regular",
+    "regularity_irregular": "Highly Irregular",
+    "symptom_cramps": "Cramps",
+    "symptom_headache": "Headache",
+    "symptom_bloating": "Bloating",
+    "symptom_fatigue": "Fatigue",
+    "symptom_happy": "Happy",
+    "symptom_sad": "Sad",
+    "quick_log_title": "Quick Log Today",
+    "save_symptoms": "Save Symptoms",
+    "symptoms_saved_msg": "Symptom logs saved successfully!"
+  },
+  "qa": {
+    "title": "അജ്ഞാത ചോദ്യോത്തരങ്ങൾ",
+    "subtitle": "നിങ്ങൾക്ക് സംശയങ്ങൾ സുരക്ഷിതമായി ചോദിക്കാം. ലോഗിൻ ആവശ്യമില്ല.",
+    "placeholder": "നിങ്ങളുടെ ചോദ്യം ഇവിടെ ടൈപ്പ് ചെയ്യുക...",
+    "category_general": "പൊതുവായത്",
+    "category_hygiene": "ശുചിത്വം",
+    "category_health": "ആരോഗ്യം",
+    "category_nutrition": "പോഷകാഹാരം",
+    "category_emotional": "വൈകാരികം",
+    "submit_btn": "അജ്ഞാതമായി സമർപ്പിക്കുക",
+    "demo_answer": "ഉത്തരം",
+    "time_ago": "ഇപ്പോൾ",
+    "filter_all": "എല്ലാം",
+    "filter_general": "പൊതുവായത്",
+    "filter_hygiene": "ശുചിത്വം",
+    "filter_health": "ആരോഗ്യം",
+    "filter_nutrition": "പോഷകാഹാരം",
+    "filter_user": "എന്റെ സമർപ്പണങ്ങൾ"
+  },
+  "schemes": {
+    "title": "സർക്കാർ പദ്ധതികളും വിഭവങ്ങളും",
+    "subtitle": "ആരോഗ്യ കുടുംബക്ഷേമ മന്ത്രാലയത്തിന്റെയും (MoHFW) MWCD യുടെയും ഔദ്യോഗിക പിന്തുണ ആക്സസ് ചെയ്യുക."
+  },
+  "insights": {
+    "title": "വിവരങ്ങളും ബ്ലോഗും",
+    "subtitle": "യഥാർത്ഥ കഥകളും വിദഗ്ദ്ധോപദേശവും."
+  },
+  "impact": {
+    "title": "ഞങ്ങളുടെ സ്വാധീനം",
+    "reached": "പിന്തുണ ലഭിച്ച സ്ത്രീകൾ",
+    "questions": "മറുപടി നൽകിയ ചോദ്യങ്ങൾ",
+    "regions": "സംസ്ഥാനങ്ങൾ",
+    "urban": "നഗര പ്രദേശങ്ങൾ",
+    "rural": "ഗ്രാമ പ്രദേശങ്ങൾ"
+  },
+  "team": {
+    "title": "ടീമിനെ അറിയുക",
+    "founder": "സ്ഥാപകനും ദർശകനും",
+    "tech": "ടെക്നോളജി ലീഡ്",
+    "health": "ആരോഗ്യ ഉപദേഷ്ടാവ്"
+  },
+  "footer": {
+    "about": "MAA by Rigel നെക്കുറിച്ച്",
+    "contact": "ബന്ധപ്പെടുക",
+    "disclaimer": "ഈ പ്ലാറ്റ്ഫോം വിദ്യാഭ്യാസപരമായ വിവരങ്ങൾ നൽകുന്നു, ഇത് വൈദ്യോപദേശത്തിന് പകരമല്ല.",
+    "privacy": "നിങ്ങളുടെ സ്വകാര്യത പ്രധാനമാണ്. നിങ്ങളുടെ വ്യക്തിഗത വിവരങ്ങൾ ഞങ്ങൾ ഒരു സെർവറിലും സൂക്ഷിക്കുന്നില്ല."
+  },
+  "hygiene_kit": {
+    "title": "What's in a Hygiene Kit?",
+    "subtitle": "Essential items distributed in rural schools to support menstrual health."
+  },
+  "teacher_corner": {
+    "title": "School & Teacher Corner",
+    "subtitle": "Resources and guidelines for educators to support students."
+  },
+  "myth_quiz": {
+    "title": "Myth vs Fact",
+    "subtitle": "Click to flip and reveal the truth."
+  },
+  "ministry": {
+    "title": "Ministry of Women & Child Development",
+    "subtitle": "Official Government of India schemes for women's health, safety, and empowerment. Access support, subsidised products, and crisis helplines."
+  },
+  "research": {
+    "title": "Research Insights",
+    "subtitle": "Key findings from our published public health reports on menstrual equity."
+  }
+}
