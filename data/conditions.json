@@ -1,12 +1,12 @@
 [
   {
-    "condition": "PMOS",
+    "condition": "PCOS",
     "keywords": [
-      "pmos",
+      "pcos",
       "pcos",
       "irregular periods"
     ],
-    "description": "Hormonal disorder affecting ovulation (Note: PCOS and PMOS are the same condition)",
+    "description": "Hormonal disorder affecting ovulation (Note: PCOS and PCOS are the same condition)",
     "symptoms": "irregular periods, acne, weight gain",
     "causes": "insulin resistance, hormones",
     "recommendation": "exercise, diet, doctor",
@@ -152,7 +152,7 @@
     ],
     "description": "Difficulty pregnancy",
     "symptoms": "irregular ovulation",
-    "causes": "PMOS",
+    "causes": "PCOS",
     "recommendation": "specialist",
     "risk_level": "high"
   },
@@ -218,7 +218,7 @@
     ],
     "description": "Hormonal weight gain",
     "symptoms": "fat gain",
-    "causes": "PMOS",
+    "causes": "PCOS",
     "recommendation": "diet",
     "risk_level": "medium"
   },
@@ -668,7 +668,7 @@
     "keywords": [
       "anovulation"
     ],
-    "causes": "PMOS",
+    "causes": "PCOS",
     "recommendation": "doctor",
     "risk_level": "high",
     "description": "NO OVULATION"
@@ -788,7 +788,7 @@
     "keywords": [
       "metabolism"
     ],
-    "causes": "PMOS",
+    "causes": "PCOS",
     "recommendation": "diet",
     "risk_level": "high",
     "description": "INSULIN RESISTANCE"

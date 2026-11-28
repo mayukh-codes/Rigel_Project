@@ -323,14 +323,32 @@ h3 {
   border-radius: var(--radius-xl);
   padding: var(--space-8);
   box-shadow: var(--shadow-card);
-  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
   border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
-.card:hover {
-  transform: translateY(-8px);
+/* Hover lift reserved for interactive / clickable cards */
+.disorder-card:hover,
+.insight-card:hover,
+.join-card:hover,
+.learn-card:hover,
+.scheme-card:hover,
+.scheme-card-rich:hover,
+.story-card-sm:hover {
+  transform: translateY(-6px);
   box-shadow: 0 20px 40px rgba(113, 0, 20, 0.12);
-  border-color: rgba(179, 143, 111, 0.3);
+  border-color: rgba(225, 29, 72, 0.35);
+}
+
+#desktop-nav a.active-nav {
+  color: var(--color-crimson);
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-crimson);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-crimson);
+  outline-offset: 2px;
 }
 
 /* Gradient Text Utility */
@@ -1226,13 +1244,6 @@ h3 {
   border-radius: var(--radius-xl);
   padding: var(--space-8) var(--space-5);
   text-align: center;
-  transition: transform var(--transition-base), box-shadow var(--transition-base);
-}
-
-.glance-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-md);
-  border-color: var(--color-sand);
 }
 
 .glance-icon {
@@ -3834,20 +3845,33 @@ h3 {
   font-weight: 700;
 }
 
+.mermaid {
+  max-width: 100%;
+  overflow-x: auto;
+  display: block;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mermaid svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
 /* Heatmap Elements */
 .symptom-heatmap-wrapper {
   overflow-x: auto;
   width: 100%;
+  max-width: 100%;
   -webkit-overflow-scrolling: touch;
   padding-bottom: 0.5rem;
 }
 
 .symptom-heatmap-grid {
   display: grid;
-  grid-template-columns: 120px repeat(5, minmax(65px, 1fr));
-  gap: 8px;
+  grid-template-columns: 110px repeat(5, minmax(60px, 1fr));
+  gap: 6px;
   align-items: center;
-  min-width: 480px;
+  min-width: 420px;
 }
 
 .heatmap-header-cell {

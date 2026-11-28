@@ -82,21 +82,11 @@ const LangModule = (() => {
       welcomeSelector.value = currentLang;
     }
 
-    if (!localStorage.getItem('maa_lang_selected')) {
-      const modal = document.getElementById('welcome-lang-modal');
-      if (modal) {
-        modal.classList.remove('hidden');
-        document.body.style.overflow = 'hidden';
-
-        document.getElementById('welcome-lang-btn').addEventListener('click', () => {
-          const selectedLang = welcomeSelector.value;
-          setLanguage(selectedLang);
-          mainSelector.value = selectedLang;
-          localStorage.setItem('maa_lang_selected', 'true');
-          modal.classList.add('hidden');
-          document.body.style.overflow = '';
-        });
-      }
+    // Non-blocking language selector: keep welcome modal hidden on initial load
+    const modal = document.getElementById('welcome-lang-modal');
+    if (modal) {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
     }
 
     if (mainSelector) mainSelector.value = currentLang;
@@ -919,7 +909,7 @@ const TrackerModule = (() => {
 
   // 10-Year Forecast Dashboard State Variables
   let forecastDataset = [];
-  let selectedYear = Math.max(2026, Math.min(2036, new Date().getFullYear()));
+  let selectedYear = new Date().getFullYear();
   let currentPage = 1;
   const pageSize = 12;
 
@@ -947,7 +937,9 @@ const TrackerModule = (() => {
       calculateAndSave(lastPeriod, cycleLength, periodDuration, age, height, weight);
     });
 
-    resetBtn.addEventListener('click', () => {
+    resetBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (!confirm('Reset all saved period tracker and symptom logs on this device?')) return;
       localStorage.removeItem('maa_tracker');
       localStorage.removeItem('maa_symptoms');
       localStorage.removeItem('maa_period_history');
@@ -964,6 +956,7 @@ const TrackerModule = (() => {
 
       document.querySelectorAll('.tag-btn').forEach(btn => btn.classList.remove('active'));
       renderCalendar();
+      renderSymptomCorrelationDashboard();
     });
 
     // Calendar Navigation Event Listeners
@@ -1629,7 +1622,7 @@ const TrackerModule = (() => {
           titleHtml = `<i data-lucide="info"></i> स्वास्थ्य अंतर्दृष्टि (UNICEF) <span class="badge" style="background: #D4EDDA; color: #155724; margin-left: auto;">स्वस्थ वजन</span>`;
           borderColor = "#28A745";
         } else {
-          message = "यूनिसेफ (UNICEF) के दिशानिर्देशों के अनुसार, अधिक वजन (BMI ≥ 25) से चक्र की अनियमितताओं और पीसीओएस (PMOS) जैसे हार्मोनल असंतुलन का खतरा बढ़ सकता है।";
+          message = "यूनिसेफ (UNICEF) के दिशानिर्देशों के अनुसार, अधिक वजन (BMI ≥ 25) से चक्र की अनियमितताओं और पीसीओएस (PCOS) जैसे हार्मोनल असंतुलन का खतरा बढ़ सकता है।";
           titleHtml = `<i data-lucide="info"></i> स्वास्थ्य अंतर्दृष्टि (UNICEF) <span class="badge" style="background: #F8D7DA; color: #721C24; margin-left: auto;">अधिक वजन</span>`;
           borderColor = "#DC3545";
         }
@@ -1643,7 +1636,7 @@ const TrackerModule = (() => {
           titleHtml = `<i data-lucide="info"></i> স্বাস্থ্য অন্তর্দৃষ্টি (UNICEF) <span class="badge" style="background: #D4EDDA; color: #155724; margin-left: auto;">স্বাভাবিক ওজন</span>`;
           borderColor = "#28A745";
         } else {
-          message = "ইউনিসেফ (UNICEF) নির্দেশিকা অনুসারে, অতিরিক্ত ওজন (BMI ≥ ২৫) চক্রের অনিয়ম এবং PMOS-এর মতো হরমোনের ভারসাম্যের ঝুঁকি বাড়িয়ে তুলতে পারে।";
+          message = "ইউনিসেফ (UNICEF) নির্দেশিকা অনুসারে, অতিরিক্ত ওজন (BMI ≥ ২৫) চক্রের অনিয়ম এবং PCOS-এর মতো হরমোনের ভারসাম্যের ঝুঁকি বাড়িয়ে তুলতে পারে।";
           titleHtml = `<i data-lucide="info"></i> স্বাস্থ্য অন্তর্দৃষ্টি (UNICEF) <span class="badge" style="background: #F8D7DA; color: #721C24; margin-left: auto;">অতিরিক্ত ওজন</span>`;
           borderColor = "#DC3545";
         }
@@ -1657,7 +1650,7 @@ const TrackerModule = (() => {
           titleHtml = `<i data-lucide="info"></i> Health Insight (UNICEF) <span class="badge" style="background: #D4EDDA; color: #155724; margin-left: auto;">Healthy Weight</span>`;
           borderColor = "#28A745";
         } else {
-          message = "According to UNICEF guidelines, higher weight (BMI ≥ 25) can increase the risk of cycle irregularities and hormonal imbalances like PMOS.";
+          message = "According to UNICEF guidelines, higher weight (BMI ≥ 25) can increase the risk of cycle irregularities and hormonal imbalances like PCOS.";
           titleHtml = `<i data-lucide="info"></i> Health Insight (UNICEF) <span class="badge" style="background: #F8D7DA; color: #721C24; margin-left: auto;">Overweight</span>`;
           borderColor = "#DC3545";
         }
@@ -1699,8 +1692,8 @@ const TrackerModule = (() => {
   const generate10YearForecast = (baseDateStr, cycleLength, periodDuration) => {
     const baseDate = new Date(baseDateStr + 'T00:00:00');
     const forecast = [];
-    const startYear = 2026;
-    const endYear = 2036;
+    const startYear = new Date().getFullYear();
+    const endYear = startYear + 10;
 
     const startDate = new Date(startYear, 0, 1);
     const endDate = new Date(endYear, 11, 31);
@@ -2454,13 +2447,22 @@ const TrackerModule = (() => {
 
     const savedTracker = localStorage.getItem('maa_tracker');
     let defaultLastPeriod = null;
-    let activeCycleLength = 28;
+    let activeCycleLength = metrics.averageCycleLength || 28;
+    let activePeriodDuration = metrics.averageDuration || 5;
 
     if (savedTracker) {
       const data = JSON.parse(savedTracker);
       defaultLastPeriod = data.lastPeriod;
-      activeCycleLength = data.cycleLength || 28;
+      if (!metrics.averageCycleLength) activeCycleLength = data.cycleLength || 28;
+      if (!metrics.averageDuration) activePeriodDuration = data.periodDuration || 5;
     }
+
+    // Dynamic menstrual phase boundaries based on user's cycle length & period duration
+    const menstrualEnd = Math.max(2, Math.min(8, activePeriodDuration));
+    const ovulationDay = Math.max(menstrualEnd + 3, activeCycleLength - 14);
+    const follicularEnd = Math.max(menstrualEnd + 1, ovulationDay - 2);
+    const ovulatoryEnd = Math.min(activeCycleLength - 2, ovulationDay + 1);
+    const lutealEnd = Math.max(ovulatoryEnd + 1, activeCycleLength - 5);
 
     const trackedSymptoms = ["cramps", "headache", "bloating", "fatigue", "happy", "sad"];
 
@@ -2479,10 +2481,10 @@ const TrackerModule = (() => {
       
       if (cycleDay !== null && cycleDay >= 1) {
         let binIdx = 4;
-        if (cycleDay <= 5) binIdx = 0;
-        else if (cycleDay <= 11) binIdx = 1;
-        else if (cycleDay <= 16) binIdx = 2;
-        else if (cycleDay <= 22) binIdx = 3;
+        if (cycleDay <= menstrualEnd) binIdx = 0;
+        else if (cycleDay <= follicularEnd) binIdx = 1;
+        else if (cycleDay <= ovulatoryEnd) binIdx = 2;
+        else if (cycleDay <= lutealEnd) binIdx = 3;
 
         symptoms.forEach(s => {
           if (binCounts[s] !== undefined) {
@@ -2506,11 +2508,11 @@ const TrackerModule = (() => {
     };
 
     const phaseLabels = [
-      activeLang === 'hi' ? 'मासिक (1-5)' : activeLang === 'bn' ? 'ঋতুস্রাব (১-৫)' : 'Menstrual (1-5)',
-      activeLang === 'hi' ? 'फॉलिक्युलर (6-11)' : activeLang === 'bn' ? 'ফলিকিউলার (৬-১১)' : 'Follicular (6-11)',
-      activeLang === 'hi' ? 'अंडोत्सर्ग (12-16)' : activeLang === 'bn' ? 'ডিম্বস্ফোটন (১২-১৬)' : 'Ovulatory (12-16)',
-      activeLang === 'hi' ? 'ल्यूटियल (17-22)' : activeLang === 'bn' ? 'آর্লি লিউটিয়াল (১৭-২২)' : 'Luteal (17-22)',
-      activeLang === 'hi' ? 'पीएमएस (23-28+)' : activeLang === 'bn' ? 'লেট লিউটিয়াল (২৩-২৮+)' : 'PMS (23-28+)'
+      `${activeLang === 'hi' ? 'मासिक' : activeLang === 'bn' ? 'ঋতুস্রাব' : 'Menstrual'} (1–${menstrualEnd})`,
+      `${activeLang === 'hi' ? 'फॉलिक्युलर' : activeLang === 'bn' ? 'ফলিকিউলার' : 'Follicular'} (${menstrualEnd + 1}–${follicularEnd})`,
+      `${activeLang === 'hi' ? 'अंडोत्सर्ग' : activeLang === 'bn' ? 'ডিম্বস্ফোটন' : 'Ovulatory'} (${follicularEnd + 1}–${ovulatoryEnd})`,
+      `${activeLang === 'hi' ? 'ल्यूटियल' : activeLang === 'bn' ? 'লিউটিয়াল' : 'Luteal'} (${ovulatoryEnd + 1}–${lutealEnd})`,
+      `${activeLang === 'hi' ? 'पीएमएस' : activeLang === 'bn' ? 'লেট লিউটিয়াল' : 'PMS'} (${lutealEnd + 1}–${activeCycleLength}+)`
     ];
 
     const emptyMsg = t.symptom_correlation_empty || "Log symptoms using the Quick Log or Calendar to visualize your symptom patterns.";
@@ -2540,12 +2542,15 @@ const TrackerModule = (() => {
     }
 
     container.innerHTML = `
+      <p style="font-size: 0.78rem; color: var(--color-text-muted); margin: 0 0 0.6rem 0;">
+        Showing <strong>count</strong> and <strong>% of each symptom's total logs</strong> across your ${activeCycleLength}-day cycle phases (${totalLogsCount} total logs).
+      </p>
       <div class="symptom-heatmap-wrapper">
         ${generateHeatmapHtml(binCounts, phaseLabels, symptomLabels)}
       </div>
     `;
 
-    const smartInsight = calculateSmartInsight(binCounts, phaseLabels, symptomLabels, activeLang);
+    const smartInsight = calculateSmartInsight(binCounts, phaseLabels, symptomLabels, activeLang, totalLogsCount);
     if (insightsBox && insightsText && smartInsight) {
       insightsText.innerHTML = smartInsight;
       insightsBox.style.display = 'block';
@@ -2592,8 +2597,8 @@ const TrackerModule = (() => {
         const color = opacity > 0.5 ? 'white' : 'var(--color-obsidian)';
 
         html += `
-          <div class="heatmap-cell" style="background: ${bg}; color: ${color};" title="${count} logged (${pctText} of this symptom)">
-            <span class="heatmap-cell-val">${count}</span>
+          <div class="heatmap-cell" style="background: ${bg}; color: ${color};" title="${count} of ${rowSum} ${symptomLabels[symptom]} logs (${pctText})">
+            <span class="heatmap-cell-val">${count}${rowSum > 0 ? '/' + rowSum : ''}</span>
             <span class="heatmap-cell-pct" style="color: ${opacity > 0.5 ? 'rgba(255,255,255,0.85)' : 'var(--color-text-muted)'}">${pctText}</span>
           </div>
         `;
@@ -2604,46 +2609,41 @@ const TrackerModule = (() => {
     return html;
   };
 
-  const calculateSmartInsight = (binCounts, phaseLabels, symptomLabels, lang) => {
+  const calculateSmartInsight = (binCounts, phaseLabels, symptomLabels, lang, totalLogsCount = 0) => {
+    if (totalLogsCount < 3) {
+      return `Log at least <strong>3 symptom entries</strong> to unlock reliable phase-pattern insights (currently <strong>${totalLogsCount}</strong> logged).`;
+    }
+
     let maxCount = 0;
     let peakSymptom = null;
     let peakPhaseIdx = null;
+    let peakRowSum = 0;
 
     for (const [symptom, counts] of Object.entries(binCounts)) {
+      const rowSum = counts.reduce((a, b) => a + b, 0);
       counts.forEach((count, idx) => {
         if (count > maxCount) {
           maxCount = count;
           peakSymptom = symptom;
           peakPhaseIdx = idx;
+          peakRowSum = rowSum;
         }
       });
     }
 
-    if (maxCount === 0 || peakSymptom === null) return null;
+    if (maxCount < 2 || peakSymptom === null) {
+      return `You have <strong>${totalLogsCount}</strong> logged entries spread across phases, with no single repeated peak yet. Continue logging across cycles to reveal clearer patterns.`;
+    }
 
-    const sLabel = symptomLabels[peakSymptom].toLowerCase();
     const phaseName = phaseLabels[peakPhaseIdx];
+    const pct = peakRowSum > 0 ? Math.round((maxCount / peakRowSum) * 100) : 0;
 
     if (lang === 'hi') {
-      if (peakSymptom === 'happy') {
-        return `आपके डेटा से पता चलता है कि आप आमतौर पर <strong>${phaseName}</strong> के दौरान सबसे <strong>खुश (Happy)</strong> महसूस करती हैं। यह आपके शरीर में प्राकृतिक एस्ट्रोजन स्तरों में वृद्धि के साथ मेल खाता है!`;
-      } else {
-        return `आपके डेटा के अनुसार, आपको सबसे अधिक <strong>${symptomLabels[peakSymptom]}</strong> की शिकायत <strong>${phaseName}</strong> के दौरान होती है। मासिक धर्म के दौरान हाइड्रेटेड रहने और आराम करने से मदद मिल सकती है।`;
-      }
+      return `आपके <strong>${totalLogsCount}</strong> लॉग के आधार पर, <strong>${symptomLabels[peakSymptom]}</strong> सबसे अधिक <strong>${phaseName}</strong> में दिखा (${maxCount}/${peakRowSum} बार, ${pct}%)।`;
     } else if (lang === 'bn') {
-      if (peakSymptom === 'happy') {
-        return `আপনার ডেটা থেকে জানা যায় যে আপনি সাধারণত <strong>${phaseName}</strong>-এর সময় সবচেয়ে <strong>আনন্দিত (Happy)</strong> বোধ করেন। এটি আপনার শরীরে স্বাভাবিক ইস্ট্রোজেন হরমোনের বৃদ্ধির সাথে সামঞ্জস্যপূর্ণ!`;
-      } else {
-        return `আপনার ডেটা অনুযায়ী, আপনার সবচেয়ে বেশি <strong>${symptomLabels[peakSymptom]}</strong> দেখা যায় <strong>${phaseName}</strong>-এর সময়। এই সময়ে প্রচুর পানি পান করা এবং বিশ্রাম নেওয়া আরামদায়ক হতে পারে।`;
-      }
+      return `আপনার <strong>${totalLogsCount}</strong>টি লগ অনুযায়ী, <strong>${symptomLabels[peakSymptom]}</strong> সবচেয়ে বেশি <strong>${phaseName}</strong> পর্যায়ে দেখা গেছে (${maxCount}/${peakRowSum} বার, ${pct}%)।`;
     } else {
-      if (peakSymptom === 'happy') {
-        return `Analysis shows you feel <strong>Happiest</strong> most frequently during your <strong>${phaseName}</strong>. This aligns with estrogen spikes, enhancing energy and mood naturally!`;
-      } else if (peakSymptom === 'cramps') {
-        return `Your symptoms indicate that <strong>Cramps</strong> are most prevalent during the <strong>${phaseName}</strong>. Using a warm compress or light stretching can help soothe cramps.`;
-      } else {
-        return `According to your logs, you experience <strong>${symptomLabels[peakSymptom]}</strong> most frequently during the <strong>${phaseName}</strong>. Tracking helps you prepare and practice timely self-care!`;
-      }
+      return `Based on <strong>${totalLogsCount}</strong> logged entries, <strong>${symptomLabels[peakSymptom]}</strong> appeared most often during <strong>${phaseName}</strong> (${maxCount} of ${peakRowSum} occurrences, <strong>${pct}%</strong>).`;
     }
   };
 
@@ -3072,9 +3072,11 @@ const QAModule = (() => {
       localStorage.setItem('maa_qa_submissions', JSON.stringify(submissions));
 
       if (answer === "I'm sorry, I don't know the answer to that. Please visit a doctor or consult your nearest gynecologist for proper medical advice.") {
-        const failed = JSON.parse(localStorage.getItem('maa_failed_queries') || '[]');
-        failed.unshift({ text, timestamp: new Date().toISOString(), reason: 'fallback' });
-        localStorage.setItem('maa_failed_queries', JSON.stringify(failed));
+        fetch('api/log_query.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text, reason: 'fallback' })
+        }).catch(() => {});
       }
 
       form.reset();
@@ -3107,7 +3109,7 @@ const QAModule = (() => {
   };
 
   const SYNONYMS = {
-    "pmos": ["pmos", "ovarian cyst"],
+    "pcos": ["pcos", "ovarian cyst"],
     "pain": ["cramps", "ache", "hurts", "sore", "dysmenorrhea"],
     "period": ["menstruation", "cycle", "flow", "bleeding"],
     "late": ["delayed", "missed", "no period", "skip"],
@@ -3251,19 +3253,24 @@ const QAModule = (() => {
     });
 
     if (typeof Fuse !== 'undefined') {
-      const fuseQnA = new Fuse(qnaBase, { keys: ['questions', 'keywords', 'answer'], includeScore: true, threshold: 0.35, ignoreLocation: true });
+      const fuseQnA = new Fuse(qnaBase, { keys: ['questions', 'keywords'], includeScore: true, threshold: 0.25, ignoreLocation: true });
       const qnaResults = fuseQnA.search(queryForFuse);
       qnaResults.forEach(res => {
         const idx = scoredQnA.findIndex(s => s.item === res.item);
         if (idx !== -1) {
-          let fScore = Math.round((1 - res.score) * 200); // Scale up Fuse score to compete with keyword scores
-          if (res.score < 0.15) fScore += 200; // Huge boost for very strong fuzzy matches
-          if (res.score > 0.3) fScore = 0; // Reject weak fuzzy matches
+          let fScore = Math.round((1 - res.score) * 200);
+          if (res.score < 0.12) fScore += 200;
+          if (res.score > 0.25) fScore = 0;
           scoredQnA[idx].score = Math.max(scoredQnA[idx].score, fScore);
         }
       });
     }
-    scoredQnA = scoredQnA.filter(c => c.score > 40);
+    scoredQnA = scoredQnA.filter(c => {
+      if (c.score < 60) return false;
+      if (words.length === 0) return true;
+      const hay = ((c.item.questions || []).join(' ') + ' ' + (c.item.keywords || []).join(' ')).toLowerCase();
+      return words.some(w => hay.includes(w));
+    });
 
     // HYBRID SCORING: Conditions
     let scoredConditions = knowledgeBase.map(item => {
@@ -3389,9 +3396,9 @@ const QAModule = (() => {
     if (!text) return "";
     let processed = String(text);
     const medicalTerms = {
-      "pmos": "Polyendocrine Metabolic Ovarian Disease: A condition where the ovaries release many immature eggs which eventually turn into cysts.",
-      "pmos": "Polyendocrine Metabolic Ovarian Syndrome: A hormonal disorder causing enlarged ovaries with small cysts on the outer edges.",
-      "pmos": "Polyendocrine Metabolic Ovarian Syndrome: A hormonal disorder characterized by elevated androgen levels, insulin resistance, and metabolic dysfunction (formerly PMOS).",
+      "pcos": "Polycystic Ovary Syndrome: A condition where the ovaries release many immature eggs which eventually turn into cysts.",
+      "pcos": "Polycystic Ovary Syndrome: A hormonal disorder causing enlarged ovaries with small cysts on the outer edges.",
+      "pcos": "Polycystic Ovary Syndrome: A hormonal disorder characterized by elevated androgen levels, insulin resistance, and metabolic dysfunction (formerly PCOS).",
       "anovulation": "The absence of ovulation during menstrual cycles.",
       "dysmenorrhea": "Medical term for pain with menstruation (cramps).",
       "amenorrhea": "The absence of menstruation, often defined as missing one or more menstrual periods.",
@@ -3489,11 +3496,11 @@ const QAModule = (() => {
     document.querySelectorAll('.downvote-btn').forEach(btn => {
       btn.addEventListener('click', function() {
         const text = this.getAttribute('data-text');
-        const failed = JSON.parse(localStorage.getItem('maa_failed_queries') || '[]');
-        if (!failed.some(f => f.text === text)) {
-          failed.unshift({ text, timestamp: new Date().toISOString(), reason: 'downvote' });
-          localStorage.setItem('maa_failed_queries', JSON.stringify(failed));
-        }
+        fetch('api/log_query.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text, reason: 'downvote' })
+        }).catch(() => {});
         this.innerHTML = 'Logged! 📝';
         this.style.color = '#e11d48';
         this.style.fontSize = '0.85rem';
@@ -4355,5 +4362,25 @@ document.addEventListener('DOMContentLoaded', () => {
   initCounterAnimations();
   initScrollProgress();
   init3DTilt();
+
+  // Active Navigation Scroll-Spy for Sticky Header
+  const navLinks = document.querySelectorAll('#desktop-nav a[href^="#"]');
+  if (navLinks.length > 0) {
+    const sections = Array.from(navLinks)
+      .map(a => document.querySelector(a.getAttribute('href')))
+      .filter(Boolean);
+    const updateActiveNav = () => {
+      const scrollY = window.scrollY + 130;
+      let currentId = '';
+      sections.forEach(sec => {
+        if (sec.offsetTop <= scrollY) currentId = sec.id;
+      });
+      navLinks.forEach(a => {
+        a.classList.toggle('active-nav', a.getAttribute('href') === '#' + currentId);
+      });
+    };
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
+  }
 });
 

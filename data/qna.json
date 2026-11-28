@@ -203,7 +203,7 @@
         ]
     },
     {
-        "answer": "While they sound similar, PMOS and PMS are entirely different conditions.\\n\\n**PMS (Premenstrual Syndrome)** is a group of physical and emotional symptoms (like bloating, mood swings, and breast tenderness) that occur in the 1\u20132 weeks before your period and go away once bleeding begins. It is very common and tied to the normal menstrual cycle.\\n\\n**PMOS (Polyendocrine Metabolic Ovarian Syndrome)** is simply the new medical name for **PCOS** (Polycystic Ovary Syndrome). It is a chronic hormonal and metabolic disorder that affects insulin, weight, and androgens, often leading to irregular or missed periods.",
+        "answer": "While they sound similar, PCOS and PMS are entirely different conditions.\\n\\n**PMS (Premenstrual Syndrome)** is a group of physical and emotional symptoms (like bloating, mood swings, and breast tenderness) that occur in the 1\u20132 weeks before your period and go away once bleeding begins. It is very common and tied to the normal menstrual cycle.\\n\\n**PCOS (Polycystic Ovary Syndrome)** is simply the new medical name for **PCOS** (Polycystic Ovary Syndrome). It is a chronic hormonal and metabolic disorder that affects insulin, weight, and androgens, often leading to irregular or missed periods.",
         "keywords": [
             "pms vs pmos",
             "pmos and pms difference",
@@ -213,7 +213,7 @@
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "What is the difference between PMOS and PMS?"
+            "What is the difference between PCOS and PMS?"
         ]
     },
     {
@@ -514,7 +514,7 @@
         ]
     },
     {
-        "answer": "No, they are the exact same condition! **PMOS** (Polyendocrine Metabolic Ovarian Syndrome) is simply the new, updated medical name for **PCOS** (Polycystic Ovary Syndrome).\n\nMedical professionals are transitioning to the name PMOS because the old name (PCOS) implies the main problem is 'cysts' on the ovaries. In reality, it is a full-body hormonal and metabolic disorder that affects insulin, weight, and androgens. The new name PMOS much better reflects what is actually happening in the body.",
+        "answer": "No, they are the exact same condition! **PCOS** (Polycystic Ovary Syndrome) is simply the new, updated medical name for **PCOS** (Polycystic Ovary Syndrome).\n\nMedical professionals are transitioning to the name PCOS because the old name (PCOS) implies the main problem is 'cysts' on the ovaries. In reality, it is a full-body hormonal and metabolic disorder that affects insulin, weight, and androgens. The new name PCOS much better reflects what is actually happening in the body.",
         "keywords": [
             "is pcos and pmos different",
             "pmos vs pcos",
@@ -525,7 +525,7 @@
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "Is PCOS and PMOS different?"
+            "Is PCOS and PCOS different?"
         ]
     },
     {
@@ -1176,20 +1176,20 @@
         ]
     },
     {
-        "answer": "PMOS is a common hormonal disorder affecting the ovaries. It is one of the leading causes of irregular periods in women of reproductive age.\nMain features (at least 2 of 3 needed for diagnosis):\n1. Irregular or absent periods\n2. High androgen levels (male hormones) \u2014 causing acne, excess facial/body hair, thinning scalp hair\n3. Polycystic ovaries visible on ultrasound (multiple small fluid-filled sacs)\nPCOS is also associated with insulin resistance and increased risk of type 2 diabetes. It affects 1 in 10 women globally. In India, prevalence is estimated at 9\u201336%. Treatment includes lifestyle changes, diet, exercise, and hormonal medicines.",
+        "answer": "PCOS is a common hormonal disorder affecting the ovaries. It is one of the leading causes of irregular periods in women of reproductive age.\nMain features (at least 2 of 3 needed for diagnosis):\n1. Irregular or absent periods\n2. High androgen levels (male hormones) \u2014 causing acne, excess facial/body hair, thinning scalp hair\n3. Polycystic ovaries visible on ultrasound (multiple small fluid-filled sacs)\nPCOS is also associated with insulin resistance and increased risk of type 2 diabetes. It affects 1 in 10 women globally. In India, prevalence is estimated at 9\u201336%. Treatment includes lifestyle changes, diet, exercise, and hormonal medicines.",
         "keywords": [
             "facial hair",
             "ultrasound",
             "diabetes",
             "hormonal disorder",
-            "PMOS",
+            "PCOS",
             "polycystic ovary syndrome",
             "acne",
             "insulin resistance",
             "irregular periods"
         ],
         "questions": [
-            "What is PMOS (Polyendocrine Metabolic Ovarian Syndrome)?"
+            "What is PCOS (Polycystic Ovary Syndrome)?"
         ]
     },
     {
@@ -1252,7 +1252,7 @@
         ]
     },
     {
-        "answer": "Amenorrhea means the absence of menstrual periods.\nPrimary amenorrhea: no period by age 15 in someone who has started puberty development.\nSecondary amenorrhea: periods stop for 3 or more consecutive months in someone who previously had periods.\nCommon causes: pregnancy (most common), excessive exercise, very low body weight, stress, PMOS, thyroid disorders, and premature ovarian insufficiency. Any case of missed periods for 3+ months (when not pregnant) should be evaluated by a doctor.",
+        "answer": "Amenorrhea means the absence of menstrual periods.\nPrimary amenorrhea: no period by age 15 in someone who has started puberty development.\nSecondary amenorrhea: periods stop for 3 or more consecutive months in someone who previously had periods.\nCommon causes: pregnancy (most common), excessive exercise, very low body weight, stress, PCOS, thyroid disorders, and premature ovarian insufficiency. Any case of missed periods for 3+ months (when not pregnant) should be evaluated by a doctor.",
         "keywords": [
             "bleeding",
             "thyroid",
@@ -1283,7 +1283,7 @@
             "menses",
             "period stopped",
             "menstruation",
-            "PMOS",
+            "PCOS",
             "periods",
             "period"
         ],
@@ -1851,7 +1851,7 @@
         ]
     },
     {
-        "answer": "The menstrual cycle is directly connected to fertility. The cycle exists to prepare the body for potential pregnancy each month. Ovulation (egg release) is the fertile window of the cycle \u2014 about 5 days before to 1 day after ovulation. Regular menstrual cycles generally indicate that ovulation is occurring and the reproductive system is healthy. Irregular, absent, or very painful periods can sometimes be signs of conditions that affect fertility (like PMOS or endometriosis).",
+        "answer": "The menstrual cycle is directly connected to fertility. The cycle exists to prepare the body for potential pregnancy each month. Ovulation (egg release) is the fertile window of the cycle \u2014 about 5 days before to 1 day after ovulation. Regular menstrual cycles generally indicate that ovulation is occurring and the reproductive system is healthy. Irregular, absent, or very painful periods can sometimes be signs of conditions that affect fertility (like PCOS or endometriosis).",
         "keywords": [
             "having sex for pregnancy",
             "when to have sex for a baby",
@@ -1868,7 +1868,7 @@
             "menstruation and fertility",
             "menses",
             "pregnancy",
-            "PMOS fertility",
+            "PCOS fertility",
             "sex to get pregnant",
             "fertile window"
         ],
@@ -2353,7 +2353,7 @@
         ]
     },
     {
-        "answer": "PMOS is diagnosed using the Rotterdam Criteria (2003), which requires at least 2 of the following 3 features:\n1. OLIGO/ANOVULATION: Irregular or absent periods (cycles >35 days or <8 cycles/year), indicating irregular or absent ovulation.\n2. CLINICAL OR BIOCHEMICAL HYPERANDROGENISM: Signs of excess male hormones \u2014 acne, excess facial/body hair (hirsutism), scalp hair thinning. OR elevated blood androgen levels (testosterone, DHEAS).\n3. POLYCYSTIC OVARIES ON ULTRASOUND: 12 or more follicles (small fluid-filled sacs) measuring 2\u20139 mm in one or both ovaries, OR increased ovarian volume (>10 mL).\nIMPORTANT: All three do NOT need to be present. Other causes of irregular periods (thyroid disease, elevated prolactin, congenital adrenal hyperplasia) must first be ruled out by blood tests.",
+        "answer": "PCOS is diagnosed using the Rotterdam Criteria (2003), which requires at least 2 of the following 3 features:\n1. OLIGO/ANOVULATION: Irregular or absent periods (cycles >35 days or <8 cycles/year), indicating irregular or absent ovulation.\n2. CLINICAL OR BIOCHEMICAL HYPERANDROGENISM: Signs of excess male hormones \u2014 acne, excess facial/body hair (hirsutism), scalp hair thinning. OR elevated blood androgen levels (testosterone, DHEAS).\n3. POLYCYSTIC OVARIES ON ULTRASOUND: 12 or more follicles (small fluid-filled sacs) measuring 2\u20139 mm in one or both ovaries, OR increased ovarian volume (>10 mL).\nIMPORTANT: All three do NOT need to be present. Other causes of irregular periods (thyroid disease, elevated prolactin, congenital adrenal hyperplasia) must first be ruled out by blood tests.",
         "keywords": [
             "ultrasound",
             "prolactin",
@@ -2362,20 +2362,20 @@
             "thyroid",
             "hyperandrogenism",
             "Rotterdam criteria",
-            "PMOS diagnosis",
+            "PCOS diagnosis",
             "oligo-ovulation",
             "polycystic ovaries",
             "testosterone"
         ],
         "questions": [
-            "How is PMOS diagnosed? What are the Rotterdam Criteria?"
+            "How is PCOS diagnosed? What are the Rotterdam Criteria?"
         ]
     },
     {
-        "answer": "Insulin resistance is present in 65\u201380% of women with PMOS. Here is how they are connected:\n1. In insulin resistance, cells do not respond properly to insulin, so the pancreas produces MORE insulin (hyperinsulinemia).\n2. Excess insulin signals the ovaries to produce MORE androgens (male hormones like testosterone).\n3. High androgens disrupt follicle development, preventing ovulation \u2014 causing irregular periods and the cystic ovarian appearance.\n4. High insulin also reduces SHBG (Sex Hormone Binding Globulin) \u2014 a protein that normally binds and deactivates testosterone. Lower SHBG means more FREE testosterone circulating, worsening symptoms.\n5. This creates a vicious cycle: more insulin \u2192 more androgens \u2192 more ovulatory dysfunction.\nLong-term risks: type 2 diabetes (up to 10x higher risk), metabolic syndrome, cardiovascular disease, and non-alcoholic fatty liver disease (NAFLD). In Indian women with PMOS, insulin resistance tends to be more severe than in Western populations due to genetic predisposition.",
+        "answer": "Insulin resistance is present in 65\u201380% of women with PCOS. Here is how they are connected:\n1. In insulin resistance, cells do not respond properly to insulin, so the pancreas produces MORE insulin (hyperinsulinemia).\n2. Excess insulin signals the ovaries to produce MORE androgens (male hormones like testosterone).\n3. High androgens disrupt follicle development, preventing ovulation \u2014 causing irregular periods and the cystic ovarian appearance.\n4. High insulin also reduces SHBG (Sex Hormone Binding Globulin) \u2014 a protein that normally binds and deactivates testosterone. Lower SHBG means more FREE testosterone circulating, worsening symptoms.\n5. This creates a vicious cycle: more insulin \u2192 more androgens \u2192 more ovulatory dysfunction.\nLong-term risks: type 2 diabetes (up to 10x higher risk), metabolic syndrome, cardiovascular disease, and non-alcoholic fatty liver disease (NAFLD). In Indian women with PCOS, insulin resistance tends to be more severe than in Western populations due to genetic predisposition.",
         "keywords": [
             "ovulation",
-            "PMOS insulin resistance",
+            "PCOS insulin resistance",
             "androgens",
             "hyperinsulinemia",
             "metabolic syndrome",
@@ -2386,7 +2386,7 @@
             "NAFLD"
         ],
         "questions": [
-            "What is the relationship between PMOS and insulin resistance?"
+            "What is the relationship between PCOS and insulin resistance?"
         ]
     },
     {
@@ -2654,13 +2654,13 @@
         ]
     },
     {
-        "answer": "Both type 1 and type 2 diabetes can significantly affect the menstrual cycle:\nTYPE 1 DIABETES:\n- Girls with type 1 diabetes often experience menarche (first period) up to 1 year later than non-diabetic peers.\n- More likely to have irregular cycles, amenorrhea, or longer cycles.\n- Hormonal fluctuations during the menstrual cycle affect insulin sensitivity:\n  * Luteal phase (after ovulation): progesterone causes insulin resistance \u2192 blood sugar tends to RISE.\n  * Menstrual phase: prostaglandins also cause insulin resistance.\n  * Follicular phase: estrogen improves insulin sensitivity \u2192 blood sugar may DROP.\n- Poorly controlled diabetes accelerates ovarian aging, potentially causing early menopause.\nTYPE 2 DIABETES / INSULIN RESISTANCE:\n- Major driver of PMOS (as explained in Q10).\n- PMOS is itself a risk factor for type 2 diabetes \u2014 creating a bidirectional relationship.\nPRACTICAL NOTE: Women with diabetes need to adjust insulin doses throughout their cycle, as insulin requirements change with hormonal fluctuations. Tracking the cycle is clinically important for diabetes management.",
+        "answer": "Both type 1 and type 2 diabetes can significantly affect the menstrual cycle:\nTYPE 1 DIABETES:\n- Girls with type 1 diabetes often experience menarche (first period) up to 1 year later than non-diabetic peers.\n- More likely to have irregular cycles, amenorrhea, or longer cycles.\n- Hormonal fluctuations during the menstrual cycle affect insulin sensitivity:\n  * Luteal phase (after ovulation): progesterone causes insulin resistance \u2192 blood sugar tends to RISE.\n  * Menstrual phase: prostaglandins also cause insulin resistance.\n  * Follicular phase: estrogen improves insulin sensitivity \u2192 blood sugar may DROP.\n- Poorly controlled diabetes accelerates ovarian aging, potentially causing early menopause.\nTYPE 2 DIABETES / INSULIN RESISTANCE:\n- Major driver of PCOS (as explained in Q10).\n- PCOS is itself a risk factor for type 2 diabetes \u2014 creating a bidirectional relationship.\nPRACTICAL NOTE: Women with diabetes need to adjust insulin doses throughout their cycle, as insulin requirements change with hormonal fluctuations. Tracking the cycle is clinically important for diabetes management.",
         "keywords": [
             "menarche delayed diabetes",
             "discharge",
             "bleeding",
             "time of the month",
-            "PMOS diabetes",
+            "PCOS diabetes",
             "aunt flo",
             "monthly visitor",
             "red",
@@ -2814,7 +2814,7 @@
         ]
     },
     {
-        "answer": "The economic argument for investing in menstrual hygiene is increasingly documented:\nSCHOOL ABSENTEEISM COSTS:\n- Studies estimate that Indian girls miss an average of 5 school days per menstrual cycle due to poor MHM (Plan India; UNESCO).\n- Over a school career (age 12\u201317 = 5 years), this represents ~300 lost school days for girls without proper MHM \u2014 effectively losing nearly 1.5 full school years.\n- School dropout due to menstruation-related reasons perpetuates the cycle of poverty and gender inequality.\nWORKFORCE PRODUCTIVITY:\n- A 2019 BMC Women's Health study found that dysmenorrhea costs the UK economy an estimated \u00a3573 million per year in lost productivity.\n- In India, similar studies estimate significant economic loss, though comprehensive national data is lacking.\n- Women with PMOS and endometriosis face disproportionate absenteeism and reduced career progression.\nHEALTHCARE COSTS:\n- RTIs caused by poor menstrual hygiene generate significant healthcare costs \u2014 treatment of BV, PID, and their complications (infertility treatment).\n- Every $1 invested in WASH and MHM programs in schools returns $13\u201317 in economic benefits (through improved education, reduced healthcare costs, increased female workforce participation) \u2014 UNICEF cost-benefit analysis.",
+        "answer": "The economic argument for investing in menstrual hygiene is increasingly documented:\nSCHOOL ABSENTEEISM COSTS:\n- Studies estimate that Indian girls miss an average of 5 school days per menstrual cycle due to poor MHM (Plan India; UNESCO).\n- Over a school career (age 12\u201317 = 5 years), this represents ~300 lost school days for girls without proper MHM \u2014 effectively losing nearly 1.5 full school years.\n- School dropout due to menstruation-related reasons perpetuates the cycle of poverty and gender inequality.\nWORKFORCE PRODUCTIVITY:\n- A 2019 BMC Women's Health study found that dysmenorrhea costs the UK economy an estimated \u00a3573 million per year in lost productivity.\n- In India, similar studies estimate significant economic loss, though comprehensive national data is lacking.\n- Women with PCOS and endometriosis face disproportionate absenteeism and reduced career progression.\nHEALTHCARE COSTS:\n- RTIs caused by poor menstrual hygiene generate significant healthcare costs \u2014 treatment of BV, PID, and their complications (infertility treatment).\n- Every $1 invested in WASH and MHM programs in schools returns $13\u201317 in economic benefits (through improved education, reduced healthcare costs, increased female workforce participation) \u2014 UNICEF cost-benefit analysis.",
         "keywords": [
             "UNICEF cost benefit",
             "lost school days",
@@ -3015,7 +3015,7 @@
         ]
     },
     {
-        "answer": "Based on WHO, UNESCO, and UNFPA guidelines for comprehensive mood and energy education (CSE), a menstrual health curriculum should include:\nFOR GIRLS (BEFORE MENARCHE, AGE 9\u201311):\n1. What menstruation is, why it happens, and that it is normal and healthy.\n2. What to expect: timing, duration, amount, and how it may feel.\n3. How to use, change, and dispose of menstrual products.\n4. Basic anatomy (uterus, ovaries, vaginal opening) using correct terminology.\n5. Who to talk to and how to ask for help.\n6. Physical activity and menstruation (it is safe and encouraged).\nFOR ALL GENDERS (AGE 11\u201314):\n1. The complete menstrual cycle and hormonal overview.\n2. Common menstrual disorders: dysmenorrhea, PMOS, heavy bleeding \u2014 and when to seek help.\n3. Menstrual hygiene: products, disposal, hygiene practices.\n4. Dismantling myths and taboos \u2014 with evidence-based rebuttals.\n5. How boys and men can be allies: respectful behavior, not making jokes, assisting access to products.\nFOR OLDER STUDENTS (AGE 15+):\n1. Reproductive health: fertility, contraception, infections.\n2. Menstrual disorders in depth: endometriosis, PMOS, PMDD.\n3. Systemic barriers to menstrual health: policy, economics, gender equity.\n4. Environmental impact of menstrual products and sustainable alternatives.",
+        "answer": "Based on WHO, UNESCO, and UNFPA guidelines for comprehensive mood and energy education (CSE), a menstrual health curriculum should include:\nFOR GIRLS (BEFORE MENARCHE, AGE 9\u201311):\n1. What menstruation is, why it happens, and that it is normal and healthy.\n2. What to expect: timing, duration, amount, and how it may feel.\n3. How to use, change, and dispose of menstrual products.\n4. Basic anatomy (uterus, ovaries, vaginal opening) using correct terminology.\n5. Who to talk to and how to ask for help.\n6. Physical activity and menstruation (it is safe and encouraged).\nFOR ALL GENDERS (AGE 11\u201314):\n1. The complete menstrual cycle and hormonal overview.\n2. Common menstrual disorders: dysmenorrhea, PCOS, heavy bleeding \u2014 and when to seek help.\n3. Menstrual hygiene: products, disposal, hygiene practices.\n4. Dismantling myths and taboos \u2014 with evidence-based rebuttals.\n5. How boys and men can be allies: respectful behavior, not making jokes, assisting access to products.\nFOR OLDER STUDENTS (AGE 15+):\n1. Reproductive health: fertility, contraception, infections.\n2. Menstrual disorders in depth: endometriosis, PCOS, PMDD.\n3. Systemic barriers to menstrual health: policy, economics, gender equity.\n4. Environmental impact of menstrual products and sustainable alternatives.",
         "keywords": [
             "age appropriate",
             "CSE",
@@ -3151,7 +3151,7 @@
         ]
     },
     {
-        "answer": "PMOS (Polyendocrine Metabolic Ovarian Disease) and PMOS (Polyendocrine Metabolic Ovarian Syndrome) are terms often used interchangeably. They refer to a hormonal condition where the ovaries produce excess male hormones (androgens), which disrupts normal egg development and menstruation.\n\n\ud83d\udccb WHAT IS HAPPENING IN YOUR BODY:\nYour ovaries contain follicles (small sacs with eggs). Normally, one egg matures and is released each month. In PMOS, the eggs do not fully mature \u2014 they remain as small cysts in the ovaries. This causes hormonal imbalance, especially excess insulin and excess androgens (male hormones like testosterone).\n\n\u26a0\ufe0f SYMPTOMS \u2014 you may have some or all of these:\n\u2022 Irregular periods \u2014 coming every 35\u201390 days, or fewer than 8 per year\n\u2022 No period (amenorrhea) for months at a time\n\u2022 Heavy or unpredictable bleeding\n\u2022 Acne \u2014 especially on jaw, chin, chest, and back; hard to control\n\u2022 Excess facial or body hair (upper lip, chin, chest) \u2014 called hirsutism\n\u2022 Thinning or shedding hair from scalp\n\u2022 Weight gain \u2014 especially around the belly\n\u2022 Difficulty losing weight despite diet and exercise\n\u2022 Darkening of skin in neck creases, armpits, or groin (acanthosis nigricans \u2014 sign of insulin resistance)\n\u2022 Mood swings, anxiety, depression\n\n\ud83d\udd2c CAUSES:\n\u2022 Insulin resistance \u2014 most important factor in Indian women. The body makes excess insulin which signals ovaries to make more androgens.\n\u2022 Genetics \u2014 runs in families (if your mother or sister has PMOS, your risk is higher)\n\u2022 Lifestyle factors \u2014 poor diet, sedentary lifestyle, stress worsen insulin resistance\n\n\ud83e\ude7a HOW IS IT DIAGNOSED:\nA doctor will check at least 2 of 3 criteria (Rotterdam Criteria):\n1. Irregular or absent periods\n2. Signs of excess androgens (acne, facial hair, or blood test showing high testosterone)\n3. Polycystic ovaries on ultrasound\n\nBlood tests: FSH, LH, testosterone, DHEAS, fasting insulin, blood sugar, thyroid (TSH)\n\n\u2705 MANAGEMENT \u2014 PMOS cannot be cured but CAN be controlled:\n\nLIFESTYLE (most effective \u2014 addresses root cause):\n\u2022 Weight loss of even 5% restores ovulation in many women\n\u2022 Low-glycemic diet: whole grains (brown rice, oats, whole wheat), dal, vegetables; avoid maida, sugar, white rice in excess\n\u2022 Exercise: 30 minutes, 5 days a week \u2014 walk, yoga, cycling\n\u2022 Sleep: 7\u20139 hours; poor sleep worsens insulin resistance\n\nMEDICATION (prescribed by doctor):\n\u2022 Metformin \u2014 improves insulin sensitivity, restores ovulation\n\u2022 Combined pill (OCP) \u2014 regulates cycles, reduces acne and excess hair\n\u2022 Spironolactone \u2014 for excess hair and acne\n\u2022 Clomiphene or Letrozole \u2014 if you want to conceive\n\nDOES PMOS MEAN INFERTILITY? NO. Most women with PMOS can and do get pregnant \u2014 with or without treatment. Early diagnosis and management improve fertility outcomes significantly.\n\n\u26a0\ufe0f This is general information only. PMOS must be properly diagnosed by a doctor through blood tests and ultrasound. Please consult your nearest gynecologist or endocrinologist for an accurate diagnosis and personalized treatment plan.",
+        "answer": "PCOS (Polycystic Ovary Syndrome) and PCOS (Polycystic Ovary Syndrome) are terms often used interchangeably. They refer to a hormonal condition where the ovaries produce excess male hormones (androgens), which disrupts normal egg development and menstruation.\n\n\ud83d\udccb WHAT IS HAPPENING IN YOUR BODY:\nYour ovaries contain follicles (small sacs with eggs). Normally, one egg matures and is released each month. In PCOS, the eggs do not fully mature \u2014 they remain as small cysts in the ovaries. This causes hormonal imbalance, especially excess insulin and excess androgens (male hormones like testosterone).\n\n\u26a0\ufe0f SYMPTOMS \u2014 you may have some or all of these:\n\u2022 Irregular periods \u2014 coming every 35\u201390 days, or fewer than 8 per year\n\u2022 No period (amenorrhea) for months at a time\n\u2022 Heavy or unpredictable bleeding\n\u2022 Acne \u2014 especially on jaw, chin, chest, and back; hard to control\n\u2022 Excess facial or body hair (upper lip, chin, chest) \u2014 called hirsutism\n\u2022 Thinning or shedding hair from scalp\n\u2022 Weight gain \u2014 especially around the belly\n\u2022 Difficulty losing weight despite diet and exercise\n\u2022 Darkening of skin in neck creases, armpits, or groin (acanthosis nigricans \u2014 sign of insulin resistance)\n\u2022 Mood swings, anxiety, depression\n\n\ud83d\udd2c CAUSES:\n\u2022 Insulin resistance \u2014 most important factor in Indian women. The body makes excess insulin which signals ovaries to make more androgens.\n\u2022 Genetics \u2014 runs in families (if your mother or sister has PCOS, your risk is higher)\n\u2022 Lifestyle factors \u2014 poor diet, sedentary lifestyle, stress worsen insulin resistance\n\n\ud83e\ude7a HOW IS IT DIAGNOSED:\nA doctor will check at least 2 of 3 criteria (Rotterdam Criteria):\n1. Irregular or absent periods\n2. Signs of excess androgens (acne, facial hair, or blood test showing high testosterone)\n3. Polycystic ovaries on ultrasound\n\nBlood tests: FSH, LH, testosterone, DHEAS, fasting insulin, blood sugar, thyroid (TSH)\n\n\u2705 MANAGEMENT \u2014 PCOS cannot be cured but CAN be controlled:\n\nLIFESTYLE (most effective \u2014 addresses root cause):\n\u2022 Weight loss of even 5% restores ovulation in many women\n\u2022 Low-glycemic diet: whole grains (brown rice, oats, whole wheat), dal, vegetables; avoid maida, sugar, white rice in excess\n\u2022 Exercise: 30 minutes, 5 days a week \u2014 walk, yoga, cycling\n\u2022 Sleep: 7\u20139 hours; poor sleep worsens insulin resistance\n\nMEDICATION (prescribed by doctor):\n\u2022 Metformin \u2014 improves insulin sensitivity, restores ovulation\n\u2022 Combined pill (OCP) \u2014 regulates cycles, reduces acne and excess hair\n\u2022 Spironolactone \u2014 for excess hair and acne\n\u2022 Clomiphene or Letrozole \u2014 if you want to conceive\n\nDOES PCOS MEAN INFERTILITY? NO. Most women with PCOS can and do get pregnant \u2014 with or without treatment. Early diagnosis and management improve fertility outcomes significantly.\n\n\u26a0\ufe0f This is general information only. PCOS must be properly diagnosed by a doctor through blood tests and ultrasound. Please consult your nearest gynecologist or endocrinologist for an accurate diagnosis and personalized treatment plan.",
         "keywords": [
             "eating",
             "bleeding",
@@ -3169,14 +3169,14 @@
             "menses",
             "eat",
             "menstruation",
-            "PMOS",
+            "PCOS",
             "periods",
             "polycystic"
         ],
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "What is PMOS?"
+            "What is PCOS?"
         ]
     },
     {
@@ -3217,7 +3217,7 @@
         ]
     },
     {
-        "answer": "Some heaviness on the first 1\u20132 days is normal. But there is a clear line between heavy-normal and medically heavy.\n\n\ud83d\udcca SIGNS YOUR PERIOD IS MEDICALLY HEAVY (menorrhagia):\n\u2022 Soaking through a full pad or tampon every 1\u20132 hours for 2+ hours in a row\n\u2022 Your period lasts more than 7 days\n\u2022 Passing blood clots larger than a 50-rupee coin\n\u2022 Needing to double-up pads (two pads at once) regularly\n\u2022 Waking up at night to change pads\n\u2022 Feeling very tired, dizzy, pale, or short of breath (signs of anemia from blood loss)\n\n\ud83d\udd0d COMMON CAUSES OF HEAVY PERIODS:\n\u2022 Uterine fibroids \u2014 non-cancerous growths in the uterine wall (very common)\n\u2022 Uterine polyps \u2014 small growths inside the uterine cavity\n\u2022 Hormonal imbalance \u2014 too much estrogen relative to progesterone\n\u2022 Thyroid problems (hypothyroidism) \u2014 very common in Indian women\n\u2022 PMOS \u2014 can cause heavy, irregular bleeding\n\u2022 Anovulatory cycles \u2014 no ovulation that month; uterine lining builds up more than usual\n\u2022 Bleeding disorders like Von Willebrand disease (especially if heavy since the first period)\n\u2022 In rare cases: uterine cancer (more common in older women)\n\n\ud83e\ude7a WHAT THE DOCTOR WILL DO:\nBlood tests: CBC (hemoglobin), thyroid (TSH), hormones (FSH, LH, estrogen, progesterone), coagulation tests\nUltrasound: to check for fibroids, polyps, thickness of uterine lining\n\n\ud83d\udc8a TREATMENTS AVAILABLE:\n\u2022 Tranexamic acid (Pause tablet) \u2014 reduces blood loss by 40\u201350%, non-hormonal, taken only on heavy days\n\u2022 Combined oral contraceptive pill \u2014 lightens and regulates periods\n\u2022 Progestin (norethisterone) \u2014 prescribed for short-term control\n\u2022 Hormonal IUD (Mirena) \u2014 dramatically reduces or eliminates heavy bleeding\n\u2022 Surgery: fibroid removal or uterine ablation for severe cases\n\n\ud83d\udea8 URGENT: If you feel very dizzy, faint, or extremely weak during your period \u2014 seek medical care the same day. This can indicate significant anemia.\n\n\u26a0\ufe0f Heavy menstrual bleeding has many treatable causes. Do not just manage it with more pads \u2014 see a gynecologist for diagnosis and treatment. A blood test for hemoglobin (anemia) is especially important.",
+        "answer": "Some heaviness on the first 1\u20132 days is normal. But there is a clear line between heavy-normal and medically heavy.\n\n\ud83d\udcca SIGNS YOUR PERIOD IS MEDICALLY HEAVY (menorrhagia):\n\u2022 Soaking through a full pad or tampon every 1\u20132 hours for 2+ hours in a row\n\u2022 Your period lasts more than 7 days\n\u2022 Passing blood clots larger than a 50-rupee coin\n\u2022 Needing to double-up pads (two pads at once) regularly\n\u2022 Waking up at night to change pads\n\u2022 Feeling very tired, dizzy, pale, or short of breath (signs of anemia from blood loss)\n\n\ud83d\udd0d COMMON CAUSES OF HEAVY PERIODS:\n\u2022 Uterine fibroids \u2014 non-cancerous growths in the uterine wall (very common)\n\u2022 Uterine polyps \u2014 small growths inside the uterine cavity\n\u2022 Hormonal imbalance \u2014 too much estrogen relative to progesterone\n\u2022 Thyroid problems (hypothyroidism) \u2014 very common in Indian women\n\u2022 PCOS \u2014 can cause heavy, irregular bleeding\n\u2022 Anovulatory cycles \u2014 no ovulation that month; uterine lining builds up more than usual\n\u2022 Bleeding disorders like Von Willebrand disease (especially if heavy since the first period)\n\u2022 In rare cases: uterine cancer (more common in older women)\n\n\ud83e\ude7a WHAT THE DOCTOR WILL DO:\nBlood tests: CBC (hemoglobin), thyroid (TSH), hormones (FSH, LH, estrogen, progesterone), coagulation tests\nUltrasound: to check for fibroids, polyps, thickness of uterine lining\n\n\ud83d\udc8a TREATMENTS AVAILABLE:\n\u2022 Tranexamic acid (Pause tablet) \u2014 reduces blood loss by 40\u201350%, non-hormonal, taken only on heavy days\n\u2022 Combined oral contraceptive pill \u2014 lightens and regulates periods\n\u2022 Progestin (norethisterone) \u2014 prescribed for short-term control\n\u2022 Hormonal IUD (Mirena) \u2014 dramatically reduces or eliminates heavy bleeding\n\u2022 Surgery: fibroid removal or uterine ablation for severe cases\n\n\ud83d\udea8 URGENT: If you feel very dizzy, faint, or extremely weak during your period \u2014 seek medical care the same day. This can indicate significant anemia.\n\n\u26a0\ufe0f Heavy menstrual bleeding has many treatable causes. Do not just manage it with more pads \u2014 see a gynecologist for diagnosis and treatment. A blood test for hemoglobin (anemia) is especially important.",
         "keywords": [
             "blood",
             "heavy period",
@@ -3248,7 +3248,7 @@
         ]
     },
     {
-        "answer": "A period is considered late if it has not arrived within 7 days of when you expected it. It is considered irregular if your cycles vary by more than 9 days each month consistently. Here are the most common causes:\n\n\ud83d\udccb COMMON CAUSES (most to least common in young Indian women):\n\n1. STRESS \u2014 most common reason for a single late period\nExams, family problems, emotional upheaval \u2192 cortisol rises \u2192 disrupts the brain signals that trigger ovulation \u2192 late or missed period. Usually resolves within 1\u20132 months when stress reduces.\n\n2. PMOS (Polyendocrine Metabolic Ovarian Syndrome)\nMost common medical cause of irregular periods. The ovaries do not release eggs regularly. Cycles can be 35\u201390+ days apart. Usually accompanied by acne, weight gain, or excess facial hair.\n\n3. THYROID PROBLEMS\nBoth hypothyroidism (underactive) and hyperthyroidism (overactive) disrupt the hormonal cycle. Very common in Indian women and easily missed. A simple TSH blood test diagnoses this.\n\n4. SIGNIFICANT WEIGHT CHANGE\nLosing or gaining weight rapidly (especially crash dieting) disrupts estrogen production. Body fat below ~17\u201322% causes the brain to suppress the reproductive hormonal system.\n\n5. EXCESSIVE EXERCISE\nVery high training volumes combined with low calorie intake (common in athletes, dancers) can stop periods entirely. Called exercise-associated amenorrhea.\n\n6. NORMAL VARIATION IN TEENAGERS\nIn the first 1\u20133 years after the first period, irregular cycles are completely normal while the hormonal system is still maturing.\n\n7. PREGNANCY\nIf you have been married or intimate, always take a home pregnancy test first. Home urine tests are accurate and available at any pharmacy.\n\n8. PREMATURE OVARIAN INSUFFICIENCY\nIf periods stop before age 40 \u2014 requires medical evaluation.\n\n9. OTHER CAUSES: Prolactin-secreting tumor (prolactinoma), congenital adrenal hyperplasia, certain medications.\n\n\ud83e\ude7a WHEN TO SEE A DOCTOR:\n\u2022 Missing 3 or more periods in a row (and not pregnant)\n\u2022 Periods that have always been irregular beyond 2 years after first period\n\u2022 Irregular periods plus acne, weight gain, or excess hair (PMOS screening)\n\u2022 Any irregular period in a teenager that started before age 10 or after age 16\n\u2022 Irregular periods plus tiredness, weight gain, feeling cold (thyroid screening)\n\nFIRST STEP AT HOME: Take a home pregnancy test if married or intimate. Then book a doctor for blood tests: TSH, FSH, LH, prolactin, testosterone, fasting glucose, insulin.\n\n\u26a0\ufe0f Irregular periods often have simple, treatable causes. Do not ignore them for more than 3 months. Please consult a gynecologist or general physician for blood tests.",
+        "answer": "A period is considered late if it has not arrived within 7 days of when you expected it. It is considered irregular if your cycles vary by more than 9 days each month consistently. Here are the most common causes:\n\n\ud83d\udccb COMMON CAUSES (most to least common in young Indian women):\n\n1. STRESS \u2014 most common reason for a single late period\nExams, family problems, emotional upheaval \u2192 cortisol rises \u2192 disrupts the brain signals that trigger ovulation \u2192 late or missed period. Usually resolves within 1\u20132 months when stress reduces.\n\n2. PCOS (Polycystic Ovary Syndrome)\nMost common medical cause of irregular periods. The ovaries do not release eggs regularly. Cycles can be 35\u201390+ days apart. Usually accompanied by acne, weight gain, or excess facial hair.\n\n3. THYROID PROBLEMS\nBoth hypothyroidism (underactive) and hyperthyroidism (overactive) disrupt the hormonal cycle. Very common in Indian women and easily missed. A simple TSH blood test diagnoses this.\n\n4. SIGNIFICANT WEIGHT CHANGE\nLosing or gaining weight rapidly (especially crash dieting) disrupts estrogen production. Body fat below ~17\u201322% causes the brain to suppress the reproductive hormonal system.\n\n5. EXCESSIVE EXERCISE\nVery high training volumes combined with low calorie intake (common in athletes, dancers) can stop periods entirely. Called exercise-associated amenorrhea.\n\n6. NORMAL VARIATION IN TEENAGERS\nIn the first 1\u20133 years after the first period, irregular cycles are completely normal while the hormonal system is still maturing.\n\n7. PREGNANCY\nIf you have been married or intimate, always take a home pregnancy test first. Home urine tests are accurate and available at any pharmacy.\n\n8. PREMATURE OVARIAN INSUFFICIENCY\nIf periods stop before age 40 \u2014 requires medical evaluation.\n\n9. OTHER CAUSES: Prolactin-secreting tumor (prolactinoma), congenital adrenal hyperplasia, certain medications.\n\n\ud83e\ude7a WHEN TO SEE A DOCTOR:\n\u2022 Missing 3 or more periods in a row (and not pregnant)\n\u2022 Periods that have always been irregular beyond 2 years after first period\n\u2022 Irregular periods plus acne, weight gain, or excess hair (PCOS screening)\n\u2022 Any irregular period in a teenager that started before age 10 or after age 16\n\u2022 Irregular periods plus tiredness, weight gain, feeling cold (thyroid screening)\n\nFIRST STEP AT HOME: Take a home pregnancy test if married or intimate. Then book a doctor for blood tests: TSH, FSH, LH, prolactin, testosterone, fasting glucose, insulin.\n\n\u26a0\ufe0f Irregular periods often have simple, treatable causes. Do not ignore them for more than 3 months. Please consult a gynecologist or general physician for blood tests.",
         "keywords": [
             "periods",
             "cycle",
@@ -3421,7 +3421,7 @@
         ]
     },
     {
-        "answer": "Missing a period (when you are not pregnant) is medically called amenorrhea. It is very common and has many causes \u2014 most are treatable.\n\n\ud83d\udccb MOST COMMON CAUSES IN YOUNG WOMEN (IN ORDER OF LIKELIHOOD):\n\n1. STRESS (most common)\nPhysical or emotional stress \u2014 exams, family problems, illness, loss \u2014 raises cortisol which directly suppresses the hormonal system that triggers ovulation. One or two missed periods from stress are common and usually self-correcting.\n\n2. RAPID WEIGHT CHANGE\n\u2022 Too low body weight / crash dieting: body fat below ~17% reduces estrogen production \u2192 periods stop (hypothalamic amenorrhea).\n\u2022 Significant weight gain (especially with PMOS): disrupts ovulation.\n\n3. PMOS (Polyendocrine Metabolic Ovarian Syndrome)\nMost common medical cause. The ovaries don't ovulate regularly. Cycles can be months apart. Often accompanied by acne, excess hair, weight gain.\n\n4. THYROID DISORDER\nHypothyroidism (underactive thyroid) \u2014 very common in Indian women \u2014 can cause missed periods along with tiredness, weight gain, hair loss, and feeling cold.\nA simple TSH blood test diagnoses this immediately.\n\n5. EXCESSIVE EXERCISE\nVery high training intensity + low calorie intake shuts down ovulation (female athlete triad / exercise-associated amenorrhea). Common in dancers, runners, gymnasts.\n\n6. ELEVATED PROLACTIN (Hyperprolactinemia)\nProlactin is the hormone that suppresses ovulation during breastfeeding. Abnormally high prolactin (from a small benign pituitary tumor called a prolactinoma) can suppress periods. Signs: milky discharge from nipples without breastfeeding.\n\n7. PREMATURE OVARIAN INSUFFICIENCY (POI)\nOvaries stop functioning before age 40. Requires medical investigation. Associated with hot flashes, vaginal dryness, and elevated FSH.\n\n8. MEDICATIONS\nCertain antidepressants, antipsychotics, blood pressure medications, and hormonal treatments can suppress periods.\n\n\ud83e\ude7a WHAT BLOOD TESTS TO ASK FOR:\n\u2022 TSH (thyroid)\n\u2022 FSH and LH (ovarian function)\n\u2022 Prolactin\n\u2022 Estradiol (estrogen)\n\u2022 Testosterone + DHEAS (for PMOS)\n\u2022 Fasting blood glucose + insulin (insulin resistance)\n\u2022 Complete blood count (anemia)\n\n\u23f0 WHEN TO ACT:\n\u2022 1 missed period + stress/weight change: monitor and reduce the cause\n\u2022 2 missed periods: take a pregnancy test and book a doctor\n\u2022 3+ missed periods: definitely see a gynecologist \u2014 do not wait longer\n\n\u26a0\ufe0f Three or more missed periods (when not pregnant) should always be evaluated by a gynecologist. Missing periods long-term without treatment causes bone loss (osteoporosis) from low estrogen. Please do not ignore this.",
+        "answer": "Missing a period (when you are not pregnant) is medically called amenorrhea. It is very common and has many causes \u2014 most are treatable.\n\n\ud83d\udccb MOST COMMON CAUSES IN YOUNG WOMEN (IN ORDER OF LIKELIHOOD):\n\n1. STRESS (most common)\nPhysical or emotional stress \u2014 exams, family problems, illness, loss \u2014 raises cortisol which directly suppresses the hormonal system that triggers ovulation. One or two missed periods from stress are common and usually self-correcting.\n\n2. RAPID WEIGHT CHANGE\n\u2022 Too low body weight / crash dieting: body fat below ~17% reduces estrogen production \u2192 periods stop (hypothalamic amenorrhea).\n\u2022 Significant weight gain (especially with PCOS): disrupts ovulation.\n\n3. PCOS (Polycystic Ovary Syndrome)\nMost common medical cause. The ovaries don't ovulate regularly. Cycles can be months apart. Often accompanied by acne, excess hair, weight gain.\n\n4. THYROID DISORDER\nHypothyroidism (underactive thyroid) \u2014 very common in Indian women \u2014 can cause missed periods along with tiredness, weight gain, hair loss, and feeling cold.\nA simple TSH blood test diagnoses this immediately.\n\n5. EXCESSIVE EXERCISE\nVery high training intensity + low calorie intake shuts down ovulation (female athlete triad / exercise-associated amenorrhea). Common in dancers, runners, gymnasts.\n\n6. ELEVATED PROLACTIN (Hyperprolactinemia)\nProlactin is the hormone that suppresses ovulation during breastfeeding. Abnormally high prolactin (from a small benign pituitary tumor called a prolactinoma) can suppress periods. Signs: milky discharge from nipples without breastfeeding.\n\n7. PREMATURE OVARIAN INSUFFICIENCY (POI)\nOvaries stop functioning before age 40. Requires medical investigation. Associated with hot flashes, vaginal dryness, and elevated FSH.\n\n8. MEDICATIONS\nCertain antidepressants, antipsychotics, blood pressure medications, and hormonal treatments can suppress periods.\n\n\ud83e\ude7a WHAT BLOOD TESTS TO ASK FOR:\n\u2022 TSH (thyroid)\n\u2022 FSH and LH (ovarian function)\n\u2022 Prolactin\n\u2022 Estradiol (estrogen)\n\u2022 Testosterone + DHEAS (for PCOS)\n\u2022 Fasting blood glucose + insulin (insulin resistance)\n\u2022 Complete blood count (anemia)\n\n\u23f0 WHEN TO ACT:\n\u2022 1 missed period + stress/weight change: monitor and reduce the cause\n\u2022 2 missed periods: take a pregnancy test and book a doctor\n\u2022 3+ missed periods: definitely see a gynecologist \u2014 do not wait longer\n\n\u26a0\ufe0f Three or more missed periods (when not pregnant) should always be evaluated by a gynecologist. Missing periods long-term without treatment causes bone loss (osteoporosis) from low estrogen. Please do not ignore this.",
         "keywords": [
             "period won't come",
             "periods",
@@ -3519,32 +3519,32 @@
         ]
     },
     {
-        "answer": "The right diet is the single most effective treatment for PMOS \u2014 more than any medication alone. Because insulin resistance drives most PMOS symptoms, the goal is a LOW GLYCEMIC, anti-inflammatory diet that stabilizes blood sugar.\n\n\u2705 FOODS TO EAT (PMOS-FRIENDLY):\n\nCOMPLEX CARBOHYDRATES (replace simple carbs with these):\n\u2022 Brown rice instead of white rice\n\u2022 Whole wheat roti instead of maida roti\n\u2022 Oats, barley (daliya), ragi \u2014 all low glycemic\n\u2022 Sweet potato instead of regular potato\n\u2022 Whole moong, masoor, rajma, chana \u2014 high fiber, slow glucose release\n\nHIGH-FIBER VEGETABLES:\n\u2022 Broccoli, cabbage, cauliflower, lauki (bottle gourd), tinda\n\u2022 Leafy greens: palak, methi, moringa \u2014 also iron-rich\n\u2022 Karela (bitter gourd) \u2014 specifically beneficial for insulin resistance\n\u2022 Fiber slows glucose absorption AND helps excrete excess estrogen through the gut\n\nLEAN PROTEIN (stabilizes blood sugar, reduces androgen effects):\n\u2022 Eggs \u2014 complete protein, supports hormonal balance\n\u2022 Fish (especially fatty fish \u2014 omega-3)\n\u2022 Paneer and tofu (in moderation)\n\u2022 Dal (lentils) \u2014 protein + fiber combination\n\nANTI-INFLAMMATORY FOODS:\n\u2022 Haldi (turmeric) \u2014 curcumin reduces PMOS-related inflammation\n\u2022 Ginger \u2014 anti-inflammatory, also improves insulin sensitivity\n\u2022 Flaxseeds (alsi) \u2014 omega-3 + lignans that help reduce androgen levels. Specific research shows flaxseed reduces testosterone in PMOS women.\n\u2022 Cinnamon (dalchini) \u2014 improves insulin sensitivity; add to oats, tea, or milk\n\nHEALTHY FATS:\n\u2022 Walnuts, almonds, chia seeds, flaxseeds\n\u2022 Coconut oil and ghee in small amounts\n\u2022 Avocado (if accessible)\n\nLOW-SUGAR FRUITS:\n\u2022 Berries (jamun is excellent \u2014 very low glycemic + antioxidants)\n\u2022 Pear, apple (with skin), guava\n\u2022 Avoid: mango, banana, chikoo, grapes in excess (high sugar)\n\n\ud83d\udd34 FOODS TO AVOID WITH PMOS:\n\u2022 Maida (all-purpose flour) \u2014 highest glycemic; white bread, biscuits, puri, paratha with excess maida\n\u2022 White rice in large amounts\n\u2022 Sugar and sugary drinks, packaged juices, mithai, sweets\n\u2022 Full-fat dairy in excess (high-glycemic dairy raises IGF-1 which worsens androgens)\n\u2022 Processed and packaged snacks\n\u2022 Alcohol\n\n\ud83d\udcaa BEYOND DIET:\n\u2022 Exercise is equally important: 150 min/week moderate intensity (brisk walk + yoga or weights). Exercise improves insulin sensitivity independently of weight loss.\n\u2022 Losing even 5\u201310% of body weight (if overweight) can restore ovulation in many PMOS women.\n\u2022 Sleep 7\u20139 hours: poor sleep directly worsens insulin resistance.\n\n\ud83d\udcc5 REALISTIC DAILY PMOS MEAL PLAN:\nMorning: Methi-oats porridge or egg with whole wheat toast + ginger-cinnamon tea\nLunch: Brown rice + rajma or chana sabzi + palak + salad with lemon\nSnack: Handful of walnuts + jamun or guava\nDinner: Multigrain roti + dal + vegetable sabzi (karela or lauki)\nBefore bed: Small glass of cinnamon-turmeric milk\n\n\u26a0\ufe0f Diet is powerful but PMOS needs a complete management plan. Please work with a gynecologist and a registered dietitian for personalized guidance. If you have insulin resistance, fasting glucose and insulin tests should be done.",
+        "answer": "The right diet is the single most effective treatment for PCOS \u2014 more than any medication alone. Because insulin resistance drives most PCOS symptoms, the goal is a LOW GLYCEMIC, anti-inflammatory diet that stabilizes blood sugar.\n\n\u2705 FOODS TO EAT (PCOS-FRIENDLY):\n\nCOMPLEX CARBOHYDRATES (replace simple carbs with these):\n\u2022 Brown rice instead of white rice\n\u2022 Whole wheat roti instead of maida roti\n\u2022 Oats, barley (daliya), ragi \u2014 all low glycemic\n\u2022 Sweet potato instead of regular potato\n\u2022 Whole moong, masoor, rajma, chana \u2014 high fiber, slow glucose release\n\nHIGH-FIBER VEGETABLES:\n\u2022 Broccoli, cabbage, cauliflower, lauki (bottle gourd), tinda\n\u2022 Leafy greens: palak, methi, moringa \u2014 also iron-rich\n\u2022 Karela (bitter gourd) \u2014 specifically beneficial for insulin resistance\n\u2022 Fiber slows glucose absorption AND helps excrete excess estrogen through the gut\n\nLEAN PROTEIN (stabilizes blood sugar, reduces androgen effects):\n\u2022 Eggs \u2014 complete protein, supports hormonal balance\n\u2022 Fish (especially fatty fish \u2014 omega-3)\n\u2022 Paneer and tofu (in moderation)\n\u2022 Dal (lentils) \u2014 protein + fiber combination\n\nANTI-INFLAMMATORY FOODS:\n\u2022 Haldi (turmeric) \u2014 curcumin reduces PCOS-related inflammation\n\u2022 Ginger \u2014 anti-inflammatory, also improves insulin sensitivity\n\u2022 Flaxseeds (alsi) \u2014 omega-3 + lignans that help reduce androgen levels. Specific research shows flaxseed reduces testosterone in PCOS women.\n\u2022 Cinnamon (dalchini) \u2014 improves insulin sensitivity; add to oats, tea, or milk\n\nHEALTHY FATS:\n\u2022 Walnuts, almonds, chia seeds, flaxseeds\n\u2022 Coconut oil and ghee in small amounts\n\u2022 Avocado (if accessible)\n\nLOW-SUGAR FRUITS:\n\u2022 Berries (jamun is excellent \u2014 very low glycemic + antioxidants)\n\u2022 Pear, apple (with skin), guava\n\u2022 Avoid: mango, banana, chikoo, grapes in excess (high sugar)\n\n\ud83d\udd34 FOODS TO AVOID WITH PCOS:\n\u2022 Maida (all-purpose flour) \u2014 highest glycemic; white bread, biscuits, puri, paratha with excess maida\n\u2022 White rice in large amounts\n\u2022 Sugar and sugary drinks, packaged juices, mithai, sweets\n\u2022 Full-fat dairy in excess (high-glycemic dairy raises IGF-1 which worsens androgens)\n\u2022 Processed and packaged snacks\n\u2022 Alcohol\n\n\ud83d\udcaa BEYOND DIET:\n\u2022 Exercise is equally important: 150 min/week moderate intensity (brisk walk + yoga or weights). Exercise improves insulin sensitivity independently of weight loss.\n\u2022 Losing even 5\u201310% of body weight (if overweight) can restore ovulation in many PCOS women.\n\u2022 Sleep 7\u20139 hours: poor sleep directly worsens insulin resistance.\n\n\ud83d\udcc5 REALISTIC DAILY PCOS MEAL PLAN:\nMorning: Methi-oats porridge or egg with whole wheat toast + ginger-cinnamon tea\nLunch: Brown rice + rajma or chana sabzi + palak + salad with lemon\nSnack: Handful of walnuts + jamun or guava\nDinner: Multigrain roti + dal + vegetable sabzi (karela or lauki)\nBefore bed: Small glass of cinnamon-turmeric milk\n\n\u26a0\ufe0f Diet is powerful but PCOS needs a complete management plan. Please work with a gynecologist and a registered dietitian for personalized guidance. If you have insulin resistance, fasting glucose and insulin tests should be done.",
         "keywords": [
             "eating",
-            "PMOS food",
+            "PCOS food",
             "food",
             "dish",
             "consume",
             "nutrition",
             "diet polycystic",
-            "PMOS diet",
-            "food for PMOS",
+            "PCOS diet",
+            "food for PCOS",
             "taking",
             "diet",
-            "what to eat PMOS",
+            "what to eat PCOS",
             "eat",
             "snack",
             "meal",
             "drink",
-            "PMOS weight",
+            "PCOS weight",
             "cooking",
             "having"
         ],
         "category": "Nutrition",
         "is_direct": true,
         "questions": [
-            "What should I eat if I have PMOS?"
+            "What should I eat if I have PCOS?"
         ]
     },
     {
@@ -3911,7 +3911,7 @@
         ]
     },
     {
-        "answer": "Seeing some blood clots in your menstrual blood is common and often normal \u2014 but the size matters.\n\n\u2705 NORMAL CLOTS:\n\u2022 Small clots (smaller than a 50-rupee coin / 2.5 cm) are normal\n\u2022 Most common on the heaviest days (usually day 1\u20132)\n\u2022 Clots form when blood pools in the uterus before being expelled\n\u2022 Red or dark red/maroon color is normal\n\n\u26a0\ufe0f SEE A DOCTOR WHEN:\n\u2022 Clots are larger than a 50-rupee coin\n\u2022 Passing large clots every cycle\n\u2022 Clots with very heavy flow \u2014 soaking a pad every 1\u20132 hours\n\u2022 Feeling dizzy, faint, or extremely tired (signs of anemia)\n\u2022 Clots accompanied by severe pain\n\n\ud83d\udd0d COMMON CAUSES OF LARGE CLOTS:\n\u2022 Uterine fibroids\n\u2022 Uterine polyps\n\u2022 Hormonal imbalance (excess estrogen)\n\u2022 Thyroid disorder (hypothyroidism)\n\u2022 PMOS\n\u2022 Adenomyosis\n\n\ud83d\udca1 Small clots on heavy days = normal. Large clots (coin-sized or bigger) + heavy flow = see a gynecologist.",
+        "answer": "Seeing some blood clots in your menstrual blood is common and often normal \u2014 but the size matters.\n\n\u2705 NORMAL CLOTS:\n\u2022 Small clots (smaller than a 50-rupee coin / 2.5 cm) are normal\n\u2022 Most common on the heaviest days (usually day 1\u20132)\n\u2022 Clots form when blood pools in the uterus before being expelled\n\u2022 Red or dark red/maroon color is normal\n\n\u26a0\ufe0f SEE A DOCTOR WHEN:\n\u2022 Clots are larger than a 50-rupee coin\n\u2022 Passing large clots every cycle\n\u2022 Clots with very heavy flow \u2014 soaking a pad every 1\u20132 hours\n\u2022 Feeling dizzy, faint, or extremely tired (signs of anemia)\n\u2022 Clots accompanied by severe pain\n\n\ud83d\udd0d COMMON CAUSES OF LARGE CLOTS:\n\u2022 Uterine fibroids\n\u2022 Uterine polyps\n\u2022 Hormonal imbalance (excess estrogen)\n\u2022 Thyroid disorder (hypothyroidism)\n\u2022 PCOS\n\u2022 Adenomyosis\n\n\ud83d\udca1 Small clots on heavy days = normal. Large clots (coin-sized or bigger) + heavy flow = see a gynecologist.",
         "keywords": [
             "discharge",
             "bleeding",
@@ -4070,7 +4070,7 @@
         ]
     },
     {
-        "answer": "Period-related acne affects up to 65% of menstruating people and has a clear hormonal cause.\n\n\ud83d\udd2c WHY IT HAPPENS:\nIn the week before your period, estrogen falls while progesterone and androgens remain relatively higher. This causes:\n1. Sebaceous glands (oil glands) to produce more sebum\n2. More oil = pores clog with dead skin cells\n3. Clogged pores become blackheads, whiteheads, or inflamed pimples\n4. Acne typically appears along the jawline, chin, and lower cheeks (androgen-sensitive areas)\n\nIn PMOS, androgen levels are chronically elevated, causing persistent, severe acne \u2014 especially on the jawline and back.\n\n\u2705 WHAT HELPS:\n\u2022 Keep face clean \u2014 wash 2\u00d7 daily with a gentle, non-comedogenic cleanser\n\u2022 Do NOT touch or pick pimples\n\u2022 Salicylic acid cleanser or spot treatment \u2014 helps unclog pores\n\u2022 Benzoyl peroxide spot treatment \u2014 kills acne bacteria\n\u2022 Non-comedogenic moisturizer\n\u2022 Stay hydrated; reduce dairy and high-glycemic foods\n\nFOR SEVERE ACNE: See a dermatologist \u2014 the combined oral contraceptive pill is very effective for hormonal acne.\n\n\ud83d\udca1 Period acne is hormonal and predictable. A consistent skincare routine helps prevent it.",
+        "answer": "Period-related acne affects up to 65% of menstruating people and has a clear hormonal cause.\n\n\ud83d\udd2c WHY IT HAPPENS:\nIn the week before your period, estrogen falls while progesterone and androgens remain relatively higher. This causes:\n1. Sebaceous glands (oil glands) to produce more sebum\n2. More oil = pores clog with dead skin cells\n3. Clogged pores become blackheads, whiteheads, or inflamed pimples\n4. Acne typically appears along the jawline, chin, and lower cheeks (androgen-sensitive areas)\n\nIn PCOS, androgen levels are chronically elevated, causing persistent, severe acne \u2014 especially on the jawline and back.\n\n\u2705 WHAT HELPS:\n\u2022 Keep face clean \u2014 wash 2\u00d7 daily with a gentle, non-comedogenic cleanser\n\u2022 Do NOT touch or pick pimples\n\u2022 Salicylic acid cleanser or spot treatment \u2014 helps unclog pores\n\u2022 Benzoyl peroxide spot treatment \u2014 kills acne bacteria\n\u2022 Non-comedogenic moisturizer\n\u2022 Stay hydrated; reduce dairy and high-glycemic foods\n\nFOR SEVERE ACNE: See a dermatologist \u2014 the combined oral contraceptive pill is very effective for hormonal acne.\n\n\ud83d\udca1 Period acne is hormonal and predictable. A consistent skincare routine helps prevent it.",
         "keywords": [
             "bleeding",
             "face breakout menstruation",
@@ -4176,7 +4176,7 @@
         ]
     },
     {
-        "answer": "Missing a period can be normal in some circumstances, but certain situations need medical attention.\n\n\u2705 WHEN A MISSED PERIOD IS NORMAL:\n\u2022 In the first 1\u20133 years after menarche \u2014 hormonal system is still maturing\n\u2022 During intense physical or emotional stress\n\u2022 Immediately after stopping hormonal contraception \u2014 cycles take 1\u20133 months to regularize\n\u2022 During pregnancy (most common cause)\n\u2022 During breastfeeding\n\u2022 Approaching menopause (perimenopause)\n\n\u26a0\ufe0f WHEN TO SEE A DOCTOR:\n\u2022 3 or more consecutive missed periods (not pregnant)\n\u2022 Periods have been regular for years and suddenly stop\n\u2022 You are 15 years old and have not had your first period yet\n\u2022 Missing periods plus: acne, excess facial hair, weight gain \u2192 PMOS screening\n\u2022 Missing periods plus: extreme fatigue, feeling cold, hair loss \u2192 thyroid screening\n\u2022 Missing periods plus: significant weight loss or excessive exercise\n\n\ud83d\udd0d FIRST STEPS:\n1. Take a home pregnancy test \u2014 accurate from the day of the missed period\n2. See a doctor for blood tests: TSH (thyroid), FSH, LH, prolactin, testosterone\n\n\ud83d\udca1 One missed period after a stressful month = usually fine. Three or more missed periods = see a doctor for blood tests.",
+        "answer": "Missing a period can be normal in some circumstances, but certain situations need medical attention.\n\n\u2705 WHEN A MISSED PERIOD IS NORMAL:\n\u2022 In the first 1\u20133 years after menarche \u2014 hormonal system is still maturing\n\u2022 During intense physical or emotional stress\n\u2022 Immediately after stopping hormonal contraception \u2014 cycles take 1\u20133 months to regularize\n\u2022 During pregnancy (most common cause)\n\u2022 During breastfeeding\n\u2022 Approaching menopause (perimenopause)\n\n\u26a0\ufe0f WHEN TO SEE A DOCTOR:\n\u2022 3 or more consecutive missed periods (not pregnant)\n\u2022 Periods have been regular for years and suddenly stop\n\u2022 You are 15 years old and have not had your first period yet\n\u2022 Missing periods plus: acne, excess facial hair, weight gain \u2192 PCOS screening\n\u2022 Missing periods plus: extreme fatigue, feeling cold, hair loss \u2192 thyroid screening\n\u2022 Missing periods plus: significant weight loss or excessive exercise\n\n\ud83d\udd0d FIRST STEPS:\n1. Take a home pregnancy test \u2014 accurate from the day of the missed period\n2. See a doctor for blood tests: TSH (thyroid), FSH, LH, prolactin, testosterone\n\n\ud83d\udca1 One missed period after a stressful month = usually fine. Three or more missed periods = see a doctor for blood tests.",
         "keywords": [
             "should i worry missed period",
             "periods",
@@ -4386,7 +4386,7 @@
         ]
     },
     {
-        "answer": "A negative pregnancy test with a late period is common and has many non-pregnancy causes.\n\n\u2705 FIRST: CONFIRM THE PREGNANCY TEST IS ACCURATE:\n\u2022 Home urine tests are accurate from the day of the missed period, with first-morning urine\n\u2022 If you tested very early \u2014 retest 1 week after the missed period with first-morning urine\n\n\ud83d\udd0d COMMON NON-PREGNANCY CAUSES OF LATE PERIOD:\n\n1. STRESS \u2014 most common cause. Exams, stress \u2192 cortisol disrupts the hormonal axis \u2192 ovulation delays \u2192 period delays\n\n2. PMOS \u2014 irregular, infrequent periods; often with acne, weight gain, excess facial hair\n\n3. THYROID PROBLEM \u2014 both hypo and hyperthyroidism disrupt cycles; very common in Indian women\n\n4. SIGNIFICANT WEIGHT CHANGE \u2014 crash dieting, sudden weight loss or gain disrupts estrogen\n\n5. EXCESSIVE EXERCISE \u2014 particularly high-intensity training with low caloric intake\n\n6. ILLNESS OR MEDICATION \u2014 antipsychotics, antidepressants, anti-epileptics can affect the cycle\n\n7. HYPERPROLACTINEMIA \u2014 elevated prolactin (sometimes from a small pituitary tumour) suppresses ovulation\n\n\ud83d\udccb NEXT STEPS:\n\u2022 Wait up to 2 weeks if there is a clear reason (stress, illness)\n\u2022 If still absent after 3 weeks: See a doctor for blood tests \u2014 TSH, FSH, LH, prolactin, testosterone\n\n\ud83d\udca1 A late period with a negative pregnancy test usually has an identifiable, treatable cause. See a doctor after 3 consecutive missed periods.",
+        "answer": "A negative pregnancy test with a late period is common and has many non-pregnancy causes.\n\n\u2705 FIRST: CONFIRM THE PREGNANCY TEST IS ACCURATE:\n\u2022 Home urine tests are accurate from the day of the missed period, with first-morning urine\n\u2022 If you tested very early \u2014 retest 1 week after the missed period with first-morning urine\n\n\ud83d\udd0d COMMON NON-PREGNANCY CAUSES OF LATE PERIOD:\n\n1. STRESS \u2014 most common cause. Exams, stress \u2192 cortisol disrupts the hormonal axis \u2192 ovulation delays \u2192 period delays\n\n2. PCOS \u2014 irregular, infrequent periods; often with acne, weight gain, excess facial hair\n\n3. THYROID PROBLEM \u2014 both hypo and hyperthyroidism disrupt cycles; very common in Indian women\n\n4. SIGNIFICANT WEIGHT CHANGE \u2014 crash dieting, sudden weight loss or gain disrupts estrogen\n\n5. EXCESSIVE EXERCISE \u2014 particularly high-intensity training with low caloric intake\n\n6. ILLNESS OR MEDICATION \u2014 antipsychotics, antidepressants, anti-epileptics can affect the cycle\n\n7. HYPERPROLACTINEMIA \u2014 elevated prolactin (sometimes from a small pituitary tumour) suppresses ovulation\n\n\ud83d\udccb NEXT STEPS:\n\u2022 Wait up to 2 weeks if there is a clear reason (stress, illness)\n\u2022 If still absent after 3 weeks: See a doctor for blood tests \u2014 TSH, FSH, LH, prolactin, testosterone\n\n\ud83d\udca1 A late period with a negative pregnancy test usually has an identifiable, treatable cause. See a doctor after 3 consecutive missed periods.",
         "keywords": [
             "periods",
             "cycle",
@@ -4524,7 +4524,7 @@
         ]
     },
     {
-        "answer": "Yes \u2014 you can bleed without ovulating. These are called anovulatory cycles.\n\n\ud83d\udd2c WHAT HAPPENS:\nNormally, ovulation triggers a progesterone surge. Without ovulation, estrogen still builds up the uterine lining \u2014 but when estrogen drops, the lining sheds irregularly. This produces bleeding that looks like a period but is not a true ovulatory cycle.\n\n\ud83d\udc65 WHO EXPERIENCES THIS:\n\u2022 Teenagers in the first 1\u20133 years after menarche (very common \u2014 the hormonal system is still maturing)\n\u2022 Women approaching menopause (perimenopause)\n\u2022 Women with PMOS\n\u2022 Anyone under significant stress, illness, or sudden weight change\n\n\u26a0\ufe0f HOW IT DIFFERS:\n\u2022 Bleeding may be lighter, heavier, or more irregular than a true period\n\u2022 No mid-cycle ovulation signs (no stretchy discharge, no one-sided pain)\n\u2022 Cycles may be longer or shorter\n\n\ud83d\udca1 Occasional anovulatory cycles are normal. Frequent anovulation (especially with PMOS or irregular cycles) should be evaluated by a doctor \u2014 it affects fertility and long-term hormonal health.",
+        "answer": "Yes \u2014 you can bleed without ovulating. These are called anovulatory cycles.\n\n\ud83d\udd2c WHAT HAPPENS:\nNormally, ovulation triggers a progesterone surge. Without ovulation, estrogen still builds up the uterine lining \u2014 but when estrogen drops, the lining sheds irregularly. This produces bleeding that looks like a period but is not a true ovulatory cycle.\n\n\ud83d\udc65 WHO EXPERIENCES THIS:\n\u2022 Teenagers in the first 1\u20133 years after menarche (very common \u2014 the hormonal system is still maturing)\n\u2022 Women approaching menopause (perimenopause)\n\u2022 Women with PCOS\n\u2022 Anyone under significant stress, illness, or sudden weight change\n\n\u26a0\ufe0f HOW IT DIFFERS:\n\u2022 Bleeding may be lighter, heavier, or more irregular than a true period\n\u2022 No mid-cycle ovulation signs (no stretchy discharge, no one-sided pain)\n\u2022 Cycles may be longer or shorter\n\n\ud83d\udca1 Occasional anovulatory cycles are normal. Frequent anovulation (especially with PCOS or irregular cycles) should be evaluated by a doctor \u2014 it affects fertility and long-term hormonal health.",
         "keywords": [
             "blood",
             "discharge",
@@ -4536,7 +4536,7 @@
             "period without ovulation teenager",
             "monthly visitor",
             "red",
-            "PMOS anovulatory",
+            "PCOS anovulatory",
             "spotting",
             "can you have period without ovulating",
             "cycle",
@@ -4558,7 +4558,7 @@
         ]
     },
     {
-        "answer": "Yes. Ovarian cysts are fluid-filled sacs on or in the ovaries. Most are harmless functional cysts that form as part of the normal cycle and resolve within 1\u20133 months. But they can affect menstruation:\n\n\ud83d\udccb HOW CYSTS AFFECT YOUR PERIOD:\n\u2022 Irregular cycles \u2014 cysts can disrupt hormonal signaling\n\u2022 Heavier OR lighter periods than usual\n\u2022 Pelvic pain before or during periods\n\u2022 Sudden, severe pain if a cyst RUPTURES \u2014 this is a medical emergency\n\n\ud83d\udd0d TYPES:\n\u2022 Functional cysts (follicular or corpus luteum cysts): form naturally each cycle, usually resolve on their own \u2014 most common\n\u2022 Polycystic ovaries (PMOS): multiple small cysts causing hormonal disruption\n\u2022 Endometriomas (chocolate cysts): blood-filled cysts from endometriosis \u2014 require treatment\n\u2022 Dermoid cysts / cystadenomas: need surgical evaluation\n\n\ud83e\ude7a DIAGNOSIS: Ultrasound\n\n\u26a0\ufe0f SEE A DOCTOR URGENTLY IF:\n\u2022 Sudden, severe, one-sided pelvic pain (possible rupture or torsion)\n\u2022 Pain with fever and vomiting\n\n\ud83d\udca1 Most functional cysts need NO treatment \u2014 the body resolves them. But ovarian cysts causing irregular periods, or that are large/complex on ultrasound, need medical follow-up.",
+        "answer": "Yes. Ovarian cysts are fluid-filled sacs on or in the ovaries. Most are harmless functional cysts that form as part of the normal cycle and resolve within 1\u20133 months. But they can affect menstruation:\n\n\ud83d\udccb HOW CYSTS AFFECT YOUR PERIOD:\n\u2022 Irregular cycles \u2014 cysts can disrupt hormonal signaling\n\u2022 Heavier OR lighter periods than usual\n\u2022 Pelvic pain before or during periods\n\u2022 Sudden, severe pain if a cyst RUPTURES \u2014 this is a medical emergency\n\n\ud83d\udd0d TYPES:\n\u2022 Functional cysts (follicular or corpus luteum cysts): form naturally each cycle, usually resolve on their own \u2014 most common\n\u2022 Polycystic ovaries (PCOS): multiple small cysts causing hormonal disruption\n\u2022 Endometriomas (chocolate cysts): blood-filled cysts from endometriosis \u2014 require treatment\n\u2022 Dermoid cysts / cystadenomas: need surgical evaluation\n\n\ud83e\ude7a DIAGNOSIS: Ultrasound\n\n\u26a0\ufe0f SEE A DOCTOR URGENTLY IF:\n\u2022 Sudden, severe, one-sided pelvic pain (possible rupture or torsion)\n\u2022 Pain with fever and vomiting\n\n\ud83d\udca1 Most functional cysts need NO treatment \u2014 the body resolves them. But ovarian cysts causing irregular periods, or that are large/complex on ultrasound, need medical follow-up.",
         "keywords": [
             "bleeding",
             "time of the month",
@@ -4661,7 +4661,7 @@
         ]
     },
     {
-        "answer": "Yes \u2014 absolutely. Using the pill for period management (not contraception) is a medically valid, routinely prescribed treatment.\n\n\u2705 WHAT DOCTORS PRESCRIBE THE PILL FOR (non-contraceptive reasons):\n\u2022 Severe period pain (dysmenorrhea) \u2014 the pill suppresses ovulation, dramatically reducing prostaglandins\n\u2022 Very heavy periods (menorrhagia) \u2014 lightens and shortens flow\n\u2022 PMOS management \u2014 regulates cycles, reduces acne and excess hair\n\u2022 Endometriosis \u2014 suppresses endometrial tissue growth, reduces pain\n\u2022 Severe PMS/PMDD \u2014 stabilizes the hormonal fluctuation that causes symptoms\n\n\ud83d\udccb HOW IT HELPS PERIOD PAIN:\nCombined oral contraceptive pills prevent ovulation \u2192 no prostaglandin surge \u2192 dramatically reduced cramps. Many girls experience 60\u201380% reduction in period pain on the pill.\n\n\u26a0\ufe0f IMPORTANT CONTEXT (India-specific):\nThere is significant social stigma around teenage girls taking contraceptive pills. Taking the pill for MEDICAL REASONS is a treatment decision \u2014 not a moral one. Gynecologists prescribe this routinely and confidentially.\n\n\ud83d\udca1 DOES NOT AFFECT FERTILITY LONG-TERM: Fertility returns to normal within 1\u20133 months of stopping the pill.\n\n\u26a0\ufe0f Requires a prescription. See a gynecologist for assessment \u2014 some conditions (migraines, clotting disorders) require alternative options.",
+        "answer": "Yes \u2014 absolutely. Using the pill for period management (not contraception) is a medically valid, routinely prescribed treatment.\n\n\u2705 WHAT DOCTORS PRESCRIBE THE PILL FOR (non-contraceptive reasons):\n\u2022 Severe period pain (dysmenorrhea) \u2014 the pill suppresses ovulation, dramatically reducing prostaglandins\n\u2022 Very heavy periods (menorrhagia) \u2014 lightens and shortens flow\n\u2022 PCOS management \u2014 regulates cycles, reduces acne and excess hair\n\u2022 Endometriosis \u2014 suppresses endometrial tissue growth, reduces pain\n\u2022 Severe PMS/PMDD \u2014 stabilizes the hormonal fluctuation that causes symptoms\n\n\ud83d\udccb HOW IT HELPS PERIOD PAIN:\nCombined oral contraceptive pills prevent ovulation \u2192 no prostaglandin surge \u2192 dramatically reduced cramps. Many girls experience 60\u201380% reduction in period pain on the pill.\n\n\u26a0\ufe0f IMPORTANT CONTEXT (India-specific):\nThere is significant social stigma around teenage girls taking contraceptive pills. Taking the pill for MEDICAL REASONS is a treatment decision \u2014 not a moral one. Gynecologists prescribe this routinely and confidentially.\n\n\ud83d\udca1 DOES NOT AFFECT FERTILITY LONG-TERM: Fertility returns to normal within 1\u20133 months of stopping the pill.\n\n\u26a0\ufe0f Requires a prescription. See a gynecologist for assessment \u2014 some conditions (migraines, clotting disorders) require alternative options.",
         "keywords": [
             "bleeding",
             "contraceptive pill medical use",
@@ -4682,7 +4682,7 @@
             "stiffness",
             "menstruation",
             "discomfort",
-            "pill for PMOS",
+            "pill for PCOS",
             "OCP for dysmenorrhea",
             "periods",
             "hormonal pill period management",
@@ -4832,7 +4832,7 @@
         ]
     },
     {
-        "answer": "Yes \u2014 Vitamin D deficiency is strongly linked to worse period pain and PMS symptoms.\n\n\ud83d\udd2c THE SCIENCE:\n\u2022 Vitamin D has anti-inflammatory effects and reduces prostaglandin production \u2014 the chemicals that cause cramps\n\u2022 It also supports serotonin synthesis \u2014 the mood-stabilizing brain chemical affected by PMS\n\u2022 Clinical studies show Vitamin D supplementation (1000\u20132000 IU/day) significantly reduces dysmenorrhea (period pain) severity in deficient women\n\u2022 Vitamin D deficiency is linked to more severe PMS and PMOS\n\n\ud83d\udcca INDIA-SPECIFIC:\n\u2022 Vitamin D deficiency affects 60\u201380% of Indians despite abundant sunshine \u2014 due to skin pigmentation, indoor lifestyle, dark clothing, and diet\n\u2022 This means most Indian women and girls are likely deficient\n\n\u2705 HOW TO GET MORE VITAMIN D:\n\nFOOD SOURCES:\n\u2022 Fatty fish: salmon, mackerel, sardines (rui, rohu, katla \u2014 Indian fish)\n\u2022 Egg yolk\n\u2022 Fortified milk and dairy\n\u2022 Mushrooms (exposed to sunlight)\n\nSUNLIGHT:\n\u2022 15\u201330 minutes of direct sun on arms and legs (not through glass) between 10am\u20133pm daily\n\u2022 This is the most effective natural source\n\nSUPPLEMENT:\n\u2022 1000\u20132000 IU/day Vitamin D3 is widely recommended in India\n\u2022 Test serum 25-OH Vitamin D level before high-dose supplementation\n\n\ud83d\udca1 If your period pain has not responded well to ibuprofen and lifestyle changes, getting a Vitamin D blood test is a worthwhile step.",
+        "answer": "Yes \u2014 Vitamin D deficiency is strongly linked to worse period pain and PMS symptoms.\n\n\ud83d\udd2c THE SCIENCE:\n\u2022 Vitamin D has anti-inflammatory effects and reduces prostaglandin production \u2014 the chemicals that cause cramps\n\u2022 It also supports serotonin synthesis \u2014 the mood-stabilizing brain chemical affected by PMS\n\u2022 Clinical studies show Vitamin D supplementation (1000\u20132000 IU/day) significantly reduces dysmenorrhea (period pain) severity in deficient women\n\u2022 Vitamin D deficiency is linked to more severe PMS and PCOS\n\n\ud83d\udcca INDIA-SPECIFIC:\n\u2022 Vitamin D deficiency affects 60\u201380% of Indians despite abundant sunshine \u2014 due to skin pigmentation, indoor lifestyle, dark clothing, and diet\n\u2022 This means most Indian women and girls are likely deficient\n\n\u2705 HOW TO GET MORE VITAMIN D:\n\nFOOD SOURCES:\n\u2022 Fatty fish: salmon, mackerel, sardines (rui, rohu, katla \u2014 Indian fish)\n\u2022 Egg yolk\n\u2022 Fortified milk and dairy\n\u2022 Mushrooms (exposed to sunlight)\n\nSUNLIGHT:\n\u2022 15\u201330 minutes of direct sun on arms and legs (not through glass) between 10am\u20133pm daily\n\u2022 This is the most effective natural source\n\nSUPPLEMENT:\n\u2022 1000\u20132000 IU/day Vitamin D3 is widely recommended in India\n\u2022 Test serum 25-OH Vitamin D level before high-dose supplementation\n\n\ud83d\udca1 If your period pain has not responded well to ibuprofen and lifestyle changes, getting a Vitamin D blood test is a worthwhile step.",
         "keywords": [
             "period",
             "bleeding",
@@ -4840,7 +4840,7 @@
             "aunt flo",
             "monthly visitor",
             "ache",
-            "vitamin D PMOS",
+            "vitamin D PCOS",
             "vitamin D deficiency India",
             "agony",
             "cycle",
@@ -4868,7 +4868,7 @@
         ]
     },
     {
-        "answer": "Yes \u2014 jaggery (gur) is one of the best traditional Indian foods to eat during menstruation, and the science backs it up.\n\n\ud83d\udd2c WHY JAGGERY HELPS:\n\n\ud83e\ude78 IRON (11 mg/100g):\nReplaces iron lost through menstrual bleeding. Helps prevent and treat iron-deficiency anemia \u2014 a major concern for Indian women (57% of adolescent girls in India are anemic per NFHS-5).\n\n\ud83d\udcaa MAGNESIUM:\nMagnesium directly relaxes smooth muscle (including uterine muscle), reducing cramp severity. It also reduces bloating and PMS mood symptoms.\n\n\u26a1 POTASSIUM:\nReduces water retention and muscle cramps.\n\n\ud83c\udf6c NATURAL SUGAR:\nProvides quick energy without the blood glucose crash that comes from refined white sugar. Sugar crashes worsen mood swings and fatigue during periods.\n\n\u2705 EASY WAYS TO EAT JAGGERY DURING PERIODS:\n\u2022 Small piece of raw jaggery (1 tsp) with warm water in the morning\n\u2022 Til-gur ladoo (sesame + jaggery balls) \u2014 iron AND magnesium in one snack\n\u2022 Gur-chikki (peanut or sesame jaggery brittle)\n\u2022 Replace sugar in chai or milk with small amounts of jaggery\n\u2022 Add to ragi porridge or khichdi\n\n\u26a0\ufe0f HOW MUCH: 1\u20132 tablespoons per day is a healthy amount. Excess jaggery is still sugar \u2014 moderation is key, especially for those with PMOS or diabetes.\n\n\ud83d\udca1 Jaggery is a traditional, affordable, nutritionally superior alternative to refined sugar \u2014 especially beneficial during menstruation.",
+        "answer": "Yes \u2014 jaggery (gur) is one of the best traditional Indian foods to eat during menstruation, and the science backs it up.\n\n\ud83d\udd2c WHY JAGGERY HELPS:\n\n\ud83e\ude78 IRON (11 mg/100g):\nReplaces iron lost through menstrual bleeding. Helps prevent and treat iron-deficiency anemia \u2014 a major concern for Indian women (57% of adolescent girls in India are anemic per NFHS-5).\n\n\ud83d\udcaa MAGNESIUM:\nMagnesium directly relaxes smooth muscle (including uterine muscle), reducing cramp severity. It also reduces bloating and PMS mood symptoms.\n\n\u26a1 POTASSIUM:\nReduces water retention and muscle cramps.\n\n\ud83c\udf6c NATURAL SUGAR:\nProvides quick energy without the blood glucose crash that comes from refined white sugar. Sugar crashes worsen mood swings and fatigue during periods.\n\n\u2705 EASY WAYS TO EAT JAGGERY DURING PERIODS:\n\u2022 Small piece of raw jaggery (1 tsp) with warm water in the morning\n\u2022 Til-gur ladoo (sesame + jaggery balls) \u2014 iron AND magnesium in one snack\n\u2022 Gur-chikki (peanut or sesame jaggery brittle)\n\u2022 Replace sugar in chai or milk with small amounts of jaggery\n\u2022 Add to ragi porridge or khichdi\n\n\u26a0\ufe0f HOW MUCH: 1\u20132 tablespoons per day is a healthy amount. Excess jaggery is still sugar \u2014 moderation is key, especially for those with PCOS or diabetes.\n\n\ud83d\udca1 Jaggery is a traditional, affordable, nutritionally superior alternative to refined sugar \u2014 especially beneficial during menstruation.",
         "keywords": [
             "periods",
             "cycle",
@@ -4896,7 +4896,7 @@
         ]
     },
     {
-        "answer": "Yes \u2014 flaxseeds are one of the best plant-based foods for reducing period pain, supported by scientific evidence.\n\n\ud83d\udd2c WHY FLAXSEEDS WORK:\nFlaxseeds are the richest plant source of ALA (alpha-linolenic acid) \u2014 an omega-3 fatty acid. Omega-3s work by:\n\u2022 Reducing the production of PGF2\u03b1 (inflammatory prostaglandins) \u2014 the main chemicals that cause uterine cramping\n\u2022 Promoting production of anti-inflammatory prostaglandins instead\n\u2022 Studies show daily omega-3 intake significantly reduces dysmenorrhea severity\n\nFlaxseeds also contain lignans \u2014 plant compounds that help reduce excess androgen levels. Clinical studies specifically show flaxseed reduces testosterone in PMOS women.\n\n\ud83d\udccb HOW TO USE:\n\u2022 1\u20132 tablespoons of GROUND flaxseed daily (whole seeds pass through undigested)\n\u2022 Add to: curd/yogurt, smoothie, oats, roti dough, salad\n\u2022 Soak 1 tablespoon overnight, drink the water and eat the seeds in the morning\n\u2022 Roast and grind with til (sesame) for a dry chutney\n\n\u23f0 WHEN TO START:\nBegin eating flaxseeds 5\u20137 days BEFORE your expected period, and continue through the first 2\u20133 days. This allows the omega-3s to reduce prostaglandin levels before cramping begins.\n\n\ud83d\udca1 Combine with other omega-3 sources: walnuts, fish (if non-vegetarian), chia seeds.\n\n\u26a0\ufe0f Note: Flaxseed is high in fiber \u2014 start with 1 teaspoon and increase gradually to avoid digestive discomfort.",
+        "answer": "Yes \u2014 flaxseeds are one of the best plant-based foods for reducing period pain, supported by scientific evidence.\n\n\ud83d\udd2c WHY FLAXSEEDS WORK:\nFlaxseeds are the richest plant source of ALA (alpha-linolenic acid) \u2014 an omega-3 fatty acid. Omega-3s work by:\n\u2022 Reducing the production of PGF2\u03b1 (inflammatory prostaglandins) \u2014 the main chemicals that cause uterine cramping\n\u2022 Promoting production of anti-inflammatory prostaglandins instead\n\u2022 Studies show daily omega-3 intake significantly reduces dysmenorrhea severity\n\nFlaxseeds also contain lignans \u2014 plant compounds that help reduce excess androgen levels. Clinical studies specifically show flaxseed reduces testosterone in PCOS women.\n\n\ud83d\udccb HOW TO USE:\n\u2022 1\u20132 tablespoons of GROUND flaxseed daily (whole seeds pass through undigested)\n\u2022 Add to: curd/yogurt, smoothie, oats, roti dough, salad\n\u2022 Soak 1 tablespoon overnight, drink the water and eat the seeds in the morning\n\u2022 Roast and grind with til (sesame) for a dry chutney\n\n\u23f0 WHEN TO START:\nBegin eating flaxseeds 5\u20137 days BEFORE your expected period, and continue through the first 2\u20133 days. This allows the omega-3s to reduce prostaglandin levels before cramping begins.\n\n\ud83d\udca1 Combine with other omega-3 sources: walnuts, fish (if non-vegetarian), chia seeds.\n\n\u26a0\ufe0f Note: Flaxseed is high in fiber \u2014 start with 1 teaspoon and increase gradually to avoid digestive discomfort.",
         "keywords": [
             "period",
             "bleeding",
@@ -4906,7 +4906,7 @@
             "pain",
             "ground flaxseed period",
             "aunt flo",
-            "flaxseed PMOS",
+            "flaxseed PCOS",
             "flaxseed period pain",
             "ache",
             "monthly visitor",
@@ -5065,7 +5065,7 @@
         ]
     },
     {
-        "answer": "Yes \u2014 this can happen, and the cause determines whether it is normal or needs attention.\n\n\u2705 WHEN IT'S NORMAL \u2014 Short cycle:\n\u2022 If your cycle is 21\u201324 days (completely within normal range), you will naturally have 2 periods in some calendar months\n\u2022 Example: Period starts Jan 1 \u2192 next period Jan 22 \u2192 appears as 'twice in January'\n\u2022 This is NOT two periods in one cycle \u2014 it is two normal cycles in one calendar month\n\u2022 Nothing is wrong if your cycle is consistently this length\n\n\u26a0\ufe0f WHEN TO INVESTIGATE:\n\u2022 Your cycle was always 28\u201330 days and now suddenly you're having 2 periods/month\n\u2022 True mid-cycle bleeding (spotting between periods that is different from your usual period)\n\u2022 Heavy, prolonged bleeding that doesn't stop properly between occurrences\n\n\ud83d\udd0d CAUSES TO RULE OUT IF SUDDEN CHANGE:\n\u2022 Hormonal imbalance (PMOS, thyroid problem)\n\u2022 Uterine fibroids or polyps\n\u2022 Perimenopause (if over 40)\n\u2022 Stress or rapid weight change\n\u2022 Pregnancy-related bleeding\n\n\ud83d\udca1 WHAT TO DO:\n\u2022 Track your cycles carefully for 2\u20133 months\n\u2022 Count from Day 1 (first day of full flow) to Day 1 of next period \u2014 if consistently 21\u201324 days, it's a short cycle\n\u2022 If suddenly changed, see a gynecologist for blood tests and ultrasound",
+        "answer": "Yes \u2014 this can happen, and the cause determines whether it is normal or needs attention.\n\n\u2705 WHEN IT'S NORMAL \u2014 Short cycle:\n\u2022 If your cycle is 21\u201324 days (completely within normal range), you will naturally have 2 periods in some calendar months\n\u2022 Example: Period starts Jan 1 \u2192 next period Jan 22 \u2192 appears as 'twice in January'\n\u2022 This is NOT two periods in one cycle \u2014 it is two normal cycles in one calendar month\n\u2022 Nothing is wrong if your cycle is consistently this length\n\n\u26a0\ufe0f WHEN TO INVESTIGATE:\n\u2022 Your cycle was always 28\u201330 days and now suddenly you're having 2 periods/month\n\u2022 True mid-cycle bleeding (spotting between periods that is different from your usual period)\n\u2022 Heavy, prolonged bleeding that doesn't stop properly between occurrences\n\n\ud83d\udd0d CAUSES TO RULE OUT IF SUDDEN CHANGE:\n\u2022 Hormonal imbalance (PCOS, thyroid problem)\n\u2022 Uterine fibroids or polyps\n\u2022 Perimenopause (if over 40)\n\u2022 Stress or rapid weight change\n\u2022 Pregnancy-related bleeding\n\n\ud83d\udca1 WHAT TO DO:\n\u2022 Track your cycles carefully for 2\u20133 months\n\u2022 Count from Day 1 (first day of full flow) to Day 1 of next period \u2014 if consistently 21\u201324 days, it's a short cycle\n\u2022 If suddenly changed, see a gynecologist for blood tests and ultrasound",
         "keywords": [
             "double period",
             "bleeding",
@@ -5145,79 +5145,79 @@
         ]
     },
     {
-        "answer": "Yes \u2014 PMOS (Polyendocrine Metabolic Ovarian Syndrome) can and does affect teenagers. It is one of the most common hormonal disorders in adolescent girls.\n\n\ud83d\udccb SIGNS OF PMOS IN TEENAGERS:\n\u2022 Irregular or very infrequent periods \u2014 fewer than 8 periods per year, or cycles longer than 35 days\n\u2022 Periods completely absent for months\n\u2022 Acne that is hard to control \u2014 especially on jaw, chin, chest, and back\n\u2022 Excess hair on face, upper lip, chin, or chest (hirsutism)\n\u2022 Thinning hair from the scalp (while growing elsewhere)\n\u2022 Weight gain, especially around the belly\n\u2022 Difficulty losing weight despite diet and exercise\n\u2022 Darkening of skin in neck folds, armpits (acanthosis nigricans \u2014 sign of insulin resistance)\n\n\u26a0\ufe0f IMPORTANT NOTE \u2014 Teenage cycles are normally irregular:\nIrregular periods in the first 1\u20133 years after menarche are completely normal as the hormonal system matures. PMOS is suspected when irregularity persists beyond 2\u20133 years after first period, or when combined with the other signs above.\n\n\ud83e\ude7a DIAGNOSIS:\n\u2022 Blood tests: FSH, LH, testosterone, DHEAS, fasting insulin, blood glucose, thyroid (TSH)\n\u2022 Pelvic ultrasound (after 18 years typically, for internal imaging)\n\n\ud83d\udc8a MANAGEMENT (PMOS cannot be cured but IS controllable):\n\u2022 Diet: low-glycemic index (brown rice, whole wheat, oats, dal, vegetables)\n\u2022 Exercise: 30 min, 5\u00d7 per week significantly improves insulin sensitivity\n\u2022 Medication: Metformin, combined pill, or other hormonal options \u2014 as prescribed by doctor\n\n\ud83d\udca1 Early diagnosis in teenagers prevents long-term complications including diabetes, infertility, and cardiovascular risk.",
+        "answer": "Yes \u2014 PCOS (Polycystic Ovary Syndrome) can and does affect teenagers. It is one of the most common hormonal disorders in adolescent girls.\n\n\ud83d\udccb SIGNS OF PCOS IN TEENAGERS:\n\u2022 Irregular or very infrequent periods \u2014 fewer than 8 periods per year, or cycles longer than 35 days\n\u2022 Periods completely absent for months\n\u2022 Acne that is hard to control \u2014 especially on jaw, chin, chest, and back\n\u2022 Excess hair on face, upper lip, chin, or chest (hirsutism)\n\u2022 Thinning hair from the scalp (while growing elsewhere)\n\u2022 Weight gain, especially around the belly\n\u2022 Difficulty losing weight despite diet and exercise\n\u2022 Darkening of skin in neck folds, armpits (acanthosis nigricans \u2014 sign of insulin resistance)\n\n\u26a0\ufe0f IMPORTANT NOTE \u2014 Teenage cycles are normally irregular:\nIrregular periods in the first 1\u20133 years after menarche are completely normal as the hormonal system matures. PCOS is suspected when irregularity persists beyond 2\u20133 years after first period, or when combined with the other signs above.\n\n\ud83e\ude7a DIAGNOSIS:\n\u2022 Blood tests: FSH, LH, testosterone, DHEAS, fasting insulin, blood glucose, thyroid (TSH)\n\u2022 Pelvic ultrasound (after 18 years typically, for internal imaging)\n\n\ud83d\udc8a MANAGEMENT (PCOS cannot be cured but IS controllable):\n\u2022 Diet: low-glycemic index (brown rice, whole wheat, oats, dal, vegetables)\n\u2022 Exercise: 30 min, 5\u00d7 per week significantly improves insulin sensitivity\n\u2022 Medication: Metformin, combined pill, or other hormonal options \u2014 as prescribed by doctor\n\n\ud83d\udca1 Early diagnosis in teenagers prevents long-term complications including diabetes, infertility, and cardiovascular risk.",
         "keywords": [
             "periods",
             "cycle",
-            "PMOS teenager",
-            "PMOS symptoms teenager",
+            "PCOS teenager",
+            "PCOS symptoms teenager",
             "chums",
             "bleeding",
-            "teen irregular period PMOS",
+            "teen irregular period PCOS",
             "polycystic ovary teenager",
-            "teenage PMOS",
+            "teenage PCOS",
             "time of the month",
-            "PMOS adolescent",
-            "PMOS young girl",
+            "PCOS adolescent",
+            "PCOS young girl",
             "menstruation",
             "aunt flo",
             "monthly visitor",
             "menses",
-            "PMOS at 15",
-            "PMOS age 14 15 16"
+            "PCOS at 15",
+            "PCOS age 14 15 16"
         ],
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "Can a teenager have PMOS?"
+            "Can a teenager have PCOS?"
         ]
     },
     {
-        "answer": "PMOS, formerly known as PCOS (Polycystic Ovary Syndrome), is a hormonal disorder affecting individuals with ovaries. It is characterized by elevated androgen levels, insulin resistance, metabolic dysfunction, and ovulatory dysfunction. The new name, PMOS, better reflects the metabolic and endocrine aspects of the condition, emphasizing its systemic nature beyond just the ovaries.",
+        "answer": "PCOS, formerly known as PCOS (Polycystic Ovary Syndrome), is a hormonal disorder affecting individuals with ovaries. It is characterized by elevated androgen levels, insulin resistance, metabolic dysfunction, and ovulatory dysfunction. The new name, PCOS, better reflects the metabolic and endocrine aspects of the condition, emphasizing its systemic nature beyond just the ovaries.",
         "keywords": [
-            "pmos"
+            "pcos"
         ],
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "What is PMOS (Polyendocrine Metabolic Ovarian Syndrome)?"
+            "What is PCOS (Polycystic Ovary Syndrome)?"
         ]
     },
     {
-        "answer": "Symptoms of PMOS include irregular or absent menstrual periods, heavy menstrual bleeding, hirsutism (excessive facial and body hair), acne, hair loss (alopecia), dark patches of skin (acanthosis nigricans), difficulty conceiving, and increased risk of metabolic disorders including insulin resistance and type 2 diabetes. Weight gain or difficulty losing weight is also common.",
+        "answer": "Symptoms of PCOS include irregular or absent menstrual periods, heavy menstrual bleeding, hirsutism (excessive facial and body hair), acne, hair loss (alopecia), dark patches of skin (acanthosis nigricans), difficulty conceiving, and increased risk of metabolic disorders including insulin resistance and type 2 diabetes. Weight gain or difficulty losing weight is also common.",
         "keywords": [
-            "pmos"
+            "pcos"
         ],
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "What are the symptoms of PMOS?"
+            "What are the symptoms of PCOS?"
         ]
     },
     {
-        "answer": "PMOS is typically diagnosed using the Rotterdam Criteria, which requires the presence of at least two of the following: irregular or anovulatory cycles, clinical or biochemical signs of hyperandrogenism, and polycystic ovarian morphology on ultrasound. Blood tests measuring hormone levels (testosterone, LH, FSH) and metabolic markers (fasting glucose, insulin) are also conducted. Other conditions with similar symptoms must be ruled out.",
+        "answer": "PCOS is typically diagnosed using the Rotterdam Criteria, which requires the presence of at least two of the following: irregular or anovulatory cycles, clinical or biochemical signs of hyperandrogenism, and polycystic ovarian morphology on ultrasound. Blood tests measuring hormone levels (testosterone, LH, FSH) and metabolic markers (fasting glucose, insulin) are also conducted. Other conditions with similar symptoms must be ruled out.",
         "keywords": [
-            "pmos"
+            "pcos"
         ],
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "How is PMOS diagnosed?"
+            "How is PCOS diagnosed?"
         ]
     },
     {
-        "answer": "Treatment for PMOS is individualized based on symptoms and reproductive goals. Options include hormonal contraceptives to regulate cycles and reduce androgen production, anti-androgen medications like spironolactone, metformin for insulin resistance, lifestyle modifications including diet and exercise, and fertility treatments such as ovulation-inducing medications or assisted reproductive technologies for those seeking pregnancy.",
+        "answer": "Treatment for PCOS is individualized based on symptoms and reproductive goals. Options include hormonal contraceptives to regulate cycles and reduce androgen production, anti-androgen medications like spironolactone, metformin for insulin resistance, lifestyle modifications including diet and exercise, and fertility treatments such as ovulation-inducing medications or assisted reproductive technologies for those seeking pregnancy.",
         "keywords": [
-            "pmos"
+            "pcos"
         ],
         "category": "Health",
         "is_direct": true,
         "questions": [
-            "What are the treatment options for PMOS?"
+            "What are the treatment options for PCOS?"
         ]
     },
     {
-        "answer": "Anovulation is the absence of ovulation during menstrual cycles. Individuals with anovulatory cycles typically have irregular, often heavy periods as the endometrium proliferates unopposed by progesterone. Anovulation may be temporary due to stress, weight changes, or excessive exercise, or chronic due to conditions such as PMOS, hypothyroidism, or hyperprolactinemia.",
+        "answer": "Anovulation is the absence of ovulation during menstrual cycles. Individuals with anovulatory cycles typically have irregular, often heavy periods as the endometrium proliferates unopposed by progesterone. Anovulation may be temporary due to stress, weight changes, or excessive exercise, or chronic due to conditions such as PCOS, hypothyroidism, or hyperprolactinemia.",
         "keywords": [
             "anovulation"
         ],
@@ -5228,7 +5228,7 @@
         ]
     },
     {
-        "answer": "Anovulation results from disruption in the hypothalamic-pituitary-ovarian axis. Causes include PMOS, thyroid disorders, hyperprolactinemia, hypothalamic amenorrhea due to stress or weight loss, gonadal dysgenesis, and aging during perimenopause. Some medications including antipsychotics and some anticonvulsants can also cause anovulation. Anovulation is particularly common during puberty and perimenopause when cycles are establishing or becoming irregular.",
+        "answer": "Anovulation results from disruption in the hypothalamic-pituitary-ovarian axis. Causes include PCOS, thyroid disorders, hyperprolactinemia, hypothalamic amenorrhea due to stress or weight loss, gonadal dysgenesis, and aging during perimenopause. Some medications including antipsychotics and some anticonvulsants can also cause anovulation. Anovulation is particularly common during puberty and perimenopause when cycles are establishing or becoming irregular.",
         "keywords": [
             "anovulation"
         ],
@@ -5239,7 +5239,7 @@
         ]
     },
     {
-        "answer": "Treatment depends on whether fertility is desired. To regulate bleeding and reduce endometrial hyperplasia risk, hormonal contraceptives or progestins are used. If fertility is desired, ovulation-inducing medications such as clomiphene citrate or letrozole are prescribed. Treatment of underlying conditions such as thyroid disorders or PMOS may restore ovulatory cycles. Weight gain or loss and stress reduction may also restore normal ovulation.",
+        "answer": "Treatment depends on whether fertility is desired. To regulate bleeding and reduce endometrial hyperplasia risk, hormonal contraceptives or progestins are used. If fertility is desired, ovulation-inducing medications such as clomiphene citrate or letrozole are prescribed. Treatment of underlying conditions such as thyroid disorders or PCOS may restore ovulatory cycles. Weight gain or loss and stress reduction may also restore normal ovulation.",
         "keywords": [
             "anovulation"
         ],
@@ -7753,7 +7753,7 @@
         ]
     },
     {
-        "answer": "It is useful for Severe or Atypical Pain. Instructions: Seek medical advice if pain score is 8 or above, fever over 38\u00b0C, passing large clots, soaking more than 1 pad per hour, or pain occurs between periods. Caution: Could indicate endometriosis, fibroids, PMOS or pelvic infection.",
+        "answer": "It is useful for Severe or Atypical Pain. Instructions: Seek medical advice if pain score is 8 or above, fever over 38\u00b0C, passing large clots, soaking more than 1 pad per hour, or pain occurs between periods. Caution: Could indicate endometriosis, fibroids, PCOS or pelvic infection.",
         "keywords": [
             "see gp / gynaecologist",
             "relief",
@@ -34474,7 +34474,7 @@
         ]
     },
     {
-        "answer": "A missed cycle (amenorrhea) when you are not pregnant can happen for several reasons: high stress levels, sudden weight loss or gain, intense exercise, travel, illness, or hormonal imbalances like PCOS (PMOS). If you miss your period for more than 3 consecutive months, it is highly recommended to see a healthcare professional to rule out any underlying conditions.",
+        "answer": "A missed cycle (amenorrhea) when you are not pregnant can happen for several reasons: high stress levels, sudden weight loss or gain, intense exercise, travel, illness, or hormonal imbalances like PCOS (PCOS). If you miss your period for more than 3 consecutive months, it is highly recommended to see a healthcare professional to rule out any underlying conditions.",
         "keywords": [
             "late",
             "skipped cycle",
@@ -42706,10 +42706,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -42784,10 +42784,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -42862,10 +42862,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -42940,10 +42940,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43018,10 +43018,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43096,10 +43096,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43174,10 +43174,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43252,10 +43252,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43330,10 +43330,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43408,10 +43408,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43485,10 +43485,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43562,10 +43562,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43640,10 +43640,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43717,10 +43717,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43795,10 +43795,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43873,10 +43873,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -43951,10 +43951,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44028,10 +44028,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44105,10 +44105,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44183,10 +44183,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44261,10 +44261,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44339,10 +44339,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44417,10 +44417,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44495,10 +44495,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44572,10 +44572,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44650,10 +44650,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44728,10 +44728,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44806,10 +44806,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44884,10 +44884,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -44962,10 +44962,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45040,10 +45040,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45118,10 +45118,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45196,10 +45196,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45274,10 +45274,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45352,10 +45352,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45430,10 +45430,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45507,10 +45507,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45585,10 +45585,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45663,10 +45663,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45741,10 +45741,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45819,10 +45819,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45897,10 +45897,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -45975,10 +45975,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46053,10 +46053,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46131,10 +46131,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46208,10 +46208,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46286,10 +46286,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46364,10 +46364,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46442,10 +46442,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46520,10 +46520,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46598,10 +46598,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46676,10 +46676,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46754,10 +46754,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46832,10 +46832,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46910,10 +46910,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -46988,10 +46988,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47066,10 +47066,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47144,10 +47144,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47222,10 +47222,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47300,10 +47300,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47378,10 +47378,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47456,10 +47456,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47534,10 +47534,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47612,10 +47612,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47689,10 +47689,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47767,10 +47767,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47845,10 +47845,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -47923,10 +47923,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48001,10 +48001,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48079,10 +48079,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48156,10 +48156,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48233,10 +48233,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48311,10 +48311,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48389,10 +48389,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48467,10 +48467,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48545,10 +48545,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48623,10 +48623,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48701,10 +48701,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48779,10 +48779,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48857,10 +48857,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -48934,10 +48934,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49012,10 +49012,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49090,10 +49090,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49168,10 +49168,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49246,10 +49246,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49324,10 +49324,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49402,10 +49402,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49479,10 +49479,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49557,10 +49557,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49635,10 +49635,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49713,10 +49713,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49791,10 +49791,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49869,10 +49869,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -49947,10 +49947,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -50025,10 +50025,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -50103,10 +50103,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -50181,10 +50181,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -50259,10 +50259,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -50337,10 +50337,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -50415,10 +50415,10 @@
         ]
     },
     {
-        "answer": "Polycystic Ovary Syndrome (PCOS) or PMOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
+        "answer": "Polycystic Ovary Syndrome (PCOS) or PCOS is a hormonal disorder that can cause irregular or missed periods, excess facial hair, acne, and cysts on the ovaries. It affects how the ovaries work and can be managed with lifestyle changes and medication.",
         "keywords": [
             "pcos",
-            "pmos",
+            "pcos",
             "irregular periods",
             "hormonal disorder",
             "ovary cysts"
@@ -59121,9 +59121,9 @@
     },
     {
         "questions": [
-            "What is the relationship between PMOS and insulin resistance?"
+            "What is the relationship between PCOS and insulin resistance?"
         ],
-        "answer": "Insulin resistance is present in 65\u201380% of women with PMOS. Here is how they are connected:\n1. In insulin resistance, cells do not respond properly to insulin, so the pancreas produces MORE insulin (hyperinsulinemia).\n2. Excess insulin signals the ovaries to produce MORE androgens (male hormones like testosterone).\n3. High androgens disrupt follicle development, preventing ovulation \u2014 causing irregular periods and the cystic ovarian appearance.\n4. High insulin also reduces SHBG (Sex Hormone Binding Globulin) \u2014 a protein that normally binds and deactivates testosterone. Lower SHBG means more FREE testosterone circulating, worsening symptoms.\n5. This creates a vicious cycle: more insulin \u2192 more androgens \u2192 more ovulatory dysfunction.\nLong-term risks: type 2 diabetes (up to 10x higher risk), metabolic syndrome, cardiovascular disease, and non-alcoholic fatty liver disease (NAFLD). In Indian women with PMOS, insulin resistance tends to be more severe than in Western populations due to genetic predisposition.",
+        "answer": "Insulin resistance is present in 65\u201380% of women with PCOS. Here is how they are connected:\n1. In insulin resistance, cells do not respond properly to insulin, so the pancreas produces MORE insulin (hyperinsulinemia).\n2. Excess insulin signals the ovaries to produce MORE androgens (male hormones like testosterone).\n3. High androgens disrupt follicle development, preventing ovulation \u2014 causing irregular periods and the cystic ovarian appearance.\n4. High insulin also reduces SHBG (Sex Hormone Binding Globulin) \u2014 a protein that normally binds and deactivates testosterone. Lower SHBG means more FREE testosterone circulating, worsening symptoms.\n5. This creates a vicious cycle: more insulin \u2192 more androgens \u2192 more ovulatory dysfunction.\nLong-term risks: type 2 diabetes (up to 10x higher risk), metabolic syndrome, cardiovascular disease, and non-alcoholic fatty liver disease (NAFLD). In Indian women with PCOS, insulin resistance tends to be more severe than in Western populations due to genetic predisposition.",
         "keywords": [],
         "category": "General",
         "is_direct": true
@@ -59150,7 +59150,7 @@
         "questions": [
             "What should a comprehensive menstrual health curriculum include?"
         ],
-        "answer": "Based on WHO, UNESCO, and UNFPA guidelines for comprehensive sexuality education (CSE), a menstrual health curriculum should include:\nFOR GIRLS (BEFORE MENARCHE, AGE 9\u201311):\n1. What menstruation is, why it happens, and that it is normal and healthy.\n2. What to expect: timing, duration, amount, and how it may feel.\n3. How to use, change, and dispose of menstrual products.\n4. Basic anatomy (uterus, ovaries, vaginal opening) using correct terminology.\n5. Who to talk to and how to ask for help.\n6. Physical activity and menstruation (it is safe and encouraged).\nFOR ALL GENDERS (AGE 11\u201314):\n1. The complete menstrual cycle and hormonal overview.\n2. Common menstrual disorders: dysmenorrhea, PMOS, heavy bleeding \u2014 and when to seek help.\n3. Menstrual hygiene: products, disposal, hygiene practices.\n4. Dismantling myths and taboos \u2014 with evidence-based rebuttals.\n5. How boys and men can be allies: respectful behavior, not making jokes, assisting access to products.\nFOR OLDER STUDENTS (AGE 15+):\n1. Reproductive health: fertility, contraception, STIs.\n2. Menstrual disorders in depth: endometriosis, PMOS, PMDD.\n3. Systemic barriers to menstrual health: policy, economics, gender equity.\n4. Environmental impact of menstrual products and sustainable alternatives.",
+        "answer": "Based on WHO, UNESCO, and UNFPA guidelines for comprehensive sexuality education (CSE), a menstrual health curriculum should include:\nFOR GIRLS (BEFORE MENARCHE, AGE 9\u201311):\n1. What menstruation is, why it happens, and that it is normal and healthy.\n2. What to expect: timing, duration, amount, and how it may feel.\n3. How to use, change, and dispose of menstrual products.\n4. Basic anatomy (uterus, ovaries, vaginal opening) using correct terminology.\n5. Who to talk to and how to ask for help.\n6. Physical activity and menstruation (it is safe and encouraged).\nFOR ALL GENDERS (AGE 11\u201314):\n1. The complete menstrual cycle and hormonal overview.\n2. Common menstrual disorders: dysmenorrhea, PCOS, heavy bleeding \u2014 and when to seek help.\n3. Menstrual hygiene: products, disposal, hygiene practices.\n4. Dismantling myths and taboos \u2014 with evidence-based rebuttals.\n5. How boys and men can be allies: respectful behavior, not making jokes, assisting access to products.\nFOR OLDER STUDENTS (AGE 15+):\n1. Reproductive health: fertility, contraception, STIs.\n2. Menstrual disorders in depth: endometriosis, PCOS, PMDD.\n3. Systemic barriers to menstrual health: policy, economics, gender equity.\n4. Environmental impact of menstrual products and sustainable alternatives.",
         "keywords": [],
         "category": "General",
         "is_direct": true
@@ -59159,7 +59159,7 @@
         "questions": [
             "Why is my period irregular or late?"
         ],
-        "answer": "A period is considered late if it has not arrived within 7 days of when you expected it. It is considered irregular if your cycles vary by more than 9 days each month consistently. Here are the most common causes:\n\n\ud83d\udccb COMMON CAUSES (most to least common in young Indian women):\n\n1. STRESS \u2014 most common reason for a single late period\nExams, family problems, emotional upheaval \u2192 cortisol rises \u2192 disrupts the brain signals that trigger ovulation \u2192 late or missed period. Usually resolves within 1\u20132 months when stress reduces.\n\n2. PMOS (Polyendocrine Metabolic Ovarian Syndrome)\nMost common medical cause of irregular periods. The ovaries do not release eggs regularly. Cycles can be 35\u201390+ days apart. Usually accompanied by acne, weight gain, or excess facial hair.\n\n3. THYROID PROBLEMS\nBoth hypothyroidism (underactive) and hyperthyroidism (overactive) disrupt the hormonal cycle. Very common in Indian women and easily missed. A simple TSH blood test diagnoses this.\n\n4. SIGNIFICANT WEIGHT CHANGE\nLosing or gaining weight rapidly (especially crash dieting) disrupts estrogen production. Body fat below ~17\u201322% causes the brain to suppress the reproductive hormonal system.\n\n5. EXCESSIVE EXERCISE\nVery high training volumes combined with low calorie intake (common in athletes, dancers) can stop periods entirely. Called exercise-associated amenorrhea.\n\n6. NORMAL VARIATION IN TEENAGERS\nIn the first 1\u20133 years after the first period, irregular cycles are completely normal while the hormonal system is still maturing.\n\n7. PREGNANCY\nIf you have been sexually active, always take a home pregnancy test first. Home urine tests are accurate and available at any pharmacy.\n\n8. PREMATURE OVARIAN INSUFFICIENCY\nIf periods stop before age 40 \u2014 requires medical evaluation.\n\n9. OTHER CAUSES: Prolactin-secreting tumor (prolactinoma), congenital adrenal hyperplasia, certain medications.\n\n\ud83e\ude7a WHEN TO SEE A DOCTOR:\n\u2022 Missing 3 or more periods in a row (and not pregnant)\n\u2022 Periods that have always been irregular beyond 2 years after first period\n\u2022 Irregular periods plus acne, weight gain, or excess hair (PMOS screening)\n\u2022 Any irregular period in a teenager that started before age 10 or after age 16\n\u2022 Irregular periods plus tiredness, weight gain, feeling cold (thyroid screening)\n\nFIRST STEP AT HOME: Take a home pregnancy test if sexually active. Then book a doctor for blood tests: TSH, FSH, LH, prolactin, testosterone, fasting glucose, insulin.\n\n\u26a0\ufe0f Irregular periods often have simple, treatable causes. Do not ignore them for more than 3 months. Please consult a gynecologist or general physician for blood tests.",
+        "answer": "A period is considered late if it has not arrived within 7 days of when you expected it. It is considered irregular if your cycles vary by more than 9 days each month consistently. Here are the most common causes:\n\n\ud83d\udccb COMMON CAUSES (most to least common in young Indian women):\n\n1. STRESS \u2014 most common reason for a single late period\nExams, family problems, emotional upheaval \u2192 cortisol rises \u2192 disrupts the brain signals that trigger ovulation \u2192 late or missed period. Usually resolves within 1\u20132 months when stress reduces.\n\n2. PCOS (Polycystic Ovary Syndrome)\nMost common medical cause of irregular periods. The ovaries do not release eggs regularly. Cycles can be 35\u201390+ days apart. Usually accompanied by acne, weight gain, or excess facial hair.\n\n3. THYROID PROBLEMS\nBoth hypothyroidism (underactive) and hyperthyroidism (overactive) disrupt the hormonal cycle. Very common in Indian women and easily missed. A simple TSH blood test diagnoses this.\n\n4. SIGNIFICANT WEIGHT CHANGE\nLosing or gaining weight rapidly (especially crash dieting) disrupts estrogen production. Body fat below ~17\u201322% causes the brain to suppress the reproductive hormonal system.\n\n5. EXCESSIVE EXERCISE\nVery high training volumes combined with low calorie intake (common in athletes, dancers) can stop periods entirely. Called exercise-associated amenorrhea.\n\n6. NORMAL VARIATION IN TEENAGERS\nIn the first 1\u20133 years after the first period, irregular cycles are completely normal while the hormonal system is still maturing.\n\n7. PREGNANCY\nIf you have been sexually active, always take a home pregnancy test first. Home urine tests are accurate and available at any pharmacy.\n\n8. PREMATURE OVARIAN INSUFFICIENCY\nIf periods stop before age 40 \u2014 requires medical evaluation.\n\n9. OTHER CAUSES: Prolactin-secreting tumor (prolactinoma), congenital adrenal hyperplasia, certain medications.\n\n\ud83e\ude7a WHEN TO SEE A DOCTOR:\n\u2022 Missing 3 or more periods in a row (and not pregnant)\n\u2022 Periods that have always been irregular beyond 2 years after first period\n\u2022 Irregular periods plus acne, weight gain, or excess hair (PCOS screening)\n\u2022 Any irregular period in a teenager that started before age 10 or after age 16\n\u2022 Irregular periods plus tiredness, weight gain, feeling cold (thyroid screening)\n\nFIRST STEP AT HOME: Take a home pregnancy test if sexually active. Then book a doctor for blood tests: TSH, FSH, LH, prolactin, testosterone, fasting glucose, insulin.\n\n\u26a0\ufe0f Irregular periods often have simple, treatable causes. Do not ignore them for more than 3 months. Please consult a gynecologist or general physician for blood tests.",
         "keywords": [],
         "category": "General",
         "is_direct": true
@@ -59685,7 +59685,7 @@
         ]
     },
     {
-        "answer": "Some people notice more hair fall around periods due to stress, low iron, hormonal changes, poor sleep, or nutrition issues. Mild temporary shedding can happen, but heavy hair fall, patches, scalp itching, or tiredness may need a doctor check for iron deficiency, thyroid problems, vitamin deficiency, or PCOS/PMOS.",
+        "answer": "Some people notice more hair fall around periods due to stress, low iron, hormonal changes, poor sleep, or nutrition issues. Mild temporary shedding can happen, but heavy hair fall, patches, scalp itching, or tiredness may need a doctor check for iron deficiency, thyroid problems, vitamin deficiency, or PCOS/PCOS.",
         "keywords": [
             "hair fall during periods",
             "period hair loss",
@@ -59957,12 +59957,12 @@
         ]
     },
     {
-        "answer": "PMOS is the new, updated medical name for PCOS (Polycystic Ovary Syndrome). It is a chronic hormonal and metabolic disorder that affects insulin, weight, and androgens (male hormones). Symptoms include irregular or absent periods, heavy menstrual bleeding, severe acne, excess facial or body hair (hirsutism), hair thinning, and difficulty losing weight. It is often linked to insulin resistance.",
+        "answer": "PCOS is the new, updated medical name for PCOS (Polycystic Ovary Syndrome). It is a chronic hormonal and metabolic disorder that affects insulin, weight, and androgens (male hormones). Symptoms include irregular or absent periods, heavy menstrual bleeding, severe acne, excess facial or body hair (hirsutism), hair thinning, and difficulty losing weight. It is often linked to insulin resistance.",
         "keywords": [
-            "PMOS",
+            "PCOS",
             "PCOS",
             "Polycystic Ovary Syndrome",
-            "Polyendocrine Metabolic Ovarian Syndrome",
+            "Polycystic Ovary Syndrome",
             "insulin resistance",
             "androgens",
             "irregular periods",
@@ -59974,9 +59974,9 @@
         "category": "Menstrual Health Diseases & Disorders",
         "is_direct": true,
         "questions": [
-            "What is PMOS (Polyendocrine Metabolic Ovarian Syndrome) / PCOS?",
+            "What is PCOS (Polycystic Ovary Syndrome) / PCOS?",
             "What is PCOS?",
-            "What is Polyendocrine Metabolic Ovarian Syndrome?"
+            "What is Polycystic Ovary Syndrome?"
         ]
     },
     {
@@ -60429,16 +60429,16 @@
     },
     {
         "questions": [
-            "What is PMOS?",
-            "Polyendocrine Metabolic Ovarian Syndrome",
+            "What is PCOS?",
+            "Polycystic Ovary Syndrome",
             "What is Polycystic Ovary Syndrome (PCOS)?",
-            "PMOS definition",
-            "Symptoms of PMOS or PCOS",
-            "What does PMOS mean?"
+            "PCOS definition",
+            "Symptoms of PCOS or PCOS",
+            "What does PCOS mean?"
         ],
-        "answer": "**Polyendocrine Metabolic Ovarian Syndrome (PMOS) / Polycystic Ovary Syndrome (PCOS)** is a hormonal disorder causing enlarged ovaries with small cysts on the outer edges. It leads to irregular periods, excess hair growth, weight gain, acne, and sometimes fertility issues. It is one of the most common hormonal disorders in young women.",
+        "answer": "**Polycystic Ovary Syndrome (PCOS) / Polycystic Ovary Syndrome (PCOS)** is a hormonal disorder causing enlarged ovaries with small cysts on the outer edges. It leads to irregular periods, excess hair growth, weight gain, acne, and sometimes fertility issues. It is one of the most common hormonal disorders in young women.",
         "keywords": [
-            "pmos",
+            "pcos",
             "pcos",
             "syndrome",
             "hormonal",
@@ -60518,7 +60518,7 @@
             "Never getting periods",
             "Absence of menstruation"
         ],
-        "answer": "**Amenorrhea** is the absence of menstruation. It can be primary (never starting periods by age 15) or secondary (missing three or more periods in a row). It can be caused by stress, malnutrition, hormonal imbalance, excessive exercise, or PMOS. Absence of menstruation is a critical health indicator that requires medical attention.",
+        "answer": "**Amenorrhea** is the absence of menstruation. It can be primary (never starting periods by age 15) or secondary (missing three or more periods in a row). It can be caused by stress, malnutrition, hormonal imbalance, excessive exercise, or PCOS. Absence of menstruation is a critical health indicator that requires medical attention.",
         "keywords": [
             "amenorrhea",
             "absence",
@@ -60614,7 +60614,7 @@
             "Why is my cycle length different every month?",
             "Causes of irregular periods"
         ],
-        "answer": "**Irregular Menstrual Cycles** occur when the length of the cycle varies significantly from month to month. This can be caused by various factors including stress, diet, extreme exercise, or underlying conditions like PMOS/PCOS or thyroid issues.",
+        "answer": "**Irregular Menstrual Cycles** occur when the length of the cycle varies significantly from month to month. This can be caused by various factors including stress, diet, extreme exercise, or underlying conditions like PCOS/PCOS or thyroid issues.",
         "keywords": [
             "irregular",
             "irregular cycles",
@@ -60633,11 +60633,11 @@
             "is pmos different from pcos?",
             "difference between pcos and pmos"
         ],
-        "answer": "**PCOD (Polycystic Ovarian Disease)**, also known as PCOS (Polycystic Ovary Syndrome) or PMOS, is a hormonal condition where the ovaries produce excess male hormones (androgens), which disrupts normal egg development and menstruation.\n\n**WHAT IS HAPPENING:**\nNormally, one egg matures and is released each month. In PCOD, the eggs do not fully mature \u2014 they remain as small cysts in the ovaries. This causes hormonal imbalance.\n\n**SYMPTOMS:**\n\u2022 Irregular periods or no periods\n\u2022 Acne and excessive facial or body hair (hirsutism)\n\u2022 Weight gain around the belly\n\u2022 Hair thinning\n\n**CAUSES & MANAGEMENT:**\nIt is mainly caused by insulin resistance and lifestyle factors. It cannot be cured but can be controlled through a low-glycemic diet, regular exercise, weight management, and medication prescribed by a doctor.",
+        "answer": "**PCOD (Polycystic Ovarian Disease)**, also known as PCOS (Polycystic Ovary Syndrome) or PCOS, is a hormonal condition where the ovaries produce excess male hormones (androgens), which disrupts normal egg development and menstruation.\n\n**WHAT IS HAPPENING:**\nNormally, one egg matures and is released each month. In PCOD, the eggs do not fully mature \u2014 they remain as small cysts in the ovaries. This causes hormonal imbalance.\n\n**SYMPTOMS:**\n\u2022 Irregular periods or no periods\n\u2022 Acne and excessive facial or body hair (hirsutism)\n\u2022 Weight gain around the belly\n\u2022 Hair thinning\n\n**CAUSES & MANAGEMENT:**\nIt is mainly caused by insulin resistance and lifestyle factors. It cannot be cured but can be controlled through a low-glycemic diet, regular exercise, weight management, and medication prescribed by a doctor.",
         "keywords": [
             "pcod",
             "pcos",
-            "pmos",
+            "pcos",
             "difference",
             "same",
             "medical name",

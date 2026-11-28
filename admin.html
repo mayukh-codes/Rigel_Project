@@ -6,6 +6,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="robots" content="noindex, nofollow" />
   <title>Maa - Admin Dashboard</title>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -244,8 +245,9 @@
       <div>
         <h1>Maa Admin</h1>
       </div>
-      <div>
+      <div style="display: flex; align-items: center; gap: 1rem;">
         <a href="index.html" class="nav-link">Back to Site</a>
+        <button class="btn btn-outline" onclick="logoutAdmin()" id="logout-btn" style="display: none;">Logout</button>
       </div>
     </header>
 
@@ -313,14 +315,37 @@
       if(tabId === 'approved' && window.loadApprovedStories) window.loadApprovedStories();
     }
 
-    function checkLogin() {
+    async function checkLogin() {
       const pwd = document.getElementById('login-input').value;
-      if (pwd === 'Rigel@365') { 
-        document.getElementById('login-overlay').style.display = 'none';
-        sessionStorage.setItem('admin_logged_in', 'true');
-      } else {
-        document.getElementById('login-error').style.display = 'block';
+      const errEl = document.getElementById('login-error');
+      errEl.style.display = 'none';
+      try {
+        const res = await fetch('api/admin_login.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: pwd })
+        });
+        const data = await res.json();
+        if (res.ok && data.authenticated) {
+          document.getElementById('login-overlay').style.display = 'none';
+          document.getElementById('logout-btn').style.display = 'inline-block';
+          document.getElementById('login-input').value = '';
+          window.loadPendingStories();
+          loadLogs();
+        } else {
+          errEl.textContent = data.error || 'Incorrect password.';
+          errEl.style.display = 'block';
+        }
+      } catch (err) {
+        errEl.textContent = 'Unable to reach authentication server.';
+        errEl.style.display = 'block';
       }
+    }
+
+    async function logoutAdmin() {
+      await fetch('api/admin_logout.php', { method: 'POST' });
+      document.getElementById('login-overlay').style.display = 'flex';
+      document.getElementById('logout-btn').style.display = 'none';
     }
 
     // ADDED: Toggle Password Function
@@ -337,10 +362,19 @@
       }
     }
 
-    function loadLogs() {
+    async function loadLogs() {
       const container = document.getElementById('logs-container');
       const counter = document.getElementById('queries-counter');
-      const logs = JSON.parse(localStorage.getItem('maa_failed_queries') || '[]');
+      let logs = [];
+      try {
+        const res = await fetch('api/admin_get_queries.php');
+        if (res.status === 401) return;
+        if (!res.ok) throw new Error('Network error');
+        logs = await res.json();
+      } catch (err) {
+        container.innerHTML = `<div class="empty-state"><h3>Failed to load query logs.</h3></div>`;
+        return;
+      }
       
       counter.textContent = `${logs.length} pending quer${logs.length === 1 ? 'y' : 'ies'} to review`;
 
@@ -353,26 +387,27 @@
         const date = new Date(log.timestamp).toLocaleString();
         const badgeClass = log.reason === 'downvote' ? 'downvote' : 'fallback';
         const badgeText = log.reason === 'downvote' ? 'User Disliked' : 'No Answer';
+        const safeText = String(log.text || '').replace(/</g, '&lt;').replace(/>/g, '&gt;');
         return `
           <div class="card">
             <div class="details">
-              <p class="text-title">"${log.text}"</p>
+              <p class="text-title">"${safeText}"</p>
               <div class="meta">
                 <span class="badge ${badgeClass}">${badgeText}</span>
                 <span>Logged at: ${date}</span>
               </div>
             </div>
             <div class="btn-group">
-              <button class="btn btn-outline" onclick="copyToClipboard('${log.text.replace(/'/g, "\\'")}')">Copy</button>
+              <button class="btn btn-outline" onclick="copyToClipboard('${String(log.text || '').replace(/'/g, "\\'")}')">Copy</button>
             </div>
           </div>
         `;
       }).join('');
     }
 
-    document.getElementById('clear-btn').addEventListener('click', () => {
+    document.getElementById('clear-btn').addEventListener('click', async () => {
       if(confirm("Are you sure you want to clear all logged queries?")) {
-        localStorage.removeItem('maa_failed_queries');
+        await fetch('api/admin_clear_queries.php', { method: 'POST' });
         loadLogs();
       }
     });
@@ -524,12 +559,21 @@
       }
     });
 
-    // Run Initial Data Fetches
-    if (sessionStorage.getItem('admin_logged_in') === 'true') {
-      document.getElementById('login-overlay').style.display = 'none';
-    }
-    window.loadPendingStories();
-    loadLogs();
+    // Check server-side session on load
+    (async function initAdminSession() {
+      try {
+        const res = await fetch('api/admin_session.php');
+        const data = await res.json();
+        if (data.authenticated) {
+          document.getElementById('login-overlay').style.display = 'none';
+          document.getElementById('logout-btn').style.display = 'inline-block';
+          window.loadPendingStories();
+          loadLogs();
+        }
+      } catch (e) {
+        console.error(e);
+      }
+    })();
   </script>
 </body>
 </html>
