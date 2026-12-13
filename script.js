@@ -4405,3 +4405,41 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 
+
+// Phase 2: Load only the Noto font needed for the selected language
+(function() {
+  const SCRIPT_FONTS = {
+    hi: 'Noto+Sans+Devanagari', mr: 'Noto+Sans+Devanagari', ne: 'Noto+Sans+Devanagari',
+    sa: 'Noto+Sans+Devanagari', mai: 'Noto+Sans+Devanagari', doi: 'Noto+Sans+Devanagari',
+    gom: 'Noto+Sans+Devanagari', brx: 'Noto+Sans+Devanagari',
+    bn: 'Noto+Sans+Bengali', as: 'Noto+Sans+Bengali',
+    ta: 'Noto+Sans+Tamil', te: 'Noto+Sans+Telugu', kn: 'Noto+Sans+Kannada',
+    ml: 'Noto+Sans+Malayalam', gu: 'Noto+Sans+Gujarati', pa: 'Noto+Sans+Gurmukhi',
+    or: 'Noto+Sans+Oriya', sat: 'Noto+Sans+Ol+Chiki', mni: 'Noto+Sans+Meetei+Mayek',
+    ur: 'Noto+Naskh+Arabic', sd: 'Noto+Naskh+Arabic', ks: 'Noto+Naskh+Arabic'
+  };
+  window.loadScriptFont = function(lang) {
+    const fam = SCRIPT_FONTS[lang];
+    if (!fam) return;
+    const id = 'font-' + fam;
+    if (document.getElementById(id)) return;
+    const link = document.createElement('link');
+    link.id = id;
+    link.rel = 'stylesheet';
+    link.href = 'https://fonts.googleapis.com/css2?family=' + fam + ':wght@400;600;700&display=swap';
+    document.head.appendChild(link);
+  };
+
+  // Gentle fade-on-scroll (disabled under prefers-reduced-motion)
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-on-scroll').forEach(el => obs.observe(el));
+  }
+})();

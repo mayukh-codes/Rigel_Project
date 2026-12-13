@@ -9,7 +9,7 @@
   <meta name="keywords" content="menstrual health India, period tracker, PCOS symptoms, endometriosis, period poverty, menstrual hygiene, women health NGO India, Rigel Foundation" />
   <meta name="author" content="Rigel Foundation" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#dc2626">
+  <meta name="theme-color" content="#B5452F">
 
   <!-- Canonical -->
   <link rel="canonical" href="https://maa.rigelfoundation.org.in/" />
@@ -42,80 +42,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://unpkg.com">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
-  <link rel="stylesheet" href="styles.css?v=31">
-  <!-- Tailwind CSS v3 Play CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      corePlugins: { preflight: false },
-      theme: {
-        extend: {
-          colors: {
-            rose: {
-              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 300: '#fda4af',
-              400: '#fb7185', 500: '#f43f5e', 600: '#e11d48', 700: '#be123c',
-              800: '#9f1239', 900: '#881337',
-            },
-            crimson: '#FF4757',
-          },
-          fontFamily: {
-            outfit: ['Outfit', 'sans-serif'],
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          },
-          animation: {
-            'gradient-shift': 'gradientShift 8s ease infinite',
-            'float-slow': 'floatSlow 7s ease-in-out infinite',
-            'float-medium': 'floatSlow 5s ease-in-out infinite',
-            'shimmer': 'shimmer 2s linear infinite',
-            'scale-in': 'scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) both',
-            'fade-up': 'fadeUp 0.6s ease both',
-            'spin-slow': 'spin 8s linear infinite',
-            'blob': 'blob 9s infinite',
-          },
-          keyframes: {
-            gradientShift: {
-              '0%, 100%': { backgroundPosition: '0% 50%' },
-              '50%': { backgroundPosition: '100% 50%' },
-            },
-            floatSlow: {
-              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
-              '50%': { transform: 'translateY(-20px) rotate(5deg)' },
-            },
-            shimmer: {
-              '0%': { backgroundPosition: '-200% 0' },
-              '100%': { backgroundPosition: '200% 0' },
-            },
-            scaleIn: {
-              '0%': { transform: 'scale(0.85)', opacity: '0' },
-              '100%': { transform: 'scale(1)', opacity: '1' },
-            },
-            fadeUp: {
-              '0%': { transform: 'translateY(30px)', opacity: '0' },
-              '100%': { transform: 'translateY(0)', opacity: '1' },
-            },
-            blob: {
-              '0%': { transform: 'translate(0px, 0px) scale(1)' },
-              '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
-              '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
-              '100%': { transform: 'translate(0px, 0px) scale(1)' },
-            },
-          },
-        },
-      },
-    };
-  </script>
-  <!-- Outfit premium font -->
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=32">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <!-- Animate.css for rich entrance/hover micro-animations -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-  <!-- AOS (Animate on Scroll) for smooth section reveal triggers -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <!-- GSAP & ScrollTrigger for high-performance physics-based visual sequences -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <!-- Typed.js for interactive headline generation -->
 
   <!-- VanillaTilt for 3D card tilt effect -->
@@ -294,7 +226,7 @@
       
       <div class="hero__content" style="position: relative; z-index: 2;">
         <!-- Premium badge -->
-        <div class="hero__badge inline-flex items-center gap-2 animate-fade-up" style="animation-delay: 0.1s; backdrop-filter: blur(12px); border: 1px solid rgba(255,71,87,0.25); background: rgba(255,71,87,0.08);" data-i18n="hero.badge">🌸 Safe · Private · Empowering</div>
+        <div class="hero__badge inline-flex items-center gap-2 animate-fade-up" style="animation-delay: 0.1s; backdrop-filter: blur(12px); border: 1px solid rgba(255,71,87,0.25); background: rgba(255,71,87,0.08);" data-i18n="hero.badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><circle cx="12" cy="12" r="3"/><path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5 1.2.7 2 2 2 3.5a4 4 0 0 1-4 4 4 4 0 0 1-4-4c0-1.5.8-2.8 2-3.5C8.8 8.8 8 7.5 8 6a4 4 0 0 1 4-4z"/></svg>Safe · Private · Empowering</div>
         
         <!-- Main title with animated gradient -->
         <h1 id="hero-headline" style="font-family: 'Outfit', sans-serif; font-size: clamp(1.8rem, 4vw, 3rem); color: var(--red-800); margin-top: 0.5rem; margin-bottom: var(--space-4); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15;">Empowering Women Through Awareness &amp; Care</h1>

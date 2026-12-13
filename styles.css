@@ -4620,3 +4620,31 @@ h3 {
   justify-content: center;
 }
 
+
+/* Phase 2 Design System Overrides */
+body {
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+}
+h1, h2, h3, .section-title {
+  font-family: var(--font-heading);
+  color: var(--color-plum);
+}
+h1 { font-size: var(--text-h1); }
+h2, .section-title { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+p, .section-subtitle { max-width: var(--measure); }
+.btn-primary {
+  background-color: var(--color-brick);
+  border-color: var(--color-brick);
+  color: #ffffff;
+}
+.btn-primary:hover {
+  background-color: var(--color-brick-dark);
+}
+.btn-secondary {
+  border-color: var(--color-teal);
+  color: var(--color-teal-text);
+}

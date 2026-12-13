@@ -1,0 +1,59 @@
+/* Design Tokens — Maa by Rigel Foundation */
+:root {
+  /* Palette */
+  --color-brick: #B5452F;
+  --color-brick-dark: #943623;
+  --color-marigold: #E8A33D;
+  --color-plum: #4A2140;
+  --color-cream: #FBF5EC;
+  --color-teal: #2F7F7A;
+  --color-teal-text: #266B67; /* >= 4.5:1 on Cream #FBF5EC */
+  --color-surface: #FFFFFF;
+  --color-border: #E6DDD0;
+  --color-text: var(--color-plum);
+  --color-text-muted: #5C4355;
+
+  /* Typography */
+  --font-heading: 'Lora', Georgia, serif;
+  --font-body: 'Noto Sans', system-ui, -apple-system, sans-serif;
+  --font-arabic: 'Noto Naskh Arabic', 'Noto Sans', serif;
+
+  /* Type Scale (40 / 28 / 20 / 17px) */
+  --text-h1: 2.5rem;    /* 40px */
+  --text-h2: 1.75rem;   /* 28px */
+  --text-h3: 1.25rem;   /* 20px */
+  --text-body: 1.0625rem; /* 17px */
+  --measure: 68ch;
+
+  /* Spacing & Radius */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+/* Gentle fade-on-scroll, disabled under prefers-reduced-motion */
+.fade-on-scroll {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.fade-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
