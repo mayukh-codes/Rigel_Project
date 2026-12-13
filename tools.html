@@ -13,30 +13,481 @@
   <meta property="og:image" content="https://maa.rigelfoundation.org.in/media/og-cover.png">
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tokens.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=32">
   <link rel="stylesheet" href="layout.css?v=1">
   <link rel="stylesheet" href="pages.css?v=1">
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
 </head>
 <body>
   <header id="site-header"></header>
   <main class="page-main">
     <section class="page-hero">
       <h1>Tools: Track, Ask &amp; Get Help</h1>
-      <p>Private, free tools designed for your safety and peace of mind.</p>
+      <p>Your period and symptom logs stay in your browser on your device — no account or cloud upload required.</p>
     </section>
+    <section id="tracker" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title" data-i18n="tracker.title">Private Period Tracker</h2>
+        <p class="section-subtitle" data-i18n="tracker.subtitle">Track your cycle locally on your device. Your data
+          never leaves your phone.</p>
+        <div class="tracker-card card">
+          <form id="tracker-form">
+            <div class="form-group">
+              <label for="last-period" data-i18n="tracker.last_period_label">First day of last period:</label>
+              <input type="date" id="last-period" required>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label for="cycle-length" data-i18n="tracker.cycle_length_label">Cycle length (days):</label>
+                <input type="number" id="cycle-length" value="28" min="21" max="45" required>
+              </div>
+              <div class="form-group">
+                <label for="period-duration">Period duration (days):</label>
+                <input type="number" id="period-duration" value="5" min="1" max="10" required>
+              </div>
+            </div>
 
-    <section id="tracker" class="card-grid">
-      <article class="info-card">
-        <h2>Private Period Tracker</h2>
-        <p>Your period and symptom logs stay in your browser on your device — no account or cloud upload required. Print or save a <strong>Cycle summary to show your doctor</strong>.</p>
-        <p><a href="index.html#tracker" class="btn btn-primary">Open Period Tracker</a></p>
-      </article>
-      <article class="info-card">
-        <h2>Anonymous Q&amp;A</h2>
-        <p>Ask menstrual health questions without sharing your name or phone number.</p>
-        <p><a href="index.html#qa" class="btn btn-secondary">Ask Anonymously</a></p>
-      </article>
+            <h4 style="margin-top: 0.5rem; margin-bottom: 0.8rem; color: var(--color-crimson); font-family: var(--font-display); font-size: 1.1rem;">Health Profile (Optional)</h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="user-age">Age:</label>
+                <input type="number" id="user-age" placeholder="e.g. 24" min="10" max="80">
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label>Height (ft & in):</label>
+                <div style="display: flex; gap: 0.5rem;">
+                  <input type="number" id="user-height-ft" placeholder="ft" min="1" max="8">
+                  <input type="number" id="user-height-in" placeholder="in" min="0" max="11">
+                </div>
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="user-weight">Weight (kg):</label>
+                <input type="number" id="user-weight" placeholder="e.g. 60" min="30" max="200">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n="tracker.calculate_btn">Calculate</button>
+          </form>
+          <div id="tracker-result" class="hidden">
+            <!-- Clinical Print Header -->
+            <div class="print-clinical-header">
+              <h1 data-i18n="tracker.print_title">Maa Menstrual Health Tracker</h1>
+              <p data-i18n="tracker.print_subtitle">Generated Clinical Patient Report • Confidentially Prepared Client-Side</p>
+            </div>
+            <div class="current-status-box">
+              <h3>Today: Day <span id="current-cycle-day"></span> of your cycle</h3>
+              <div id="cycle-ring-container">
+                <svg id="cycle-ring-svg" viewBox="0 0 200 200"></svg>
+                <div id="phaseIcon"></div>
+              </div>
+              <p class="phase-name" id="current-phase-name"></p>
+              <p class="phase-insight" id="current-phase-insight"></p>
+            </div>
+
+            <div class="tracker-grid">
+              <div class="result-box">
+                <h3 data-i18n="tracker.next_period">Next Period</h3>
+                <p id="next-date" class="highlight-date"></p>
+                <p class="countdown"><span id="days-countdown"></span> <span data-i18n="tracker.days_away">days
+                    away</span></p>
+              </div>
+              <div class="result-box">
+                <h3 data-i18n="tracker.fertile_window">Estimated Fertile Window</h3>
+                <p id="fertile-dates"></p>
+              </div>
+              <div class="result-box" id="unicef-insight-box" style="display: none; grid-column: 1 / -1; background: var(--color-surface); border-left: 4px solid var(--color-primary);">
+                <h3 id="unicef-insight-title" style="color: var(--color-primary); display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;"><i data-lucide="info"></i> Health Insight (UNICEF)</h3>
+                <p id="unicef-insight-text" style="font-size: 0.95rem; margin-top: 0.5rem;"></p>
+              </div>
+            </div>
+
+            <div class="symptom-logger">
+              <h4 data-i18n="tracker.quick_log_title">Quick Log Today</h4>
+              <div class="symptom-tags">
+                <button type="button" class="tag-btn" data-symptom="cramps"><i data-lucide="droplet"></i> <span data-i18n="tracker.symptom_cramps">Cramps</span></button>
+                <button type="button" class="tag-btn" data-symptom="headache"><i data-lucide="thermometer"></i> <span data-i18n="tracker.symptom_headache">Headache</span></button>
+                <button type="button" class="tag-btn" data-symptom="bloating"><i data-lucide="wind"></i> <span data-i18n="tracker.symptom_bloating">Bloating</span></button>
+                <button type="button" class="tag-btn" data-symptom="fatigue"><i data-lucide="moon"></i> <span data-i18n="tracker.symptom_fatigue">Fatigue</span></button>
+                <button type="button" class="tag-btn" data-symptom="happy"><i data-lucide="smile"></i> <span data-i18n="tracker.symptom_happy">Happy</span></button>
+                <button type="button" class="tag-btn" data-symptom="sad"><i data-lucide="frown"></i> <span data-i18n="tracker.symptom_sad">Sad</span></button>
+              </div>
+              <div style="display: flex; gap: 0.5rem; justify-content: center; margin-top: 1rem;">
+                <button type="button" id="save-symptoms-btn" class="btn btn-primary btn-sm" style="display: flex; align-items: center; gap: 0.3rem; padding: 0.5rem 1.2rem; border-radius: 9999px;">
+                  <i data-lucide="save" style="width: 16px; height: 16px;"></i> <span data-i18n="tracker.save_symptoms">Save Symptoms</span>
+                </button>
+              </div>
+              <p class="log-msg" id="log-msg" style="margin-top: 0.5rem; min-height: 1.2rem; text-align: center; color: var(--color-crimson); font-weight: 600;"></p>
+            </div>
+
+            <!-- Smart Cycle Reminders -->
+            <div class="reminders-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="bell"></i> <span data-i18n="tracker.reminders_title">Smart Cycle Reminders</span>
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;" data-i18n="tracker.reminders_desc">
+                Receive gentle browser notifications to prepare you for your upcoming period, ovulation day, or fertile window. No background trackers, 100% private.
+              </p>
+              
+              <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <!-- Access State Control -->
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-bottom: 1rem; border-bottom: 1px dashed var(--red-100);">
+                  <div>
+                    <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminders_access_title">Notification Access</strong>
+                    <span style="font-size: 0.82rem; color: var(--color-text-muted);" id="notification-status-text" data-i18n="tracker.reminders_access_desc">Enable notifications to toggle specific reminders.</span>
+                  </div>
+                  <button type="button" id="enable-notifications-btn" class="btn btn-primary btn-sm" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="bell-ring"></i> <span data-i18n="tracker.enable_reminders_btn">Enable Reminders</span>
+                  </button>
+                </div>
+                
+                <!-- Specific Alert Toggles -->
+                <div id="reminder-options-container" style="display: none; flex-direction: column; gap: 1rem; margin-top: 0.5rem;">
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminder_period_title">Period Alert</strong>
+                      <span style="font-size: 0.82rem; color: var(--color-text-muted);" data-i18n="tracker.reminder_period_desc">Notify me 2 days before my predicted period is due.</span>
+                    </div>
+                    <label class="switch-toggle" aria-label="Toggle Period Alert Reminder">
+                      <input type="checkbox" id="reminder-period-toggle" checked>
+                      <span class="slider-round"></span>
+                    </label>
+                  </div>
+                  
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminder_ovulation_title">Ovulation Alert</strong>
+                      <span style="font-size: 0.82rem; color: var(--color-text-muted);" data-i18n="tracker.reminder_ovulation_desc">Notify me on my predicted peak ovulation day.</span>
+                    </div>
+                    <label class="switch-toggle" aria-label="Toggle Ovulation Alert Reminder">
+                      <input type="checkbox" id="reminder-ovulation-toggle" checked>
+                      <span class="slider-round"></span>
+                    </label>
+                  </div>
+                  
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <strong style="color: var(--color-obsidian); font-size: 0.95rem; display: block;" data-i18n="tracker.reminder_fertile_title">Fertile Window Alert</strong>
+                      <span style="font-size: 0.82rem; color: var(--color-text-muted);" data-i18n="tracker.reminder_fertile_desc">Notify me when my estimated fertile window begins.</span>
+                    </div>
+                    <label class="switch-toggle" aria-label="Toggle Fertile Window Alert Reminder">
+                      <input type="checkbox" id="reminder-fertile-toggle">
+                      <span class="slider-round"></span>
+                    </label>
+                  </div>
+                  
+                  <div style="margin-top: 0.5rem; display: flex; justify-content: flex-end;">
+                    <button type="button" id="test-reminder-btn" class="btn btn-ghost btn-sm" style="border: 1px solid var(--red-200); color: var(--color-crimson); font-size: 0.8rem; padding: 0.3rem 0.8rem; display: flex; align-items: center; gap: 0.3rem;">
+                      <i data-lucide="send"></i> <span data-i18n="tracker.test_notification_btn">Test Notification</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Period History Calendar & Logging -->
+            <div class="calendar-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="calendar"></i> Period History Calendar
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                Tap on any day in the calendar to view, log, or edit your period flow and spotting.
+              </p>
+
+              <!-- Calendar Header -->
+              <div class="calendar-header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                <button type="button" id="prev-month-btn" class="btn btn-ghost btn-sm" style="padding: 0.4rem 0.8rem; border: 1px solid var(--red-200);"><i data-lucide="chevron-left"></i></button>
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 0.25rem;">
+                  <h4 id="calendar-month-year" style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-obsidian); margin: 0; font-weight: 700;">Month Year</h4>
+                  <button type="button" id="today-month-btn" class="btn btn-ghost btn-xs" style="padding: 0.2rem 0.6rem; border: 1px solid var(--red-200); font-size: 0.75rem; font-weight: 600; border-radius: 4px; color: var(--color-crimson);" data-i18n="tracker.today_btn">Today</button>
+                </div>
+                <button type="button" id="next-month-btn" class="btn btn-ghost btn-sm" style="padding: 0.4rem 0.8rem; border: 1px solid var(--red-200);"><i data-lucide="chevron-right"></i></button>
+              </div>
+
+              <!-- Weekdays -->
+              <div class="calendar-weekdays" style="display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-weight: 700; font-size: 0.85rem; color: var(--color-crimson); margin-bottom: 0.5rem;">
+                <div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div>
+              </div>
+
+              <!-- Days Grid -->
+              <div id="calendar-days" class="calendar-days-grid">
+                <!-- Dynamically filled -->
+              </div>
+
+              <!-- Legend -->
+              <div class="calendar-legend" style="display: flex; flex-wrap: wrap; gap: 0.8rem; font-size: 0.8rem; padding-top: 1.2rem; border-top: 1px solid var(--red-100); margin-bottom: 1.5rem; justify-content: center;">
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #FDA4AF; border: 1px solid #E11D48; display: inline-block;"></span>
+                  <span>Light Flow</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #FB7185; border: 1px solid #E11D48; display: inline-block;"></span>
+                  <span>Medium Flow</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #E11D48; border: 1px solid #9F1239; display: inline-block;"></span>
+                  <span>Heavy Flow</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #9F1239; border: 1px solid #4C0519; display: inline-block;"></span>
+                  <span>Super Heavy</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; background: #DBEAFE; border: 2px solid #3B82F6; display: inline-block;"></span>
+                  <span>Fertile/Ovulation</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 14px; height: 14px; border-radius: 3px; border: 2px dashed #F0635A; display: inline-block; background: transparent;"></span>
+                  <span>Predicted Period</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 8px; height: 8px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                  <span>Red Spotting</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.3rem;">
+                  <span style="width: 8px; height: 8px; border-radius: 50%; background: #78350F; display: inline-block;"></span>
+                  <span>Brown Spotting</span>
+                </div>
+              </div>
+
+              <!-- Day Logging Panel (Hidden until a day is clicked) -->
+              <div id="day-log-panel" class="day-log-panel" style="background: rgba(255,255,255,0.7); border-radius: var(--radius-md); padding: 1.2rem; border: 1px solid var(--red-200); display: none;">
+                <h4 style="margin-top: 0; margin-bottom: 0.8rem; color: var(--color-obsidian); font-family: var(--font-display); font-size: 1.1rem; font-weight: 700;">
+                  Log for <span id="log-selected-date" style="color: var(--color-crimson);">Select a date</span>
+                </h4>
+                
+                <!-- Period Flow Level Selection -->
+                <div style="margin-bottom: 1rem;">
+                  <span style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--color-obsidian); margin-bottom: 0.4rem;">Period Flow:</span>
+                  <div class="flow-selector-group" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm active" data-flow="none" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200);">None</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="light" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Light</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="medium" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Medium</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="heavy" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Heavy</button>
+                    <button type="button" class="flow-btn btn btn-ghost btn-sm" data-flow="super-heavy" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #B91C1C;">Super Heavy</button>
+                  </div>
+                </div>
+
+                <!-- Spotting Section -->
+                <div style="margin-bottom: 1rem;">
+                  <span style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--color-obsidian); margin-bottom: 0.4rem;">Spotting:</span>
+                  <div class="spotting-selector-group" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <button type="button" class="spot-btn btn btn-ghost btn-sm active" data-spotting="none" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200);">None</button>
+                    <button type="button" class="spot-btn btn btn-ghost btn-sm" data-spotting="red" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #EF4444;">Red Spotting</button>
+                    <button type="button" class="spot-btn btn btn-ghost btn-sm" data-spotting="brown" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; border: 1px solid var(--red-200); color: #78350F;">Brown Spotting</button>
+                  </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div style="display: flex; gap: 0.5rem; justify-content: flex-end; margin-top: 1.2rem;">
+                  <button type="button" id="clear-day-log-btn" class="btn btn-ghost btn-sm" style="color: var(--color-crimson); border: 1px solid var(--red-200);">Clear Log</button>
+                  <button type="button" id="save-day-log-btn" class="btn btn-primary btn-sm">Save Log</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 10-Year Period & Fertility Forecast Dashboard -->
+            <div class="forecast-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="line-chart"></i> 10-Year Period &amp; Fertility Forecast Dashboard
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                Explore your projected period, fertile window, and ovulation calendars for the next 10 years.
+              </p>
+
+              <!-- Forecast Overview Stats -->
+              <div class="forecast-stats-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+                <div class="forecast-stat-card" style="background: var(--red-50); border: 1px solid var(--red-100); padding: 1rem; border-radius: var(--radius-md); text-align: center;">
+                  <span style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Projected Cycles</span>
+                  <strong id="forecast-total-cycles" style="font-size: 1.75rem; color: var(--color-crimson); display: block; margin-top: 0.2rem;">--</strong>
+                </div>
+                <div class="forecast-stat-card" style="background: var(--red-50); border: 1px solid var(--red-100); padding: 1rem; border-radius: var(--radius-md); text-align: center;">
+                  <span style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Bleeding Days</span>
+                  <strong id="forecast-total-flow-days" style="font-size: 1.75rem; color: var(--color-crimson); display: block; margin-top: 0.2rem;">--</strong>
+                </div>
+                <div class="forecast-stat-card" style="background: var(--red-50); border: 1px solid var(--red-100); padding: 1rem; border-radius: var(--radius-md); text-align: center;">
+                  <span style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Peak Ovulation Days</span>
+                  <strong id="forecast-total-ovulations" style="font-size: 1.75rem; color: var(--color-crimson); display: block; margin-top: 0.2rem;">--</strong>
+                </div>
+              </div>
+
+              <!-- Forecast Export Buttons -->
+              <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
+                <button type="button" id="export-forecast-csv" class="btn btn-secondary btn-sm" style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="file-spreadsheet"></i> Export 10-Year CSV</button>
+                <button type="button" id="export-forecast-json" class="btn btn-ghost btn-sm" style="display: flex; align-items: center; gap: 0.5rem; border: 1px solid var(--red-200);"><i data-lucide="file-json"></i> Export 10-Year JSON</button>
+              </div>
+
+              <!-- Interactive Year Selector -->
+              <div class="forecast-year-tabs-container" style="margin-bottom: 1.5rem;">
+                <span style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--color-obsidian); margin-bottom: 0.5rem;">Select Calendar Year:</span>
+                <div id="forecast-year-tabs" class="forecast-year-tabs" style="display: flex; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.5rem; -webkit-overflow-scrolling: touch;">
+                  <!-- Dynamically filled with tabs for next 10 years -->
+                </div>
+              </div>
+
+              <!-- Visual Forecast Timeline -->
+              <div class="forecast-visual-section" style="margin-bottom: 1.5rem;">
+                <h4 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--color-obsidian); margin-top: 0; margin-bottom: 0.8rem;">
+                  Yearly Timeline (<span id="forecast-selected-year" style="color: var(--color-crimson);">2026</span>)
+                </h4>
+                <div id="forecast-timeline" style="display: flex; flex-direction: column; gap: 0.6rem; max-height: 250px; overflow-y: auto; padding-right: 0.5rem; border: 1px solid var(--red-100); padding: 0.8rem; border-radius: var(--radius-md); background: #fafafa;">
+                  <!-- Dynamically filled timeline items -->
+                </div>
+              </div>
+
+
+            </div>
+
+            <!-- Cycle Insights & History Section -->
+            <div class="insights-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="bar-chart-3"></i> <span data-i18n="tracker.cycle_history_title">Cycle Length History</span>
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;" data-i18n="tracker.cycle_history_subtitle">
+                Track your menstrual cycle consistency and lengths over time.
+              </p>
+              
+              <!-- Container for dynamic SVG chart -->
+              <div id="cycle-insights-chart-container" style="position: relative; width: 100%; border: 1px solid var(--red-100); border-radius: var(--radius-md); background: white; padding: 1rem; min-height: 220px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                <!-- Filled dynamically by JavaScript -->
+              </div>
+            </div>
+
+            <!-- Symptom Correlation Dashboard Section -->
+            <div class="symptom-correlation-section card" style="margin-top: 2rem; background: var(--color-surface); text-align: left; padding: var(--space-6); border: 1px solid var(--red-200);">
+              <h3 style="font-family: var(--font-display); color: var(--color-crimson); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem;">
+                <i data-lucide="activity"></i> <span data-i18n="tracker.symptom_correlation_title">Symptom Correlation Dashboard</span>
+              </h3>
+              <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;" data-i18n="tracker.symptom_correlation_subtitle">
+                See which symptoms occur most frequently during different phases of your cycle.
+              </p>
+              
+              <!-- Container for dynamic heatmap -->
+              <div id="symptom-correlation-container" style="position: relative; width: 100%; border: 1px solid var(--red-100); border-radius: var(--radius-md); background: white; padding: 1.2rem; min-height: 250px; overflow: hidden;">
+                <!-- Filled dynamically by JavaScript -->
+              </div>
+              
+              <!-- Smart Clinical Insight Box -->
+              <div id="symptom-insights-box" class="insight-box" style="margin-top: 1.2rem; display: none; background: var(--red-50); border: 1px solid var(--red-100); border-left: 4px solid var(--color-primary); padding: 1rem; border-radius: var(--radius-md);">
+                <h4 style="font-family: var(--font-display); color: var(--color-crimson); margin: 0 0 0.4rem 0; font-size: 1.05rem; display: flex; align-items: center; gap: 0.4rem;">
+                  <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Dynamic Symptom Analysis
+                </h4>
+                <p id="symptom-insights-text" style="font-size: 0.9rem; color: var(--color-obsidian); margin: 0; line-height: 1.4;"></p>
+              </div>
+            </div>
+
+
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem; justify-content: center; flex-wrap: wrap;">
+              <button type="button" id="reset-tracker" class="btn btn-ghost btn-sm" data-i18n="tracker.reset_btn">Reset Data</button>
+              <button id="import-tracker" class="btn btn-ghost btn-sm" style="display: flex; align-items: center; gap: 0.5rem; border: 1px solid var(--red-200); color: var(--color-crimson);"><i data-lucide="upload"></i> <span data-i18n="tracker.import_btn">Import Data</span></button>
+              <input type="file" id="import-file-input" style="display: none;" accept=".json">
+              <button id="export-tracker" class="btn btn-secondary btn-sm" style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="download"></i> <span data-i18n="tracker.export_btn">Export Data</span></button>
+              <button id="generate-report-btn" class="btn btn-primary btn-sm" style="display: flex; align-items: center; gap: 0.5rem; background: var(--color-crimson); color: white;"><i data-lucide="printer"></i> <span data-i18n="tracker.generate_report_btn">Generate Doctor Report</span></button>
+            </div>
+
+            <!-- Clinical Print-Only Laboratory-Style Report -->
+            <div id="clinical-report-print-area" class="print-only">
+              <div class="report-header">
+                <div class="logo-area">
+                  <h1 data-i18n="tracker.clinical_report_title">Cycle summary to show your doctor</h1>
+                  <span class="confidential-badge" data-i18n="tracker.confidential_badge">Patient Confidential</span>
+                </div>
+                <p class="subtitle" data-i18n="tracker.clinical_report_subtitle">Prepared confidentially on device for medical consultation</p>
+              </div>
+
+              <div class="report-section patient-info-section">
+                <h2 data-i18n="tracker.patient_info">Patient Information</h2>
+                <div class="report-grid-3">
+                  <div><strong><span data-i18n="tracker.age">Age</span>:</strong> <span id="print-patient-age">--</span></div>
+                  <div><strong><span data-i18n="tracker.height">Height</span>:</strong> <span id="print-patient-height">--</span></div>
+                  <div><strong><span data-i18n="tracker.weight">Weight</span>:</strong> <span id="print-patient-weight">--</span></div>
+                </div>
+                <div class="report-grid-3" style="margin-top: 0.5rem;">
+                  <div><strong><span data-i18n="tracker.bmi">Calculated BMI</span>:</strong> <span id="print-patient-bmi">--</span></div>
+                  <div><strong><span data-i18n="tracker.generated_on">Generated On</span>:</strong> <span id="print-report-date">--</span></div>
+                  <div>&nbsp;</div>
+                </div>
+              </div>
+
+              <div class="report-section stats-section">
+                <h2 data-i18n="tracker.cycle_stats">Cycle Baseline Statistics</h2>
+                <div class="report-grid-3">
+                  <div>
+                    <span class="stat-label" data-i18n="tracker.avg_cycle_len">Average Cycle Length</span>
+                    <strong class="stat-val" id="print-avg-cycle-len">--</strong>
+                  </div>
+                  <div>
+                    <span class="stat-label" data-i18n="tracker.avg_flow_len">Average Period Flow</span>
+                    <strong class="stat-val" id="print-avg-flow-len">--</strong>
+                  </div>
+                  <div>
+                    <span class="stat-label" data-i18n="tracker.cycle_regularity">Cycle Regularity Score</span>
+                    <strong class="stat-val" id="print-cycle-regularity">--</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="report-section heatmap-section">
+                <h2 data-i18n="tracker.symptom_frequency_distribution">Symptom Phase Frequency Distribution</h2>
+                <p class="section-desc" data-i18n="tracker.heatmap_print_desc">Shows symptom distribution across menstrual cycle phases (normalized percentage within each symptom category).</p>
+                <div id="print-symptom-table-container">
+                  <!-- Generated dynamically in JS as a clean B&W table -->
+                </div>
+              </div>
+
+              <div class="report-section history-section">
+                <h2 data-i18n="tracker.last_six_cycles">Cycle Duration History</h2>
+                <div id="print-history-table-container">
+                  <!-- Generated dynamically in JS -->
+                </div>
+              </div>
+
+              <div class="report-section forecast-section-print">
+                <h2 data-i18n="tracker.three_month_forecast">Three-Month Clinical Forecast</h2>
+                <div id="print-forecast-table-container">
+                  <!-- Generated dynamically in JS -->
+                </div>
+              </div>
+
+              <div class="print-footer">
+                <p data-i18n="tracker.print_footer_note">Maa Menstrual Health Tracker is a client-side health tool. All data remains strictly local and private. Sharing this report with your healthcare provider can assist in clinical consultations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
-
+    <section id="qa" class="section fade-in-up reveal">
+      <div class="container">
+        <h2 class="section-title" data-i18n="qa.title">Anonymous Q&amp;A</h2>
+        <p class="section-subtitle" data-i18n="qa.subtitle">Ask anything safely. No login required.</p>
+        <div class="qa-filter-container" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem auto 1.5rem auto; justify-content: center; max-width: 600px;">
+          <button type="button" class="qa-filter-pill active" data-category="all" data-i18n="qa.filter_all">All</button>
+          <button type="button" class="qa-filter-pill" data-category="General" data-i18n="qa.filter_general">General</button>
+          <button type="button" class="qa-filter-pill" data-category="Hygiene" data-i18n="qa.filter_hygiene">Hygiene</button>
+          <button type="button" class="qa-filter-pill" data-category="Health" data-i18n="qa.filter_health">Health</button>
+          <button type="button" class="qa-filter-pill" data-category="Nutrition" data-i18n="qa.filter_nutrition">Nutrition</button>
+          <button type="button" class="qa-filter-pill" data-category="User" data-i18n="qa.filter_user">My Submissions</button>
+        </div>
+        <form id="qa-form" class="qa-form card">
+          <textarea id="qa-input" rows="4" placeholder="Type your question here..." required
+            data-i18n-placeholder="qa.placeholder"></textarea>
+          <div class="qa-controls">
+            <select id="qa-category" required>
+              <option value="General">General</option>
+              <option value="Hygiene">Hygiene</option>
+              <option value="Health">Health</option>
+              <option value="Nutrition">Nutrition</option>
+              <option value="Emotional">Emotional</option>
+            </select>
+            <button type="submit" class="btn btn-secondary" data-i18n="qa.submit_btn">Submit Anonymously</button>
+            <button type="button" id="qa-clear-btn" class="btn btn-ghost"
+              style="margin-left: 0.5rem; padding: 0.5rem 1rem; border: 1px solid var(--red-200); color: var(--color-crimson); font-weight: 600;">Clear
+              Data</button>
+          </div>
+        </form>
+        <div id="qa-list" class="qa-list"></div>
+      </div>
+    </section>
     <section id="help-now">
       <h2>Help Now (Helplines)</h2>
       <div class="helpline-box">
@@ -53,5 +504,6 @@
   </main>
   <footer id="site-footer"></footer>
   <script src="components.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
