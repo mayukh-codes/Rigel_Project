@@ -1,4 +1,11 @@
 /* Shared Page Components — Maa by Rigel Foundation */
+/* Ensure copied sections are never stuck at opacity: 0 */
+.reveal,
+.fade-in-up {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
 .page-hero {
   padding: 2rem 0 1.5rem;
   border-bottom: 1px solid var(--color-border);
