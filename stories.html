@@ -8,13 +8,15 @@
   <meta name="theme-color" content="#B5452F">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-  <meta property="og:title" content="Stories — Maa by Rigel">
+  <meta property="og:title" content="Stories: Community Voices &amp; Share Your Story — Maa by Rigel">
   <meta property="og:description" content="Community stories with consent and moderation, Voices from the street, and share your story.">
   <meta property="og:image" content="https://maa.rigelfoundation.org.in/media/og-cover.png">
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tokens.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=32">
   <link rel="stylesheet" href="layout.css?v=1">
   <link rel="stylesheet" href="pages.css?v=1">
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 </head>
 <body>
   <header id="site-header"></header>
@@ -23,26 +25,48 @@
       <h1>Stories &amp; Community Voices</h1>
       <p>Real experiences shared with consent. Published stories use first name only or &ldquo;Anonymous&rdquo; by default and are moderated before appearing.</p>
     </section>
+    <section id="street-voices" class="section bg-soft fade-in-up">
+      <div class="container">
+        <h2 class="section-title text-center">Voices from the Street</h2>
+        <p class="section-subtitle text-center">Real people. Real messages. Real change.</p>
 
-    <section id="community-stories" class="card-grid">
-      <article class="info-card">
-        <h2>Community Stories</h2>
-        <p>Read lived experiences from women, girls, and all people who menstruate across India.</p>
-        <p><a href="index.html#community" class="btn btn-secondary">View Published Stories</a></p>
-      </article>
-      <article class="info-card">
-        <h2>Voices from the Street</h2>
-        <p>Our poster and community awareness campaign bringing menstrual health conversations into public spaces.</p>
-        <p><a href="index.html#voices" class="btn btn-secondary">Explore Campaign</a></p>
-      </article>
-      <article class="info-card">
-        <h2>Share Your Story</h2>
-        <p>Email your video or story to <a href="mailto:maa@rigelfoundation.org.in">maa@rigelfoundation.org.in</a> or submit via our story form.</p>
-        <p><a href="index.html#community" class="btn btn-primary">Share Your Story</a></p>
-      </article>
+        <div class="street-grid">
+          <div class="street-card">
+            <img src="media/BOARD1.JPG" loading="lazy" alt="Make fun of blood stains...">
+          </div>
+          <div class="street-card">
+            <img src="media/BOARD2.JPG" loading="lazy" alt="Empower girls with knowledge...">
+          </div>
+          <div class="street-card">
+            <img src="media/BOARD3.JPG" loading="lazy" alt="End Period Poverty">
+          </div>
+          <div class="street-card">
+            <img src="media/BOARD4.JPG" loading="lazy" alt="Pure Ambubachi Impure periods">
+          </div>
+        </div>
+      </div>
     </section>
+<section id="community" class="section bg-soft fade-in-up">
+    <div class="container text-center">
+      <h2 class="section-title text-center">Community Stories</h2>
+      <p class="section-subtitle text-center">A safe space to share your experiences, struggles, and triumphs. Swipe through stories from our community.</p>
+      
+      <!-- Horizontal Scrolling Container -->
+      <div id="stories-row" style="display: flex; overflow-x: auto; gap: 1.5rem; padding-bottom: 2rem; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--color-primary-light) transparent;">
+        <!-- Loading State -->
+        <div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed var(--color-border); color: var(--color-text-muted);">
+          Loading stories...
+        </div>
+      </div>
+      
+      <button class="btn btn-primary mt-8" onclick="document.getElementById('submitModal').classList.add('active')" style="border-radius: 999px; padding: 1rem 2rem; font-weight: 600; box-shadow: 0 4px 15px rgba(225, 29, 72, 0.2);">
+        Share Your Story
+      </button>
+    </div>
+  </section>
   </main>
   <footer id="site-footer"></footer>
   <script src="components.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
