@@ -112,7 +112,7 @@
       display: none;
     }
   </style>
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="vendor/lucide.min.js"></script>
 </head>
 
 <body>
@@ -234,7 +234,22 @@
         document.getElementById('blog-image').src = blog.image;
         document.getElementById('blog-image').alt = blog.title;
         document.getElementById('blog-title').textContent = blog.title;
-        document.getElementById('blog-content').innerHTML = blog.content;
+        const sanitizeHtml = (html) => {
+          const tpl = document.createElement('template');
+          tpl.innerHTML = String(html || '');
+          tpl.content.querySelectorAll('script,iframe,object,embed,style,link').forEach(el => el.remove());
+          tpl.content.querySelectorAll('*').forEach(el => {
+            for (const attr of Array.from(el.attributes)) {
+              const name = attr.name.toLowerCase();
+              const val = attr.value.trim().toLowerCase();
+              if (name.startsWith('on') || ((name === 'href' || name === 'src') && val.startsWith('javascript:'))) {
+                el.removeAttribute(attr.name);
+              }
+            }
+          });
+          return tpl.innerHTML;
+        };
+        document.getElementById('blog-content').innerHTML = sanitizeHtml(blog.content);
 
         loadingDiv.style.display = 'none';
         containerDiv.style.display = 'block';

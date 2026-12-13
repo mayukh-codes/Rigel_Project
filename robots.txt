@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /data/
+Disallow: /logs/
+
+Sitemap: https://maa.rigelfoundation.org.in/sitemap.xml
