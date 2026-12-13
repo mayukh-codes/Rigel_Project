@@ -82,11 +82,32 @@ const LangModule = (() => {
       welcomeSelector.value = currentLang;
     }
 
-    // Non-blocking language selector: keep welcome modal hidden on initial load
-    const modal = document.getElementById('welcome-lang-modal');
-    if (modal) {
-      modal.classList.add('hidden');
-      document.body.style.overflow = '';
+    // Slim dismissible language bar; default from navigator.language if not yet chosen
+    const langBar = document.getElementById('welcome-lang-bar');
+    const langBtn = document.getElementById('welcome-lang-btn');
+    const langDismiss = document.getElementById('welcome-lang-dismiss');
+    if (!localStorage.getItem('maa_lang') && navigator.language && mainSelector) {
+      const navLang = navigator.language.split('-')[0].toLowerCase();
+      if ([...mainSelector.options].some(o => o.value === navLang)) {
+        currentLang = navLang;
+        if (welcomeSelector) welcomeSelector.value = navLang;
+      }
+    }
+    if (langBar && !localStorage.getItem('maa_lang_selected')) {
+      langBar.classList.remove('hidden');
+    }
+    if (langBtn && welcomeSelector) {
+      langBtn.addEventListener('click', () => {
+        setLanguage(welcomeSelector.value);
+        localStorage.setItem('maa_lang_selected', 'true');
+        if (langBar) langBar.classList.add('hidden');
+      });
+    }
+    if (langDismiss) {
+      langDismiss.addEventListener('click', () => {
+        localStorage.setItem('maa_lang_selected', 'true');
+        if (langBar) langBar.classList.add('hidden');
+      });
     }
 
     if (mainSelector) mainSelector.value = currentLang;
@@ -4229,7 +4250,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Strip double quotes, single quotes, and smart quotes from the start and end of all strings
     strings = strings.map(s => s.replace(/^["'“‟”«»]+|["'“‟”«»]+$/g, '').trim());
 
-    typedInstance = new Typed('#hero-headline', {
+    if (false) typedInstance = new Typed('#hero-headline', {
       strings: strings,
       typeSpeed: 45,
       backSpeed: 25,
@@ -4336,7 +4357,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- 3D Card Tilt ---
   const init3DTilt = () => {
-    if (typeof VanillaTilt !== 'undefined') {
+    if (false && typeof VanillaTilt !== 'undefined') {
       const cards = document.querySelectorAll('.learn-card, .disorder-card, .scheme-card, .scheme-card-rich, .glassmorphism-card');
       VanillaTilt.init(cards, {
         max: 4,
