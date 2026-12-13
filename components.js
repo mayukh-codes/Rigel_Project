@@ -54,6 +54,32 @@
     </div>
   `;
 
+  const ANCHOR_REDIRECTS = {
+    '#disorders': 'learn.html#disorders',
+    '#myths': 'learn.html#myths',
+    '#insights-pdf': 'learn.html#insights-pdf',
+    '#tracker': 'tools.html#tracker',
+    '#qa': 'tools.html#qa',
+    '#schemes': 'resources.html#schemes',
+    '#teacher-corner': 'resources.html#teacher-corner',
+    '#hygiene-kit': 'resources.html#hygiene-kit',
+    '#impact': 'about.html#impact',
+    '#timeline': 'about.html#timeline',
+    '#about-rigel': 'about.html#about-rigel',
+    '#team': 'about.html#team',
+    '#street-voices': 'stories.html#street-voices',
+    '#community': 'stories.html#community',
+    '#join': 'get-involved.html#join'
+  };
+
+  if (window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || window.location.pathname === '') {
+    const target = ANCHOR_REDIRECTS[window.location.hash];
+    if (target) {
+      window.location.replace(target);
+      return;
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const header = document.getElementById('site-header');
     if (header) {
