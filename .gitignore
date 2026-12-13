@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment & secrets
+.env
+
+# Runtime user data & logs
+data/stories.json
+data/failed_queries.json
+data/form_submissions.json
+data/rate_limits.json
+data/login_attempts.json
+data/*.lock
+data/*.tmp.*
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

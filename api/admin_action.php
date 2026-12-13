@@ -1,39 +1,46 @@
 <?php
-header('Content-Type: application/json; charset=utf-8');
-header('Cache-Control: no-store');
+declare(strict_types=1);
 
-if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    http_response_code(405);
-    echo json_encode(['error' => 'Method not allowed']);
-    exit;
-}
+require_once __DIR__ . '/_auth.php';
+maa_require_method('POST');
+maa_require_admin();
+maa_verify_csrf();
 
-$body = json_decode(file_get_contents('php://input'), true) ?: [];
+$body = maa_read_json_body(4096);
 $id = $body['id'] ?? null;
 $action = $body['action'] ?? null;
 
 if ($id === null || !in_array($action, ['approve', 'reject', 'delete'], true)) {
-    http_response_code(400);
-    echo json_encode(['error' => 'Invalid id or action']);
-    exit;
+    maa_json_response(400, ['error' => 'Invalid id or action']);
 }
 
-$file = __DIR__ . '/../data/stories.json';
-$stories = file_exists($file) ? (json_decode(file_get_contents($file), true) ?: []) : [];
-
-if ($action === 'approve') {
-    foreach ($stories as &$s) {
-        if ((string)($s['id'] ?? '') === (string)$id) {
-            $s['status'] = 'approved';
-            break;
+$found = maa_with_json_file('stories.json', function ($stories) use ($id, $action) {
+    $matched = false;
+    if ($action === 'approve') {
+        foreach ($stories as &$s) {
+            if ((string)($s['id'] ?? '') === (string)$id) {
+                $s['status'] = 'approved';
+                $matched = true;
+                break;
+            }
         }
+        unset($s);
+    } else {
+        $filtered = [];
+        foreach ($stories as $s) {
+            if ((string)($s['id'] ?? '') === (string)$id) {
+                $matched = true;
+                continue;
+            }
+            $filtered[] = $s;
+        }
+        $stories = $filtered;
     }
-    unset($s);
-} else {
-    $stories = array_values(array_filter($stories, function ($s) use ($id) {
-        return (string)($s['id'] ?? '') !== (string)$id;
-    }));
+    return ['data' => $stories, 'return' => $matched];
+}, []);
+
+if (!$found) {
+    maa_json_response(404, ['error' => 'Story not found']);
 }
 
-file_put_contents($file, json_encode($stories, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE), LOCK_EX);
-echo json_encode(['success' => true]);
+maa_json_response(200, ['success' => true]);
