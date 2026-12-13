@@ -315,6 +315,11 @@
       if(tabId === 'approved' && window.loadApprovedStories) window.loadApprovedStories();
     }
 
+    let adminCsrfToken = '';
+    const escHtml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[c]));
+
     async function checkLogin() {
       const pwd = document.getElementById('login-input').value;
       const errEl = document.getElementById('login-error');
@@ -327,6 +332,7 @@
         });
         const data = await res.json();
         if (res.ok && data.authenticated) {
+          adminCsrfToken = data.csrfToken || '';
           document.getElementById('login-overlay').style.display = 'none';
           document.getElementById('logout-btn').style.display = 'inline-block';
           document.getElementById('login-input').value = '';
@@ -344,6 +350,7 @@
 
     async function logoutAdmin() {
       await fetch('api/admin_logout.php', { method: 'POST' });
+      adminCsrfToken = '';
       document.getElementById('login-overlay').style.display = 'flex';
       document.getElementById('logout-btn').style.display = 'none';
     }
@@ -383,31 +390,39 @@
         return;
       }
 
-      container.innerHTML = logs.map(log => {
+      container.innerHTML = logs.map((log, idx) => {
         const date = new Date(log.timestamp).toLocaleString();
         const badgeClass = log.reason === 'downvote' ? 'downvote' : 'fallback';
         const badgeText = log.reason === 'downvote' ? 'User Disliked' : 'No Answer';
-        const safeText = String(log.text || '').replace(/</g, '&lt;').replace(/>/g, '&gt;');
         return `
           <div class="card">
             <div class="details">
-              <p class="text-title">"${safeText}"</p>
+              <p class="text-title">"${escHtml(log.text)}"</p>
               <div class="meta">
                 <span class="badge ${badgeClass}">${badgeText}</span>
-                <span>Logged at: ${date}</span>
+                <span>Logged at: ${escHtml(date)}</span>
               </div>
             </div>
             <div class="btn-group">
-              <button class="btn btn-outline" onclick="copyToClipboard('${String(log.text || '').replace(/'/g, "\\'")}')">Copy</button>
+              <button type="button" class="btn btn-outline copy-log-btn" data-idx="${idx}">Copy</button>
             </div>
           </div>
         `;
       }).join('');
+      container.querySelectorAll('.copy-log-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = logs[Number(btn.dataset.idx)];
+          if (item) window.copyToClipboard(String(item.text || ''));
+        });
+      });
     }
 
     document.getElementById('clear-btn').addEventListener('click', async () => {
       if(confirm("Are you sure you want to clear all logged queries?")) {
-        await fetch('api/admin_clear_queries.php', { method: 'POST' });
+        await fetch('api/admin_clear_queries.php', {
+          method: 'POST',
+          headers: { 'X-CSRF-Token': adminCsrfToken }
+        });
         loadLogs();
       }
     });
@@ -437,20 +452,23 @@
           return `
             <div class="card">
               <div class="details">
-                <p class="text-title">"${story.text}"</p>
+                <p class="text-title">"${escHtml(story.text)}"</p>
                 <div class="meta">
                   <span class="badge pending">Pending</span>
-                  <span>By: <strong>${story.name}</strong></span>
-                  <span>Submitted: ${date}</span>
+                  <span>By: <strong>${escHtml(story.name)}</strong></span>
+                  <span>Submitted: ${escHtml(date)}</span>
                 </div>
               </div>
               <div class="btn-group">
-                <button class="btn btn-success" onclick="window.reviewStory('${story.id}', 'approve')">Approve</button>
-                <button class="btn btn-danger" onclick="window.reviewStory('${story.id}', 'reject')">Reject</button>
+                <button type="button" class="btn btn-success story-action-btn" data-id="${escHtml(story.id)}" data-action="approve">Approve</button>
+                <button type="button" class="btn btn-danger story-action-btn" data-id="${escHtml(story.id)}" data-action="reject">Reject</button>
               </div>
             </div>
           `;
         }).join('');
+        container.querySelectorAll('.story-action-btn').forEach(btn => {
+          btn.addEventListener('click', () => window.reviewStory(btn.dataset.id, btn.dataset.action));
+        });
       } catch (err) {
         console.error(err);
         container.innerHTML = `<div class="empty-state"><h3>Failed to load from backend.</h3></div>`;
@@ -478,19 +496,22 @@
           return `
             <div class="card">
               <div class="details">
-                <p class="text-title">"${story.text}"</p>
+                <p class="text-title">"${escHtml(story.text)}"</p>
                 <div class="meta">
                   <span class="badge approved">Approved</span>
-                  <span>By: <strong>${story.name}</strong></span>
-                  <span>Added: ${date}</span>
+                  <span>By: <strong>${escHtml(story.name)}</strong></span>
+                  <span>Added: ${escHtml(date)}</span>
                 </div>
               </div>
               <div class="btn-group">
-                <button class="btn btn-danger" onclick="window.deleteStory('${story.id}')">Remove</button>
+                <button type="button" class="btn btn-danger story-delete-btn" data-id="${escHtml(story.id)}">Remove</button>
               </div>
             </div>
           `;
         }).join('');
+        container.querySelectorAll('.story-delete-btn').forEach(btn => {
+          btn.addEventListener('click', () => window.deleteStory(btn.dataset.id));
+        });
       } catch (err) {
         console.error(err);
         container.innerHTML = `<div class="empty-state"><h3>Failed to load from backend.</h3></div>`;
@@ -501,7 +522,7 @@
       try {
         const response = await fetch('api/admin_action.php', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': adminCsrfToken },
           body: JSON.stringify({ id, action })
         });
         if (!response.ok) throw new Error('Network error');
@@ -517,7 +538,7 @@
       try {
         const response = await fetch('api/admin_action.php', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': adminCsrfToken },
           body: JSON.stringify({ id, action: 'delete' })
         });
         if (!response.ok) throw new Error('Network error');
@@ -542,7 +563,7 @@
       try {
         const response = await fetch('api/admin_add_approved.php', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': adminCsrfToken },
           body: JSON.stringify(newStory)
         });
         if (!response.ok) throw new Error('Network error');
@@ -565,6 +586,7 @@
         const res = await fetch('api/admin_session.php');
         const data = await res.json();
         if (data.authenticated) {
+          adminCsrfToken = data.csrfToken || '';
           document.getElementById('login-overlay').style.display = 'none';
           document.getElementById('logout-btn').style.display = 'inline-block';
           window.loadPendingStories();
