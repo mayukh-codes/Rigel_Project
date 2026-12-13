@@ -1,14 +1,10 @@
 <?php
-header('Content-Type: application/json; charset=utf-8');
-header('Cache-Control: no-store');
+declare(strict_types=1);
 
-$file = __DIR__ . '/../data/stories.json';
-if (!file_exists($file)) {
-    echo json_encode([]);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+maa_require_method('GET');
 
-$stories = json_decode(file_get_contents($file), true) ?: [];
+$stories = maa_read_json_file('stories.json', []);
 $approved = [];
 foreach ($stories as $s) {
     if (($s['status'] ?? 'approved') === 'approved') {
@@ -21,4 +17,4 @@ foreach ($stories as $s) {
     }
 }
 
-echo json_encode($approved, JSON_UNESCAPED_UNICODE);
+maa_json_response(200, $approved);
