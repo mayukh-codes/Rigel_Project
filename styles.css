@@ -3,7 +3,7 @@
 
 :root {
   /* Brighter, friendlier colors for children */
-  --color-crimson: #FF4757;
+  --color-crimson: var(--color-brick);
   /* Watermelon/Cherry Red - very warm and catchy */
   --color-sand: #FFA07A;
   /* Soft Salmon/Peach */
@@ -16,7 +16,7 @@
 
   /* Map old red variables to new playful theme */
   --red-900: #2D3436;
-  --red-800: #FF4757;
+  --red-800: var(--color-brick);
   --red-700: #FF6B81;
   --red-600: #FFA07A;
   --red-500: #FFA07A;
@@ -36,12 +36,12 @@
   --color-text: var(--color-obsidian);
   --color-text-muted: #636E72;
   --color-border: #FFEAE6;
-  --color-success: #2ED573;
-  --color-secondary: #1E90FF;
+  --color-success: var(--color-teal);
+  --color-secondary: var(--color-teal);
   /* Friendly Blue */
 
   --gradient-hero: linear-gradient(135deg, #FFF0F0 0%, #FFE4E6 100%);
-  --gradient-primary: linear-gradient(135deg, #FF4757, #FF6B81);
+  --gradient-primary: linear-gradient(135deg, var(--color-brick), #FF6B81);
   --gradient-dark: linear-gradient(135deg, #2D3436, #636E72);
   --gradient-card: linear-gradient(145deg, #ffffff, #FFF9F9);
 
@@ -354,7 +354,7 @@ h3 {
 /* Gradient Text Utility */
 .text-gradient,
 .section-title {
-  background: linear-gradient(135deg, #FF4757 0%, #e11d48 50%, #9f1239 100%);
+  background: linear-gradient(135deg, var(--color-brick) 0%, #e11d48 50%, #9f1239 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -596,7 +596,7 @@ h3 {
 
 #mobile-menu a:hover,
 #mobile-menu a.active {
-  color: #FF4757 !important;
+  color: var(--color-brick) !important;
 }
 
 /* ===== 08. Hero ===== */
@@ -4103,13 +4103,13 @@ h3 {
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   border: 2px solid rgba(255, 71, 87, 0.45);
   background: rgba(255, 255, 255, 0.95);
-  color: #FF4757 !important; /* Extremely visible high-contrast crimson text */
+  color: var(--color-brick) !important; /* Extremely visible high-contrast crimson text */
 }
 
 .btn-secondary:hover {
   transform: translateY(-4px) scale(1.03);
-  border-color: #FF4757;
-  background: #FF4757 !important;
+  border-color: var(--color-brick);
+  background: var(--color-brick) !important;
   color: #ffffff !important; /* High contrast inverted white text on hover */
   box-shadow: 0 12px 30px rgba(255, 71, 87, 0.25);
 }
@@ -4120,7 +4120,7 @@ h3 {
 
 .btn-ghost:hover {
   background: rgba(255, 71, 87, 0.05);
-  color: #FF4757 !important;
+  color: var(--color-brick) !important;
   transform: translateY(-1px);
 }
 
@@ -4129,7 +4129,7 @@ h3 {
   font-family: 'Outfit', sans-serif !important;
   font-weight: 800 !important;
   letter-spacing: -0.02em;
-  background: linear-gradient(135deg, #FF4757 0%, #e11d48 50%, #9f1239 100%);
+  background: linear-gradient(135deg, var(--color-brick) 0%, #e11d48 50%, #9f1239 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -4171,7 +4171,7 @@ h3 {
   transform: translateX(-50%) scaleX(0);
   width: 80px;
   height: 4px;
-  background: linear-gradient(90deg, #FF4757, #FFA07A);
+  background: linear-gradient(90deg, var(--color-brick), #FFA07A);
   border-radius: 2px;
   transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s;
   transform-origin: center;
@@ -4197,7 +4197,7 @@ h3 {
   padding: 0.5rem 1.25rem;
   font-size: 0.9rem;
   font-weight: 700;
-  color: #FF4757;
+  color: var(--color-brick);
   letter-spacing: 0.05em;
   text-transform: uppercase;
   box-shadow: 0 4px 15px rgba(255, 71, 87, 0.06);
@@ -4245,7 +4245,7 @@ h3 {
     left: 0;
     width: 0;
     height: 2px;
-    background: #FF4757;
+    background: var(--color-brick);
     transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
@@ -4254,7 +4254,7 @@ h3 {
   }
 
   #desktop-nav a:hover, #desktop-nav a.active {
-    color: #FF4757 !important;
+    color: var(--color-brick) !important;
   }
 }
 
@@ -4264,14 +4264,14 @@ h3 {
 }
 
 .tag-btn.active {
-  background: linear-gradient(135deg, #FF4757, #ff6b81) !important;
+  background: linear-gradient(135deg, var(--color-brick), #ff6b81) !important;
   color: white !important;
   box-shadow: 0 8px 20px rgba(255, 71, 87, 0.3) !important;
   transform: scale(1.05);
 }
 
 #save-symptoms-btn {
-  background: linear-gradient(135deg, #FF4757, #ff6b81);
+  background: linear-gradient(135deg, var(--color-brick), #ff6b81);
   color: white;
   border: none;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -4295,7 +4295,7 @@ h3 {
   left: 0;
   width: 100%;
   height: 4px;
-  background: linear-gradient(90deg, #FF4757, #FFA07A, #1E90FF, #FF4757);
+  background: linear-gradient(90deg, var(--color-brick), #FFA07A, var(--color-teal), var(--color-brick));
   background-size: 300% auto;
   animation: gradientShift 6s linear infinite;
 }
@@ -4306,7 +4306,7 @@ h3 {
   top: 0;
   left: 0;
   height: 4px;
-  background: linear-gradient(90deg, #FF4757, #FFA07A, #FF4757);
+  background: linear-gradient(90deg, var(--color-brick), #FFA07A, var(--color-brick));
   background-size: 200% auto;
   animation: gradientShift 4s linear infinite;
   z-index: 9999;
@@ -4323,7 +4323,7 @@ h3 {
 }
 
 .disorder-card {
-  border-left: 6px solid #FF4757 !important;
+  border-left: 6px solid var(--color-brick) !important;
 }
 
 .learn-card:hover, .disorder-card:hover, .scheme-card:hover, .scheme-card-rich:hover, .glassmorphism-card:hover {
@@ -4481,7 +4481,7 @@ h3 {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #FF4757, #e11d48);
+  background: linear-gradient(135deg, var(--color-brick), #e11d48);
   border: none;
   box-shadow: 0 8px 25px rgba(255, 71, 87, 0.4);
   cursor: pointer;
@@ -4523,7 +4523,7 @@ h3 {
 }
 
 .chatbot-header {
-  background: linear-gradient(135deg, #FF4757, #e11d48);
+  background: linear-gradient(135deg, var(--color-brick), #e11d48);
   color: white;
   padding: 1rem;
   display: flex;
@@ -4582,7 +4582,7 @@ h3 {
 
 .user-message {
   align-self: flex-end;
-  background: linear-gradient(135deg, #FF4757, #ff6b81);
+  background: linear-gradient(135deg, var(--color-brick), #ff6b81);
   color: white;
   border-bottom-right-radius: 4px;
   box-shadow: 0 2px 10px rgba(255, 71, 87, 0.2);
@@ -4607,7 +4607,7 @@ h3 {
 }
 
 .chatbot-input-area input:focus {
-  border-color: #FF4757;
+  border-color: var(--color-brick);
 }
 
 .chatbot-input-area button {
@@ -4620,3 +4620,31 @@ h3 {
   justify-content: center;
 }
 
+
+/* Phase 2 Design System Overrides */
+body {
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+}
+h1, h2, h3, .section-title {
+  font-family: var(--font-heading);
+  color: var(--color-plum);
+}
+h1 { font-size: var(--text-h1); }
+h2, .section-title { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+p, .section-subtitle { max-width: var(--measure); }
+.btn-primary {
+  background-color: var(--color-brick);
+  border-color: var(--color-brick);
+  color: #ffffff;
+}
+.btn-primary:hover {
+  background-color: var(--color-brick-dark);
+}
+.btn-secondary {
+  border-color: var(--color-teal);
+  color: var(--color-teal-text);
+}
