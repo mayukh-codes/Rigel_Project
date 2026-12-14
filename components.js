@@ -50,7 +50,9 @@
     </div>
     <div class="site-footer__legal">
       <p>Information only, not medical advice. See a doctor or ASHA worker if you have symptoms or concerns.</p>
-      <p>Rigel Foundation · Reg: [REG_NO] · 12A: [REG_NO_12A] · 80G: [REG_NO_80G] · NGO Darpan: [DARPAN_ID]</p>
+      <p><strong>Rigel Foundation</strong> ([LEGAL_FORM]) · Reg: [REG_NO] · 12A: [REG_NO_12A] · 80G: [REG_NO_80G] · NGO Darpan: [DARPAN_ID] · CSR-1: [CSR1_NO] · FCRA: [FCRA_IF_HELD]</p>
+      <p>Address: [ORG_ADDRESS] · Phone: [ORG_PHONE] · General: <a href="mailto:maa@rigelfoundation.org.in">maa@rigelfoundation.org.in</a> · Privacy/Data: [DATA_EMAIL] · Safeguarding: [SAFEGUARDING_EMAIL]</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="safeguarding.html">Child Safeguarding Policy</a> · <a href="about.html#registrations">Reports &amp; Registrations</a></p>
     </div>
   `;
 
