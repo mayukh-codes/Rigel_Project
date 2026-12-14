@@ -83,3 +83,16 @@
   padding: 1.25rem;
   margin: 1.5rem 0;
 }
+
+/* Form inputs & selects: white/cream background with plum text */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+input[type="tel"],
+select,
+textarea {
+  background-color: var(--color-surface);
+  color: var(--color-plum);
+  border: 1px solid var(--color-border);
+}
