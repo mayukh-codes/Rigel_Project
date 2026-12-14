@@ -50,9 +50,37 @@
     </div>
     <div class="site-footer__legal">
       <p>Information only, not medical advice. See a doctor or ASHA worker if you have symptoms or concerns.</p>
-      <p>Rigel Foundation · Reg: [REG_NO] · 12A: [REG_NO_12A] · 80G: [REG_NO_80G] · NGO Darpan: [DARPAN_ID]</p>
+      <p><strong>Rigel Foundation</strong> ([LEGAL_FORM]) · Reg: [REG_NO] · 12A: [REG_NO_12A] · 80G: [REG_NO_80G] · NGO Darpan: [DARPAN_ID] · CSR-1: [CSR1_NO] · FCRA: [FCRA_IF_HELD]</p>
+      <p>Address: [ORG_ADDRESS] · Phone: [ORG_PHONE] · General: <a href="mailto:maa@rigelfoundation.org.in">maa@rigelfoundation.org.in</a> · Privacy/Data: [DATA_EMAIL] · Safeguarding: [SAFEGUARDING_EMAIL]</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="safeguarding.html">Child Safeguarding Policy</a> · <a href="about.html#registrations">Reports &amp; Registrations</a></p>
     </div>
   `;
+
+  const ANCHOR_REDIRECTS = {
+    '#disorders': 'learn.html#disorders',
+    '#myths': 'learn.html#myths',
+    '#insights-pdf': 'learn.html#insights-pdf',
+    '#tracker': 'tools.html#tracker',
+    '#qa': 'tools.html#qa',
+    '#schemes': 'resources.html#schemes',
+    '#teacher-corner': 'resources.html#teacher-corner',
+    '#hygiene-kit': 'resources.html#hygiene-kit',
+    '#impact': 'about.html#impact',
+    '#timeline': 'about.html#timeline',
+    '#about-rigel': 'about.html#about-rigel',
+    '#team': 'about.html#team',
+    '#street-voices': 'stories.html#street-voices',
+    '#community': 'stories.html#community',
+    '#join': 'get-involved.html#join'
+  };
+
+  if (window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || window.location.pathname === '') {
+    const target = ANCHOR_REDIRECTS[window.location.hash];
+    if (target) {
+      window.location.replace(target);
+      return;
+    }
+  }
 
   document.addEventListener('DOMContentLoaded', () => {
     const header = document.getElementById('site-header');
