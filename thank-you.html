@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You — Maa by Rigel</title>
+  <meta name="description" content="Thank you for supporting Maa by Rigel Foundation.">
+  <meta name="theme-color" content="#B5452F">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css?v=1">
+  <link rel="stylesheet" href="layout.css?v=1">
+  <link rel="stylesheet" href="pages.css?v=1">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="page-main">
+    <section class="page-hero">
+      <h1>Thank You for Supporting Maa</h1>
+      <p>We appreciate your interest in supporting menstrual health education and hygiene access across India.</p>
+    </section>
+
+    <section class="helpline-box">
+      <h2>Help Spread the Word</h2>
+      <p>Share Maa by Rigel with your friends, school, or community so more people can access free, private menstrual health tools.</p>
+      <p><button type="button" id="share-maa-btn" class="btn btn-primary">Share Maa by Rigel</button></p>
+      <p id="share-status"></p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="components.js"></script>
+  <script>
+    document.getElementById('share-maa-btn').addEventListener('click', async () => {
+      const status = document.getElementById('share-status');
+      const shareData = { title: 'Maa by Rigel', text: 'Free menstrual health education and private period tracker.', url: 'https://maa.rigelfoundation.org.in/' };
+      if (navigator.share) {
+        try { await navigator.share(shareData); status.textContent = 'Shared!'; return; } catch (_) {}
+      }
+      if (navigator.clipboard) {
+        await navigator.clipboard.writeText(shareData.url);
+        status.textContent = 'Link copied to clipboard.';
+      }
+    });
+  </script>
+</body>
+</html>
