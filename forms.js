@@ -90,3 +90,29 @@
     }
   });
 })();
+
+// Modal open/close wiring (no inline onclick)
+document.addEventListener('DOMContentLoaded', () => {
+  const submitModal = document.getElementById('submitModal');
+  const openBtn = document.getElementById('openStoryModalBtn');
+  const closeBtn = document.getElementById('closeStoryModalBtn');
+
+  if (openBtn && submitModal) {
+    openBtn.addEventListener('click', () => {
+      submitModal.classList.remove('hidden');
+    });
+  }
+  if (closeBtn && submitModal) {
+    closeBtn.addEventListener('click', () => submitModal.classList.add('hidden'));
+  }
+  if (submitModal) {
+    submitModal.addEventListener('click', (e) => {
+      if (e.target === submitModal) submitModal.classList.add('hidden');
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && submitModal && !submitModal.classList.contains('hidden')) {
+      submitModal.classList.add('hidden');
+    }
+  });
+});
