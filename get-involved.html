@@ -61,9 +61,23 @@
         </div>
       </div>
     </section>
+  
+    <section id="applicationModal" class="helpline-box">
+      <h2 id="appModalTitle">Volunteer / Partner Application</h2>
+      <form id="applicationForm">
+        <input type="hidden" id="app-type" value="volunteer">
+        <input type="text" id="app-website" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" class="sr-honeypot">
+        <p><label for="app-name">Name</label><br><input type="text" id="app-name" maxlength="80" required></p>
+        <p><label for="app-email">Email</label><br><input type="email" id="app-email" maxlength="120" required></p>
+        <p><label for="app-details">Details</label><br><textarea id="app-details" maxlength="3000" required rows="4"></textarea></p>
+        <p><button type="submit" class="btn btn-primary">Submit Application</button></p>
+      </form>
+    </section>
+
   </main>
   <footer id="site-footer"></footer>
   <script src="components.js"></script>
+  <script src="forms.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
