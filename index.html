@@ -2248,11 +2248,19 @@
     }
   </script>
 
-  <!-- PHP/MySQL Community Stories Logic -->
+  <!-- Hardcoded Community Stories Logic -->
   <script>
     const escHtml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({
       '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
     }[c]));
+
+    const HARDCODED_STORIES = [
+      {
+        id: 1,
+        name: "Radha Saha",
+        text: "I am Radha, fourteen. My village say monthly bleeding is dirty, so I am locked alone in dark hut. I use old, rough cloth for blood and hide it in dark corners because of big shame, but then bad burning sickness comes. Ma say it is woman fate, but my heart say no. Then, one lady gave me packet of pads. It change everything. This pad is so soft, no scratching, no blood stains, and no more sickness. It is easy to use and throw away, so no more hiding dirty rags. Now, I give pads to other village girls so we don't suffer. We go to school and smile because pads give soft protection and big courage to stop the shame."
+      }
+    ];
 
     const storyFormOpenedAt = Date.now();
     const storyOpenBtn = document.querySelector('[onclick*="submitModal"]');
@@ -2261,28 +2269,19 @@
       storyOpenBtn.addEventListener('click', () => { storyModalOpenedAt = Date.now(); });
     }
 
-    async function loadStories() {
+    function loadStories() {
       const row = document.getElementById('stories-row');
-      try {
-        const response = await fetch('api/get_stories.php');
-        if (!response.ok) throw new Error('Network response was not ok');
-        const stories = await response.json();
-
-        if(stories.length === 0) {
-          row.innerHTML = `<div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed var(--color-border); color: var(--color-text-muted);">No stories yet. Be the first!</div>`;
-          return;
-        }
-
-        row.innerHTML = stories.map(story => `
-          <div class="story-card-sm">
-            <p>"${escHtml(story.text)}"</p>
-            <div class="author">${escHtml(story.name)}</div>
-          </div>
-        `).join('');
-      } catch (err) {
-        console.error(err);
-        row.innerHTML = `<div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed #fca5a5; color: #b91c1c;">Failed to load stories.</div>`;
+      if (!row) return;
+      if (HARDCODED_STORIES.length === 0) {
+        row.innerHTML = `<div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed var(--color-border); color: var(--color-text-muted);">No stories yet. Be the first!</div>`;
+        return;
       }
+      row.innerHTML = HARDCODED_STORIES.map(story => `
+        <div class="story-card-sm">
+          <p>"${escHtml(story.text)}"</p>
+          <div class="author">${escHtml(story.name)}</div>
+        </div>
+      `).join('');
     }
 
     document.getElementById('storyForm').addEventListener('submit', async (e) => {
@@ -2291,30 +2290,30 @@
       btn.textContent = 'Submitting...';
       btn.disabled = true;
 
-      const newStory = {
+      const payload = {
+        type: 'Community Story',
         name: document.getElementById('authorName').value.trim() || 'Anonymous',
-        text: document.getElementById('storyText').value.trim(),
+        email: 'story-submission@maa.rigelfoundation.org.in',
+        details: document.getElementById('storyText').value.trim(),
         website: document.getElementById('storyWebsite').value,
-        _form_ts: storyModalOpenedAt,
-        consent: document.getElementById('storyConsent').checked,
-        ageConsent: document.getElementById('storyAgeConsent').checked
+        _form_ts: storyModalOpenedAt
       };
 
       try {
-        const response = await fetch('api/add_story.php', {
+        const response = await fetch('api/submit_form.php', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(newStory)
+          body: JSON.stringify(payload)
         });
         const data = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(data.error || 'Network response was not ok');
         
-        alert('Your story has been submitted and is awaiting review!');
+        alert('Thank you! Your story has been sent to our editorial team for review.');
         document.getElementById('submitModal').classList.remove('active');
         document.getElementById('storyForm').reset();
       } catch (err) {
         console.error(err);
-        alert(err.message || 'Error submitting story.');
+        alert('Please email your story to maa@rigelfoundation.org.in so our team can review and feature it.');
       } finally {
         btn.textContent = 'Submit for Review';
         btn.disabled = false;
