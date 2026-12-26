@@ -17,6 +17,10 @@
   <link rel="stylesheet" href="layout.css?v=1">
   <link rel="stylesheet" href="pages.css?v=1">
   <script src="vendor/lucide.min.js"></script>
+  <link rel="alternate" hreflang="en-in" href="https://maa.rigelfoundation.org.in/stories.html" />
+  <link rel="alternate" hreflang="hi" href="https://maa.rigelfoundation.org.in/hi/stories.html" />
+  <link rel="alternate" hreflang="bn" href="https://maa.rigelfoundation.org.in/bn/stories.html" />
+  <link rel="alternate" hreflang="x-default" href="https://maa.rigelfoundation.org.in/stories.html" />
 </head>
 <body>
   <header id="site-header"></header>
@@ -59,14 +63,38 @@
         </div>
       </div>
       
-      <button class="btn btn-primary mt-8" onclick="document.getElementById('submitModal').classList.add('active')" style="border-radius: 999px; padding: 1rem 2rem; font-weight: 600; box-shadow: 0 4px 15px rgba(225, 29, 72, 0.2);">
+      <button class="btn btn-primary mt-8" id="openStoryModalBtn" style="border-radius: 999px; padding: 1rem 2rem; font-weight: 600; box-shadow: 0 4px 15px rgba(225, 29, 72, 0.2);">
         Share Your Story
       </button>
     </div>
   </section>
+  
+    <section id="share-story" class="helpline-box">
+      <h2>Share Your Story</h2>
+      <p>Email your video to <a href="mailto:maa@rigelfoundation.org.in">maa@rigelfoundation.org.in</a> or submit your story below. Published stories use first name only or &ldquo;Anonymous&rdquo;.</p>
+      <form id="storyForm">
+        <input type="text" id="storyWebsite" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" class="sr-honeypot">
+        <p><label for="storyName">First name or Anonymous</label><br><input type="text" id="storyName" maxlength="80" placeholder="Anonymous"></p>
+        <p><label for="storyText">Your story</label><br><textarea id="storyText" maxlength="3000" required rows="4"></textarea></p>
+        <p><label><input type="checkbox" id="storyConsent" required> I consent to Maa by Rigel moderating and publishing my story.</label></p>
+        <p><label><input type="checkbox" id="storyAgeConsent" required> I am 18+ or have parent/guardian consent.</label></p>
+        <p><button type="submit" id="submitBtn" class="btn btn-primary">Submit Story</button></p>
+      </form>
+    </section>
+
   </main>
   <footer id="site-footer"></footer>
   <script src="components.js"></script>
+  <script src="forms.js"></script>
   <script src="script.js"></script>
+
+  <div id="submitModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+    <div class="modal-content">
+      <button type="button" id="closeStoryModalBtn" aria-label="Close story modal">&times;</button>
+      <h2 id="submitModalTitle">Share Your Story</h2>
+      <p>Stories are moderated before publication and published with first name only or &ldquo;Anonymous&rdquo;.</p>
+    </div>
+  </div>
+
 </body>
 </html>
