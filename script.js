@@ -136,7 +136,7 @@ const LangModule = (() => {
 
     // Robustly trigger Google Translate
     const triggerTranslate = (retries = 10) => {
-      const gtCombo = document.querySelector('.goog-te-combo');
+      const gtCombo = null; // Google Translate removed in Phase 5
       if (gtCombo) {
         const gtMap = {
           'mni': 'mni-Mtei', // Google translate uses specific code for Manipuri
@@ -4445,4 +4445,27 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { threshold: 0.1 });
     document.querySelectorAll('.fade-on-scroll').forEach(el => obs.observe(el));
   }
+})();
+
+// Phase 5: RTL direction for Urdu, Sindhi, Kashmiri + language completeness flag
+(function() {
+  const RTL_LANGS = new Set(['ur', 'sd', 'ks']);
+  const LIVE_LANGS = new Set(['en', 'hi', 'bn']);
+  const SHOW_ALL_LANGS = false;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const sel = document.getElementById('lang-selector');
+    if (sel && !SHOW_ALL_LANGS) {
+      [...sel.options].forEach(opt => {
+        if (!LIVE_LANGS.has(opt.value)) opt.hidden = true;
+      });
+    }
+    const cur = localStorage.getItem('maa_lang') || 'en';
+    document.documentElement.setAttribute('dir', RTL_LANGS.has(cur) ? 'rtl' : 'ltr');
+    if (sel) {
+      sel.addEventListener('change', (e) => {
+        document.documentElement.setAttribute('dir', RTL_LANGS.has(e.target.value) ? 'rtl' : 'ltr');
+      });
+    }
+  });
 })();
