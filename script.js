@@ -136,7 +136,7 @@ const LangModule = (() => {
 
     // Robustly trigger Google Translate
     const triggerTranslate = (retries = 10) => {
-      const gtCombo = document.querySelector('.goog-te-combo');
+      const gtCombo = null; // Google Translate removed in Phase 5
       if (gtCombo) {
         const gtMap = {
           'mni': 'mni-Mtei', // Google translate uses specific code for Manipuri
