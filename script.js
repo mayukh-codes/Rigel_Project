@@ -937,7 +937,7 @@ const TrackerModule = (() => {
   const pageSize = 12;
 
   const init = () => {
-    const form = document.getElementById('tracker-form');
+    const form = document.getElementById('tracker-form'); if (!form) return;
     const resetBtn = document.getElementById('reset-tracker');
 
     loadFromStorage();
