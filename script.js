@@ -3478,6 +3478,7 @@ const QAModule = (() => {
       }
     }
 
+    if (!list) return;
     if (filteredQuestions.length === 0) {
       list.innerHTML = `<p style="text-align:center; color:var(--color-text-muted);">No questions found under this category.</p>`;
       return;
@@ -3546,7 +3547,7 @@ const UIModule = (() => {
     const menuToggle = document.getElementById('menu-toggle');
     const mobileMenu = document.getElementById('mobile-menu');
 
-    menuToggle.addEventListener('click', () => {
+    if (menuToggle && mobileMenu) menuToggle.addEventListener('click', () => {
       const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
       menuToggle.setAttribute('aria-expanded', !isExpanded);
       mobileMenu.classList.toggle('hidden');
