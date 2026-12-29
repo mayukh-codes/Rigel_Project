@@ -101,7 +101,7 @@
       .catch(() => { /* file doesn't exist, do nothing */ });
       
   </script>
-  <script>lucide.createIcons();</script>
+  <script>if (window.lucide) lucide.createIcons();</script>
   <!-- PWA Service Worker Registration -->
   <script>
     if ('serviceWorker' in navigator) {
@@ -165,7 +165,7 @@
       }
     }
 
-    document.getElementById('storyForm').addEventListener('submit', async (e) => {
+    document.getElementById('storyForm')?.addEventListener('submit', async (e) => {
       e.preventDefault();
       const btn = document.getElementById('submitBtn');
       btn.textContent = 'Submitting...';
@@ -241,7 +241,7 @@
       modal.classList.remove('active');
       modal.classList.add('hidden');
     };
-    document.getElementById('application-form').addEventListener('submit', async function(e) {
+    document.getElementById('application-form')?.addEventListener('submit', async function(e) {
       e.preventDefault();
       const btn = document.getElementById('app-submit-btn');
       const status = document.getElementById('app-form-status');

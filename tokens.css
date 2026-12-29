@@ -66,3 +66,5 @@
     scroll-behavior: auto !important;
   }
 }
+
+.reveal, .fade-in-up { opacity: 1 !important; transform: none !important; }

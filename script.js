@@ -1287,6 +1287,7 @@ const TrackerModule = (() => {
   };
 
   const recalculateAndRefresh = () => {
+    if (!document.getElementById('last-period')) return;
     const savedTracker = localStorage.getItem('maa_tracker');
     const metrics = calculateMetricsFromHistory();
     
