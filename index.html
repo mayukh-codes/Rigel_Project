@@ -1,280 +1,104 @@
 <!DOCTYPE html>
 <html lang="en-IN">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menstrual Health Awareness India | Period Tracker & Education — Maa by Rigel</title>
-  <meta name="description" content="Free period tracker, PCOS & endometriosis education, and government scheme access for women across India. Informed by WHO guidelines. By Rigel Foundation." />
-  <meta name="keywords" content="menstrual health India, period tracker, PCOS symptoms, endometriosis, period poverty, menstrual hygiene, women health NGO India, Rigel Foundation" />
-  <meta name="author" content="Rigel Foundation" />
-  <meta name="robots" content="index, follow" />
+  <title>Menstrual Health Awareness India | Period Tracker &amp; Education — Maa by Rigel</title>
+  <meta name="description" content="Free period tracker, PCOS &amp; endometriosis education, and government scheme access for women across India. Based on WHO and Government of India guidance. By Rigel Foundation.">
   <meta name="theme-color" content="#B5452F">
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://maa.rigelfoundation.org.in/" />
-
-  <!-- hreflang -->
-  <link rel="alternate" hreflang="en-in" href="https://maa.rigelfoundation.org.in/" />
-  <link rel="alternate" hreflang="hi" href="https://maa.rigelfoundation.org.in/hi/" />
-  <link rel="alternate" hreflang="bn" href="https://maa.rigelfoundation.org.in/bn/" />
-  <link rel="alternate" hreflang="x-default" href="https://maa.rigelfoundation.org.in/" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://maa.rigelfoundation.org.in/" />
-  <meta property="og:title" content="Maa by Rigel | Menstrual Health Awareness & Support India" />
-  <meta property="og:description" content="Free period tracker, PCOS education, and government scheme access, informed by WHO guidelines." />
-  <meta property="og:image" content="https://maa.rigelfoundation.org.in/media/og-cover.png" />
-  <meta property="og:locale" content="en_IN" />
-  <meta property="og:site_name" content="Maa by Rigel" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Maa by Rigel | Menstrual Health Awareness" />
-  <meta name="twitter:description" content="Menstrual health education informed by WHO guidelines, free period tracker, and government scheme access for women across India." />
-  <meta name="twitter:image" content="https://maa.rigelfoundation.org.in/media/og-cover.png" />
-
-  <!-- Geo -->
-  <meta name="geo.region" content="IN" />
+  <link rel="canonical" href="https://maa.rigelfoundation.org.in/">
+  <link rel="alternate" hreflang="en-in" href="https://maa.rigelfoundation.org.in/">
+  <link rel="alternate" hreflang="hi" href="https://maa.rigelfoundation.org.in/hi/">
+  <link rel="alternate" hreflang="bn" href="https://maa.rigelfoundation.org.in/bn/">
+  <link rel="alternate" hreflang="x-default" href="https://maa.rigelfoundation.org.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maa.rigelfoundation.org.in/">
+  <meta property="og:title" content="Maa by Rigel | Menstrual Health Awareness &amp; Support India">
+  <meta property="og:description" content="Free period tracker, PCOS education, and government scheme access, based on WHO and Government of India guidance.">
+  <meta property="og:image" content="https://maa.rigelfoundation.org.in/media/og-cover.png">
   <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
   <link rel="manifest" href="manifest.json">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://unpkg.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tokens.css?v=1">
   <link rel="stylesheet" href="layout.css?v=1">
   <link rel="stylesheet" href="pages.css?v=1">
-  <link rel="stylesheet" href="styles.css?v=32">
-  
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <!-- Lucide Icons -->
-  
-  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Maa by Rigel",
+    "url": "https://maa.rigelfoundation.org.in/",
+    "logo": "https://maa.rigelfoundation.org.in/media/rigel%20circle%20logo.webp",
+    "email": "maa@rigelfoundation.org.in"
+  }
+  </script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="page-main">
+    <section id="home" class="page-hero">
+      <h1 id="hero-headline">Empowering Women Through Awareness &amp; Care</h1>
+      <p>A safe space to learn, track, and connect — based on WHO and Government of India guidance. Your period &amp; symptom logs stay in your browser.</p>
+      <p>
+        <a href="learn.html" class="btn btn-primary">Learn the facts</a>
+        <a href="donate.html" class="btn btn-secondary">Donate</a>
+      </p>
+      <p><img src="media/Hero.webp" srcset="media/Hero.webp 1280w" sizes="(max-width: 768px) 100vw, 800px" alt="Indian women supporting each other in menstrual health awareness — Maa by Rigel" width="1280" height="720" loading="eager"></p>
+    </section>
 
-  <!-- Disorder Modal -->
-  <div id="disorder-modal" class="modal-overlay">
-    <div class="modal-content glassmorphism-card">
-      <button class="modal-close" onclick="closeDisorderModal()" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; cursor: pointer; color: var(--color-text-muted);"><i data-lucide="x"></i></button>
-      <h3 id="disorder-modal-title" style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 1rem; padding-right: 2rem;"></h3>
-      <p id="disorder-modal-desc" style="color: var(--color-text); line-height: 1.6;"></p>
-    </div>
-  </div>
+    <section id="impact" class="card-grid">
+      <article class="info-card"><h2>50%</h2><p>Girls get no education before first period</p><p class="info-card__source">Source: [SOURCE_NEEDED]</p></article>
+      <article class="info-card"><h2>71%</h2><p>Rural women use unsafe menstrual materials</p><p class="info-card__source">Source: [SOURCE_NEEDED]</p></article>
+      <article class="info-card"><h2>67%</h2><p>Girls fear discussing periods with adults</p><p class="info-card__source">Source: [SOURCE_NEEDED]</p></article>
+    </section>
 
+    <section id="languages-teaser" class="helpline-box">
+      <h2>Read in your language</h2>
+      <p>Maa is expanding reviewed menstrual health education across Indian languages (currently live: English, Hindi, Bengali).</p>
+    </section>
 
+    <section id="myths-teaser" class="helpline-box">
+      <h2>Myths vs Facts</h2>
+      <p>Separate stigma from science with sourced answers.</p>
+      <p><a href="learn.html#myths" class="btn btn-secondary">Explore Myths vs Facts</a></p>
+    </section>
 
+    <section id="pillars-teaser">
+      <h2>What we do: 3 pillars</h2>
+      <div class="card-grid">
+        <article class="info-card"><h3>1. Education</h3><p>School workshops and multilingual guides.</p></article>
+        <article class="info-card"><h3>2. Private Tools</h3><p>On-device period tracker and anonymous Q&amp;A.</p></article>
+        <article class="info-card"><h3>3. Access &amp; Kits</h3><p>Hygiene kits and government scheme navigation.</p></article>
+      </div>
+      <p><a href="about.html" class="btn btn-secondary">About Maa by Rigel</a></p>
+    </section>
+
+    <section id="tools-teaser" class="helpline-box">
+      <h2>Tools: Private Tracker &amp; Anonymous Q&amp;A</h2>
+      <p>Track your cycle on-device with no login, or ask questions anonymously.</p>
+      <p><a href="tools.html#tracker" class="btn btn-primary">Open Period Tracker</a> <a href="tools.html#qa" class="btn btn-secondary">Ask Anonymously</a></p>
+    </section>
+
+    <section id="stories-teaser" class="helpline-box">
+      <h2>Stories, with consent</h2>
+      <p>Real community voices shared with consent and moderated before publication.</p>
+      <p><a href="stories.html" class="btn btn-secondary">Read &amp; Share Stories</a></p>
+    </section>
+
+    <section id="donate-teaser" class="helpline-box">
+      <h2>Support Maa by Rigel</h2>
+      <p>Every contribution funds menstrual hygiene kits ([KIT_COST] per kit) and school workshops. Eligible for 80G tax exemption ([REG_NO_80G]).</p>
+      <p><a href="donate.html" class="btn btn-primary">Donate Now</a></p>
+    </section>
+
+    <section id="partners-teaser" class="helpline-box">
+      <h2>Partners &amp; Press</h2>
+      <p>[PARTNER_LOGOS — partner, school, and funder logos to be added with permission]</p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
   <script src="components.js"></script>
-  <script src="script.js?v=32" defer></script>
-  <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
-    mermaid.initialize({ startOnLoad: true, theme: 'base', themeVariables: { primaryColor: '#FCE1E5', lineColor: '#C26B74', fontColor: '#4A3B3C' } });
-  </script>
-  <!-- Testing Mode Script -->
-  <script>
-    fetch('testing_mode.txt', { method: 'HEAD' })
-      .then(res => {
-        if (res.ok) {
-          const banner = document.getElementById('testing-mode-banner');
-          banner.style.display = 'flex';
-
-          // Wait a tick for banner height to compute
-          setTimeout(() => {
-            const bannerHeight = banner.offsetHeight;
-            const header = document.getElementById('site-header');
-
-            // Push the fixed header down below the banner (plus its original 20px top margin)
-            header.style.top = (20 + bannerHeight) + 'px';
-
-            // Push the entire body down so the hero isn't cut off by the banner
-            document.body.style.paddingTop = bannerHeight + 'px';
-
-            // Push the Hero content down specifically so the lowered header doesn't cover it
-            const hero = document.getElementById('home');
-            if (hero) {
-              const currentPadding = parseInt(window.getComputedStyle(hero).paddingTop);
-              hero.style.paddingTop = (currentPadding + bannerHeight + 20) + 'px';
-            }
-          }, 50);
-        }
-      })
-      .catch(() => { /* file doesn't exist, do nothing */ });
-      
-  </script>
-  <script>if (window.lucide) lucide.createIcons();</script>
-  <!-- PWA Service Worker Registration -->
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js')
-          .then(reg => {
-            console.log('Maa Offline Service Worker registered!');
-            
-            // Check for service worker updates
-            reg.addEventListener('updatefound', () => {
-              const newWorker = reg.installing;
-              newWorker.addEventListener('statechange', () => {
-                if (newWorker.state === 'installed') {
-                  if (navigator.serviceWorker.controller) {
-                    // Update is available and waiting!
-                    if (window.showUpdateToast) {
-                      window.showUpdateToast(newWorker);
-                    }
-                  }
-                }
-              });
-            });
-          })
-          .catch(err => console.error('Service worker registration failed:', err));
-
-        // Reload page once the new service worker skipWaiting activates
-        let refreshing = false;
-        navigator.serviceWorker.addEventListener('controllerchange', () => {
-          if (!refreshing) {
-            window.location.reload();
-            refreshing = true;
-          }
-        });
-      });
-    }
-  </script>
-
-  <!-- PHP/MySQL Community Stories Logic -->
-  <script>
-    async function loadStories() {
-      const row = document.getElementById('stories-row');
-      try {
-        const response = await fetch('api/get_stories.php');
-        if (!response.ok) throw new Error('Network response was not ok');
-        const stories = await response.json();
-
-        if(stories.length === 0) {
-          row.innerHTML = `<div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed var(--color-border); color: var(--color-text-muted);">No stories yet. Be the first!</div>`;
-          return;
-        }
-
-        row.innerHTML = stories.map(story => `
-          <div class="story-card-sm">
-            <p>"${story.text}"</p>
-            <div class="author">${(story.name && story.name.trim()) ? story.name.trim().split(/\s+/)[0] : 'Anonymous'}</div>
-          </div>
-        `).join('');
-      } catch (err) {
-        console.error(err);
-        row.innerHTML = `<div style="min-width: 250px; padding: 2rem; border-radius: 20px; background: white; border: 1px dashed #fca5a5; color: #b91c1c;">Failed to load stories.</div>`;
-      }
-    }
-
-    document.getElementById('storyForm')?.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const btn = document.getElementById('submitBtn');
-      btn.textContent = 'Submitting...';
-      btn.disabled = true;
-
-      const newStory = {
-        name: document.getElementById('authorName').value,
-        text: document.getElementById('storyText').value
-      };
-
-      try {
-        const response = await fetch('api/add_story.php', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(newStory)
-        });
-        
-        if (!response.ok) throw new Error('Network response was not ok');
-        
-        alert('Your story has been submitted and is awaiting review!');
-        document.getElementById('submitModal').classList.remove('active');
-        document.getElementById('storyForm').reset();
-      } catch (err) {
-        console.error(err);
-        alert('Error submitting story.');
-      } finally {
-        btn.textContent = 'Submit for Review';
-        btn.disabled = false;
-      }
-    });
-
-    // Load stories once DOM is ready
-    document.addEventListener('DOMContentLoaded', loadStories);
-  </script>
-
-  <!-- Application / Seminar Request Modal -->
-  <div id="application-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="app-modal-title">
-    <div class="modal-content" style="max-width: 520px; padding: var(--space-8); text-align: left;">
-      <button type="button" class="close-btn" onclick="closeApplicationModal()" aria-label="Close modal">&times;</button>
-      <h2 id="app-modal-title" style="color: var(--color-crimson); font-family: var(--font-display); margin-bottom: 0.5rem;">Apply / Request</h2>
-      <p id="app-modal-subtitle" style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">Fill in your details and our team will get back to you.</p>
-      <form id="application-form">
-        <input type="hidden" id="app-form-type" value="general">
-        <div class="form-group" style="margin-bottom: 1rem;">
-          <label for="app-name" style="display:block; font-weight:600; margin-bottom:0.4rem;">Full Name / Institute</label>
-          <input type="text" id="app-name" class="form-control" required placeholder="Enter your name or institute">
-        </div>
-        <div class="form-group" style="margin-bottom: 1rem;">
-          <label for="app-email" style="display:block; font-weight:600; margin-bottom:0.4rem;">Email Address</label>
-          <input type="email" id="app-email" class="form-control" required placeholder="you@example.com">
-        </div>
-        <div class="form-group" style="margin-bottom: 1.25rem;">
-          <label for="app-details" style="display:block; font-weight:600; margin-bottom:0.4rem;">Details / Message</label>
-          <textarea id="app-details" class="form-control" rows="4" required placeholder="Share your background, preferred dates, or questions..."></textarea>
-        </div>
-        <button type="submit" id="app-submit-btn" class="btn btn-primary" style="width: 100%;">Submit Request</button>
-      </form>
-      <p id="app-form-status" style="margin-top: 1rem; font-size: 0.9rem; display: none;"></p>
-    </div>
-  </div>
-
-  <script>
-    window.openApplicationModal = function(type, title) {
-      const modal = document.getElementById('application-modal');
-      document.getElementById('app-form-type').value = type;
-      document.getElementById('app-modal-title').textContent = title || type;
-      document.getElementById('app-form-status').style.display = 'none';
-      modal.classList.remove('hidden');
-      modal.classList.add('active');
-    };
-    window.closeApplicationModal = function() {
-      const modal = document.getElementById('application-modal');
-      modal.classList.remove('active');
-      modal.classList.add('hidden');
-    };
-    document.getElementById('application-form')?.addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const btn = document.getElementById('app-submit-btn');
-      const status = document.getElementById('app-form-status');
-      btn.disabled = true;
-      btn.textContent = 'Submitting...';
-      try {
-        const res = await fetch('api/submit_form.php', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            type: document.getElementById('app-form-type').value,
-            name: document.getElementById('app-name').value,
-            email: document.getElementById('app-email').value,
-            details: document.getElementById('app-details').value
-          })
-        });
-        if (!res.ok) throw new Error('Request failed');
-        status.style.color = '#15803d';
-        status.textContent = 'Thank you! Your submission has been received by our team.';
-        status.style.display = 'block';
-        this.reset();
-        setTimeout(() => window.closeApplicationModal(), 1600);
-      } catch (err) {
-        status.style.color = '#b91c1c';
-        status.textContent = 'Could not submit online. Please email maa@rigelfoundation.org.in directly.';
-        status.style.display = 'block';
-      } finally {
-        btn.disabled = false;
-        btn.textContent = 'Submit Request';
-      }
-    });
-  </script>
-
+  <script src="script.js"></script>
 </body>
-
 </html>
